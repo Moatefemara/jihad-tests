@@ -184,7 +184,7 @@ function questionCard() {
     const chosen = P.get("qd_" + day, -1);
     box.replaceChildren(titled("flag", "سؤال اليوم", null, h("b", null, q.q),
       opts.map((o, i) => h("button", { class: "qzopt" + (chosen >= 0 && o === cor ? " ok" : chosen === i ? " no" : ""), style: { margin: "6px 0", width: "100%" }, disabled: chosen >= 0,
-        onclick: () => { P.put("qd_" + day, i); if (o === cor) QuizBank.add(1); App.refresh(); } }, o)),
+        onclick: () => { P.put("qd_" + day, i); QuizBank.note(q, o === cor); if (o === cor) QuizBank.add(q.d || 1); App.refresh(); } }, o)),
       chosen >= 0 ? body((opts[chosen] === cor ? "إجابة صح. " : "الإجابة الصح: " + cor + ". ") + q.e) : null,
       chosen >= 0 ? h("div", { class: "muted small" }, "المصدر: " + q.s) : null,
       chosen >= 0 ? chip("مسابقات أكتر", false, go(QuizHub)) : null));

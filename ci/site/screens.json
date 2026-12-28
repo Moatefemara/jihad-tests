@@ -1299,5 +1299,55 @@
 "n": "wird-mushaf",
 "c": "await Q.load(); App.showTab(3); P.put('kh_plans',[]);P.del('kh_cur');const T=Khatma.today(),K=KCore,mk=o=>{const p=Object.assign(Khatma.fresh(),{id:Math.random()*1e9|0},o);Khatma.save(p);P.put('kh_cur',p.id);return p;};const p=mk({name:'ختمتي',u:1,days:30,start:K.date(T),pos:0});P.put('q_fs',false);const r=QuranReader(20);App.push(r);await new Promise(r=>setTimeout(r,1500));r.setBars(true);r.scr.scrollTop=9999",
 "w": 1500
+},
+{
+"n": "quiz-hub",
+"c": "await Q.load();await QuizBank.load(); App.showTab(4); const L={};QuizBank.d.q.forEach((q,i)=>{if(i%2)L[q.i]=[i%7?1:0,i%7?0:1,QuizBank.day(),i%7?0:1]});P.put('qz_q',L);P.put('qz_points',164);P.put('qz_stage',{sira:'3210',quran:'33'});P.put('qz_race_best',14);P.put('qz_surv_best',23);P.put('qz_mode',0);App.push(QuizHub())",
+"w": 900
+},
+{
+"n": "quiz-stages-hub",
+"c": "await Q.load();await QuizBank.load(); App.showTab(4); const L={};QuizBank.d.q.forEach((q,i)=>{if(i%2)L[q.i]=[i%7?1:0,i%7?0:1,QuizBank.day(),i%7?0:1]});P.put('qz_q',L);P.put('qz_points',164);P.put('qz_stage',{sira:'3210',quran:'33'});P.put('qz_race_best',14);P.put('qz_surv_best',23);P.put('qz_mode',5);App.push(QuizHub());setTimeout(()=>P.put('qz_mode',0),600)",
+"w": 900
+},
+{
+"n": "quiz-stage-map",
+"c": "await Q.load();await QuizBank.load(); App.showTab(4); const L={};QuizBank.d.q.forEach((q,i)=>{if(i%2)L[q.i]=[i%7?1:0,i%7?0:1,QuizBank.day(),i%7?0:1]});P.put('qz_q',L);P.put('qz_points',164);P.put('qz_stage',{sira:'3210',quran:'33'});P.put('qz_race_best',14);P.put('qz_surv_best',23);App.push(StageMap('sira'))",
+"w": 700
+},
+{
+"n": "quiz-stats",
+"c": "await Q.load();await QuizBank.load(); App.showTab(4); const L={};QuizBank.d.q.forEach((q,i)=>{if(i%2)L[q.i]=[i%7?1:0,i%7?0:1,QuizBank.day(),i%7?0:1]});P.put('qz_q',L);P.put('qz_points',164);P.put('qz_stage',{sira:'3210',quran:'33'});P.put('qz_race_best',14);P.put('qz_surv_best',23);App.push(QuizStats())",
+"w": 700
+},
+{
+"n": "quiz-play",
+"c": "await Q.load();await QuizBank.load(); App.showTab(4); App.push(QuizPlay(0,null,null));await new Promise(r=>setTimeout(r,400));document.querySelectorAll('#main .qzopt')[1].click()",
+"w": 700
+},
+{
+"n": "quiz-survival",
+"c": "await Q.load();await QuizBank.load(); App.showTab(4); App.push(QuizPlay(4,null,null));await new Promise(r=>setTimeout(r,400));[...document.querySelectorAll('#main .chips button')][0].click()",
+"w": 700
+},
+{
+"n": "quiz-stage-end",
+"c": "await Q.load();await QuizBank.load(); App.showTab(4); App.push(QuizPlay(5,'sira',null,0));for(let i=0;i<20;i++){await new Promise(r=>setTimeout(r,60));const o=[...document.querySelectorAll('#main .qzopt:not([disabled])')];if(!o.length)break;const q=QuizBank.d.q.find(x=>arDigits(x.q)===document.querySelector('#main .card b').textContent);(i===2?o.find(x=>x.textContent!==arDigits(q.o[0])):o.find(x=>x.textContent===arDigits(q.o[0]))).click();await new Promise(r=>setTimeout(r,60));document.querySelector('#main .btn.pri').click()}",
+"w": 900
+},
+{
+"n": "goals-tab",
+"c": "await Q.load();await QuizBank.load(); App.showTab(4); P.put('ch_on',{sadaqa:Goals.dayAt(-4),five:Goals.dayAt(-19)});P.put('ch_done',[['duha',P.today()]]);[0,1,2,4].forEach(i=>Goals.mark(Goals.get('sadaqa'),Goals.dayAt(-i),true));for(let i=0;i<20;i++)if(i%4)P.put('pr_'+Goals.dayAt(-i),'12111');App.push(QuizHub(1))",
+"w": 900
+},
+{
+"n": "goal-view",
+"c": "await Q.load();await QuizBank.load(); App.showTab(4); P.put('ch_on',{sadaqa:Goals.dayAt(-4),five:Goals.dayAt(-19)});P.put('ch_done',[['duha',P.today()]]);[0,1,2,4].forEach(i=>Goals.mark(Goals.get('sadaqa'),Goals.dayAt(-i),true));for(let i=0;i<20;i++)if(i%4)P.put('pr_'+Goals.dayAt(-i),'12111');App.push(GoalView('sadaqa'))",
+"w": 700
+},
+{
+"n": "goal-new",
+"c": "await Q.load();await QuizBank.load(); App.showTab(4); App.push(GoalView('adhkar'))",
+"w": 700
 }
 ]

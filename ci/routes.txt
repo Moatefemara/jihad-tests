@@ -25,3 +25,7 @@ qa:screen:XBooksScreen
 qa:screen:RuqyahScreen
 qa:screen:TajweedHome
 qa:screen:AssistantScreen
+qa:screen:QuizHub
+qa:screen:QuizStats
+qa:screen:FastScreen
+qa:screen:HabitsScreen

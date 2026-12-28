@@ -39,6 +39,7 @@ adb logcat -c
 adb logcat -G 16M || true
 
 echo "== install" | tee "$OUT/summary.txt"
+python3 ci/new.py upgrade
 adb install -r -g apk/jihad.apk 2>&1 | tail -2 | tee -a "$OUT/summary.txt"
 adb install -r host/out/host.apk 2>&1 | tail -1 | tee -a "$OUT/summary.txt"
 adb root >/dev/null 2>&1; sleep 3
@@ -50,6 +51,8 @@ adb shell am start -W -n $PKG/.MainActivity | tee -a "$OUT/summary.txt"
 sleep 15; shot first_launch
 adb shell input keyevent KEYCODE_BACK; sleep 2; shot after_back
 adb shell am start -W -n $PKG/.MainActivity >/dev/null; sleep 5; shot home
+[ -f ci/skip_new ] || timeout 2400 python3 ci/new.py main
+if [ -f ci/only_new ]; then sleep 2; cp "$OUT/logcat_live.txt" "$OUT/logcat.txt"; grep -nE "FATAL EXCEPTION|ANR in|Process: $PKG" "$OUT/logcat.txt" | head -20 >> "$OUT/summary.txt"; echo DONE >> "$OUT/summary.txt"; exit 0; fi
 if [ -f ci/only_shots ]; then
   mkdir -p "$OUT/clean"
   adb shell settings put global auto_time_zone 0; adb shell cmd alarm set-timezone Africa/Cairo || adb shell service call alarm 3 s16 Africa/Cairo
