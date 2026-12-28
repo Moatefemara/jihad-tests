@@ -127,7 +127,7 @@ function QuizPlay(mode, cat, players, stage) {
         h("div", { class: "pad row gap" }, btn("العبوا تاني", true, again), btn("رجوع", false, () => App.pop())));
     }
     if (mode === 1) msg = "جاوبت صح على " + num(st.score) + " سؤال في دقيقة"; else if (mode === 4) msg = "كمّلت لحد " + num(st.score) + " إجابة صح"; else msg = "نتيجتك " + num(st.score) + " من " + num(n);
-    if (mode === 5) { stars = QuizBank.starsFor(st.score, n); sub = stars ? stars === 3 ? "من غير ولا غلطة، ما شاء الله" : "المرحلة اتفتحت اللي بعدها" : "محتاج ٧٠٪ صح تفتح اللي بعدها. راجع أخطاءك وجرّب تاني"; if (stars && stars < 3 && stage + 1 >= QuizBank.stages(cat).length) sub = "خلّصت آخر مرحلة في القسم"; }
+    if (mode === 5) { stars = QuizBank.starsFor(st.score, n); sub = stars ? stars === 3 ? "من غير ولا غلطة، ما شاء الله" : "المرحلة اللي بعدها اتفتحت" : "محتاج ٧٠٪ صح تفتح اللي بعدها. راجع أخطاءك وجرّب تاني"; if (stars && stars < 3 && stage + 1 >= QuizBank.stages(cat).length) sub = "خلّصت آخر مرحلة في القسم"; }
     else if (mode === 6) sub = QuizBank.mistakes().length ? "باقي " + num(QuizBank.mistakes().length) + " سؤال للمراجعة" : "مفيش أخطاء باقية، ما شاء الله";
     else if (st.best) sub = "رقم جديد ليك"; else if (mode === 1) sub = "أحسن نتيجة ليك: " + num(P.get("qz_race_best", 0)); else if (mode === 4) sub = "أطول جولة ليك: " + num(P.get("qz_surv_best", 0));
     const more = mode === 5 && stars && stage + 1 < QuizBank.stages(cat).length;
@@ -207,7 +207,7 @@ function goalsTab() {
 function GoalView(id) {
   return screen("التحدي", () => lazy(() => QuizBank.load(), () => {
     const g = Goals.get(id), s = Goals.state(g), md = Goals.medals().filter(x => x[0] === id).length, L = s ? s.L.slice() : [], ok = s ? s.ok.slice() : [];
-    if (s) for (let i = 1, k = g.d - s.n; k > 0 && i <= 60; i++, k--) { L.push(Goals.dayAt(i)); ok.push(false); }
+    if (s) for (let i = 1, k = g.d - s.n - (s.today ? 0 : 1); k > 0 && i <= 60; i++, k--) { L.push(Goals.dayAt(i)); ok.push(false); }
     const yd = Goals.dayAt(-1), canY = s && Goals.manual(g) && s.L.length > 1 && !Goals.did(g, yd);
     return h("div", null, h("div", { class: "pat center" }, icon(g.ic, 40), h("b", { class: "pat-t blk" }, g.n), h("div", { class: "pat-s small" }, s ? "عملت " + num(s.n) + " من " + num(g.d) + " يوم" : num(g.d) + (g.d > 10 ? " يوم" : " أيام") + (md ? " • كمّلته قبل كده " + num(md) + (md > 1 ? " مرات" : " مرة") : ""))),
       card(body(g.t), h("div", { class: "gev" }, h("div", null, g.e), h("small", { class: "acc b" }, g.s))),

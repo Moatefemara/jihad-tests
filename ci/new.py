@@ -92,8 +92,8 @@ def clean():
     os.makedirs(f"{OUT}/clean", exist_ok=True)
     def c(name): time.sleep(2); open(f"{OUT}/clean/{name}.png", "wb").write(adb("exec-out", "screencap", "-p"))
     qa("pref:night=1", 1); qa("pref:a11y_font=0", 1); adb("shell", "am", "force-stop", PKG); time.sleep(1); adb("shell", "am", "start", "-W", "-n", f"{PKG}/.MainActivity"); time.sleep(9)
-    op("wird"); tap("ختمتي", exact=True); find("قسّمه على الصلوات"); find("سجّل", 1); c("wird"); op("wird"); tap("ختمة جديدة"); c("wird-new"); back()
-    qa("screen:QuizHub"); c("quiz"); tap("المراحل"); c("quiz_stages"); tap("التحديات", exact=True); c("challenges"); tap("التحديات", exact=True); find("صلاة الضحى"); c("challenge")
+    op("wird"); tap("ختمتي", exact=True); find("قسّمه على الصلوات"); c("wird"); op("wird"); tap("ختمة جديدة"); c("wird-new"); back()
+    qa("screen:QuizHub"); c("quiz"); swipe(1500, 1000); find("فردي"); swipe(700, 1900); c("quiz_solo"); tap("التحديات", exact=True); c("challenges"); tap("التحديات", exact=True); find("صلاة الضحى"); c("challenge")
     dm("exit")
 DARK = [("night", 2, "dark"), ("a11y_font", 3, "big")]
 {"upgrade": upgrade, "main": lambda: (main(), clean())}[sys.argv[1]]()
