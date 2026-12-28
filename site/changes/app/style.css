@@ -111,7 +111,7 @@ body.fullscreen #main{padding:0}
 .bar{height:7px;border-radius:9px;background:var(--surface2);overflow:hidden;margin:8px 0}
 .bar i{display:block;height:100%;background:var(--primary);border-radius:9px;transition:width .3s}
 .input{width:100%;border:1px solid var(--line);background:var(--surface2);border-radius:14px;padding:11px 14px;outline:none}
-.input:focus{border-color:var(--primary)}
+.input:focus{border-color:var(--primary)}html.dark .input{color-scheme:dark}
 .search-box{display:flex;align-items:center;gap:6px;background:var(--surface2);border-radius:14px;padding:0 12px;margin:8px 12px}
 .search-box .input{border:0;background:none;padding-inline:0}
 .range{width:100%;accent-color:var(--primary)}

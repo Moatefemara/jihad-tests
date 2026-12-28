@@ -69,6 +69,7 @@ const Khatma = {
     return d;
   },
   frac(p) { const t = KCore.w(p.e) - KCore.w(p.f); return t <= 0 ? 0 : Math.max(0, Math.min(1, (KCore.w(Math.max(p.f, Math.min(p.e, p.pos))) - KCore.w(p.f)) / t)); },
+  usual(l) { const m = {}; let b = null; for (const x of l) { const t = this.amount(x[3], x[4]); m[t] = (m[t] || 0) + 1; if (b == null || m[t] > m[b]) b = t; } return Object.keys(m).length > 1 ? "حوالي " + b : b; }, // ورد أغلب الأيام
   amount(u, k) {
     if (u === 3 && k % 8 === 0) { u = 1; k /= 8; } else if (u === 3 && k % 4 === 0) { u = 2; k /= 4; } if (u === 2 && k % 2 === 0) { u = 1; k /= 2; }
     if (u === 2 && k === 3) return "جزء ونص"; if (k === 1) return u === 3 ? "ربع حزب" : u === 0 ? "صفحة واحدة" : u === 4 ? "سورة واحدة" : this.U1[u]; if (k === 2) return this.U2[u]; return num(k) + " " + (k <= 10 ? this.UN : this.U1)[u];
@@ -174,7 +175,7 @@ function KhatmaForm(src, edit) {
     const live = () => {
       const k = Khatma.core(p), l = sched(), end = l.length ? l[l.length - 1][0] : k.start, A = p.by === "a", pg = x => Math.round(KCore.w(x[2]) - KCore.w(x[1])), qs = l.map(pg);
       fromT.textContent = arDigits(label(ru(), lo(), false)); toT.textContent = arDigits(label(ru(), hi(), true)); daysT.textContent = num(A ? end - k.start + 1 : p.days) + " يوم"; daysT.style.opacity = A ? .55 : 1; amtT.style.opacity = A ? 1 : .55;
-      amtT.textContent = A ? Khatma.amount(p.u, p.amt) : p.by === "c" ? "تقسيم ثابت" : !l.length ? "—" : p.u === 4 && Math.min(...qs) !== Math.max(...qs) ? "سور كاملة" : Khatma.amount(l[0][3], l[0][4]);
+      amtT.textContent = A ? Khatma.amount(p.u, p.amt) : p.by === "c" ? "تقسيم ثابت" : !l.length ? "—" : p.u === 4 && Math.min(...qs) !== Math.max(...qs) ? "سور كاملة" : Khatma.usual(l);
       const [y, m, x] = Khatma.ymd(end), tot = KCore.w(k.e) - KCore.w(k.f), avg = l.length ? tot / l.length : 0, max = Math.max(0, ...l.map(q => KCore.w(q[2]) - KCore.w(q[1])));
       sum.replaceChildren(h("b", { class: "blk" }, "هتخلص " + Khatma.dateText(end)), h("div", { class: "t2 small" }, Hijri.format(Hijri.of(y, m, x)) + " • " + Khatma.count(l.length, "يوم قراءة", "يومين قراءة", "أيام قراءة", "يوم قراءة")), h("div", { class: "t2 small" }, "حوالي " + Khatma.amount(0, Math.max(1, Math.round(avg))) + " في اليوم" + (max > avg * 1.6 && max - avg > 5 ? "، وأطول يوم " + Khatma.amount(0, Math.round(max)) : "")),
         ...l.slice(0, 3).map((q, i) => h("div", { class: "krow small" }, h("b", { style: { color: col } }, i === 0 && q[0] === Khatma.today() ? "النهارده" : DAYS[KCore.dow(q[0])]), h("span", { class: "flex" }, Khatma.span(q[1], q[2])))),
