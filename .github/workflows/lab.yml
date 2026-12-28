@@ -1,0 +1,37 @@
+name: lab
+# Tests of the site that need a real engine: recorded recitations, and Safari's engine at iPhone sizes. Publishes nothing.
+on:
+  workflow_dispatch:
+    inputs:
+      test: { type: choice, options: [webkit, wird], default: wird }
+      which: { type: string, default: "" }
+permissions:
+  contents: write
+jobs:
+  lab:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with: { path: bench }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: mkdir site && python3 -I bench/ci/site_get.py get "$PWD/site/web" && echo "SITE=$PWD/site" >> "$GITHUB_ENV"
+      - name: Browsers
+        run: |
+          cd bench/ci/lab && npm init -y >/dev/null && npm install --no-audit --no-fund playwright@1
+          npx playwright install --with-deps webkit >/dev/null 2>&1 || npx playwright install --with-deps webkit
+          npx playwright install chromium >/dev/null 2>&1
+          command -v ffmpeg || sudo apt-get install -y -qq ffmpeg
+      - name: Run
+        env: { WHICH: "${{ inputs.which || 'chromium,mic,webkit' }}", ONLY: "${{ inputs.which }}", T: "${{ inputs.test }}" }
+        run: |
+          cd bench/ci/lab; [ "$T" = webkit ] && T=webkit_ui
+          node "$T.mjs" "$SITE/web" "$RUNNER_TEMP/lab" 2>&1 | tee "$RUNNER_TEMP/log.txt"
+      - name: Keep results (branch results-lab-*)
+        if: always()
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          mkdir -p "$RUNNER_TEMP/keep/s"; cp "$RUNNER_TEMP/log.txt" "$RUNNER_TEMP/keep/"; cp "$RUNNER_TEMP"/lab/*.png "$RUNNER_TEMP"/lab/s/*.jpg "$RUNNER_TEMP/keep/s/" 2>/dev/null || true
+          cd "$RUNNER_TEMP/keep"; git init -q -b "results-lab-${{ inputs.test }}"; git config user.name ci; git config user.email ci@users.noreply.github.com
+          git add -A; git commit -qm "lab $GITHUB_RUN_ID"; git push -q --force "https://x-access-token:$GH_TOKEN@github.com/$GITHUB_REPOSITORY" "results-lab-${{ inputs.test }}"

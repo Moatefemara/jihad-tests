@@ -1,0 +1,47 @@
+name: emulator
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - name: Assemble APK (published release + patch)
+        run: |
+          curl -fsSL --retry 5 -o apk/base.apk "$(cat apk/base_url.txt)"
+          python3 -I ci/apk.py apply apk/base.apk apk/patch.bin apk/jihad.apk
+          [ -f apk/upgrade ] || rm apk/base.apk
+      - name: Build widget host
+        run: bash host/build.sh
+      - name: Stream health
+        run: bash ci/streams.sh || true
+      - name: Enable KVM
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+      - name: Run on Android 14
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 34
+          target: default
+          arch: x86_64
+          profile: pixel_6
+          ram-size: 4096M
+          disk-size: 8000M
+          emulator-options: -no-window -gpu swiftshader_indirect -no-snapshot -noaudio -no-boot-anim -camera-back none
+          disable-animations: true
+          script: bash ci/run.sh
+      - name: Push results
+        if: always()
+        env:
+          TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p results && cd results
+          git init -q && git checkout -q -b r
+          git config user.name ci && git config user.email ci@users.noreply.github.com
+          git add -A && git commit -qm "results ${{ github.run_id }}" || true
+          git push -f -q "https://x-access-token:${TOKEN}@github.com/${{ github.repository }}" r:results-${{ github.workflow }}

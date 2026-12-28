@@ -1,0 +1,29 @@
+name: site
+# Opens every screen of the website in Chrome at phone and desktop width. Publishes nothing.
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  site:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with: { path: bench }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: mkdir site && python3 -I bench/ci/site_get.py get "$PWD/site/web" && echo "SITE=$PWD/site" >> "$GITHUB_ENV"
+      - name: Screens in a real browser
+        run: |
+          cd bench/ci/site && npm install --no-save --no-audit --no-fund puppeteer-core@24
+          CHROME="$(command -v google-chrome)" node ui_check.mjs "$SITE/web" "$RUNNER_TEMP/ui"
+      - name: Keep the screenshots (branch results-site)
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          [ -f "$RUNNER_TEMP/ui/report.json" ] || exit 0
+          cd "$RUNNER_TEMP/ui"; mkdir s; mv *.jpg s/; mkdir f; mv s/*-000-front.jpg f/
+          git init -q -b results-site; git config user.name ci; git config user.email ci@users.noreply.github.com
+          git add -A; git commit -qm "screens $GITHUB_RUN_ID"; git push -q --force "https://x-access-token:$GH_TOKEN@github.com/$GITHUB_REPOSITORY" results-site

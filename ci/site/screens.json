@@ -1,0 +1,1303 @@
+[
+{
+"n": "tab-home",
+"c": "App.showTab(0)",
+"w": 1200
+},
+{
+"n": "tab-quran",
+"c": "App.showTab(1)",
+"w": 1200
+},
+{
+"n": "tab-adhkar",
+"c": "App.showTab(2)",
+"w": 1200
+},
+{
+"n": "tab-track",
+"c": "App.showTab(3)",
+"w": 1200
+},
+{
+"n": "tab-more",
+"c": "App.showTab(4)",
+"w": 1200
+},
+{
+"n": "HomeEdit",
+"c": "await Q.load(); App.showTab(4); App.push(HomeEdit())"
+},
+{
+"n": "TimesScreen",
+"c": "await Q.load(); App.showTab(4); App.push(TimesScreen())"
+},
+{
+"n": "LocationScreen",
+"c": "await Q.load(); App.showTab(4); App.push(LocationScreen())"
+},
+{
+"n": "OffsetsScreen",
+"c": "await Q.load(); App.showTab(4); App.push(OffsetsScreen())"
+},
+{
+"n": "QiblaScreen",
+"c": "await Q.load(); App.showTab(4); App.push(QiblaScreen())"
+},
+{
+"n": "MuezzinScreen",
+"c": "await Q.load(); App.showTab(4); App.push(MuezzinScreen())"
+},
+{
+"n": "CalendarScreen",
+"c": "await Q.load(); App.showTab(4); App.push(CalendarScreen())"
+},
+{
+"n": "TasbihScreen",
+"c": "await Q.load(); App.showTab(4); App.push(TasbihScreen())"
+},
+{
+"n": "WirdScreen",
+"c": "await Q.load(); App.showTab(4); App.push(WirdScreen())"
+},
+{
+"n": "LibraryHome",
+"c": "await Q.load(); App.showTab(4); App.push(LibraryHome())"
+},
+{
+"n": "AssistantScreen",
+"c": "await Q.load(); App.showTab(4); App.push(AssistantScreen())"
+},
+{
+"n": "HadithHome",
+"c": "await Q.load(); App.showTab(4); App.push(HadithHome())"
+},
+{
+"n": "HadithFavs",
+"c": "await Q.load(); App.showTab(4); App.push(HadithFavs())"
+},
+{
+"n": "BooksHome",
+"c": "await Q.load(); App.showTab(4); App.push(BooksHome())"
+},
+{
+"n": "XBooksHome",
+"c": "await Q.load(); App.showTab(4); App.push(XBooksHome())"
+},
+{
+"n": "FiqhHome",
+"c": "await Q.load(); App.showTab(4); App.push(FiqhHome())"
+},
+{
+"n": "FiqhSearch",
+"c": "await Q.load(); App.showTab(4); App.push(FiqhSearch())"
+},
+{
+"n": "HistoryScreen",
+"c": "await Q.load(); App.showTab(4); App.push(HistoryScreen())"
+},
+{
+"n": "HistoryOrder",
+"c": "await Q.load(); App.showTab(4); App.push(HistoryOrder())"
+},
+{
+"n": "NamesScreen",
+"c": "await Q.load(); App.showTab(4); App.push(NamesScreen())"
+},
+{
+"n": "GuidesHome",
+"c": "await Q.load(); App.showTab(4); App.push(GuidesHome())"
+},
+{
+"n": "RecitersScreen",
+"c": "await Q.load(); App.showTab(4); App.push(RecitersScreen())"
+},
+{
+"n": "RadioScreen",
+"c": "await Q.load(); App.showTab(4); App.push(RadioScreen())"
+},
+{
+"n": "SearchScreen",
+"c": "await Q.load(); App.showTab(4); App.push(SearchScreen())"
+},
+{
+"n": "FavsScreen",
+"c": "await Q.load(); App.showTab(4); App.push(FavsScreen())"
+},
+{
+"n": "AudioScreen",
+"c": "await Q.load(); App.showTab(4); App.push(AudioScreen())"
+},
+{
+"n": "LecturesHome",
+"c": "await Q.load(); App.showTab(4); App.push(LecturesHome())"
+},
+{
+"n": "PodcastsHome",
+"c": "await Q.load(); App.showTab(4); App.push(PodcastsHome())"
+},
+{
+"n": "KidsHome",
+"c": "await Q.load(); App.showTab(4); App.push(KidsHome())"
+},
+{
+"n": "KidsSurahs",
+"c": "await Q.load(); App.showTab(4); App.push(KidsSurahs())"
+},
+{
+"n": "KidsWords",
+"c": "await Q.load(); App.showTab(4); App.push(KidsWords())"
+},
+{
+"n": "KidsWudu",
+"c": "await Q.load(); App.showTab(4); App.push(KidsWudu())"
+},
+{
+"n": "TajweedHome",
+"c": "await Q.load(); App.showTab(4); App.push(TajweedHome())"
+},
+{
+"n": "TajweedColors",
+"c": "await Q.load(); App.showTab(4); App.push(TajweedColors())"
+},
+{
+"n": "TajweedProfile",
+"c": "await Q.load(); App.showTab(4); App.push(TajweedProfile())"
+},
+{
+"n": "TasmeeScreen",
+"c": "await Q.load(); App.showTab(4); App.push(TasmeeScreen())"
+},
+{
+"n": "MuaalemScreen",
+"c": "await Q.load(); App.showTab(4); App.push(MuaalemScreen())"
+},
+{
+"n": "SimilarQuiz",
+"c": "await Q.load(); App.showTab(4); App.push(SimilarQuiz())"
+},
+{
+"n": "PrayersScreen",
+"c": "await Q.load(); App.showTab(4); App.push(PrayersScreen())"
+},
+{
+"n": "FastScreen",
+"c": "await Q.load(); App.showTab(4); App.push(FastScreen())"
+},
+{
+"n": "HabitsScreen",
+"c": "await Q.load(); App.showTab(4); App.push(HabitsScreen())"
+},
+{
+"n": "HisabScreen",
+"c": "await Q.load(); App.showTab(4); App.push(HisabScreen())"
+},
+{
+"n": "AchievementsScreen",
+"c": "await Q.load(); App.showTab(4); App.push(AchievementsScreen())"
+},
+{
+"n": "WeeklyReport",
+"c": "await Q.load(); App.showTab(4); App.push(WeeklyReport())"
+},
+{
+"n": "ZakatScreen",
+"c": "await Q.load(); App.showTab(4); App.push(ZakatScreen())"
+},
+{
+"n": "MawarithScreen",
+"c": "await Q.load(); App.showTab(4); App.push(MawarithScreen())"
+},
+{
+"n": "QuizHub",
+"c": "await Q.load(); App.showTab(4); App.push(QuizHub())"
+},
+{
+"n": "QuizScreen",
+"c": "await Q.load(); App.showTab(4); App.push(QuizScreen())"
+},
+{
+"n": "DailyChallenge",
+"c": "await Q.load(); App.showTab(4); App.push(DailyChallenge())"
+},
+{
+"n": "ReelsScreen",
+"c": "await Q.load(); App.showTab(4); App.push(ReelsScreen())",
+"canvas": 1
+},
+{
+"n": "MoodScreen",
+"c": "await Q.load(); App.showTab(4); App.push(MoodScreen())"
+},
+{
+"n": "MosqueScreen",
+"c": "await Q.load(); App.showTab(4); App.push(MosqueScreen())"
+},
+{
+"n": "GoodDeedScreen",
+"c": "await Q.load(); App.showTab(4); App.push(GoodDeedScreen())"
+},
+{
+"n": "KinScreen",
+"c": "await Q.load(); App.showTab(4); App.push(KinScreen())"
+},
+{
+"n": "OccasionsScreen",
+"c": "await Q.load(); App.showTab(4); App.push(OccasionsScreen())"
+},
+{
+"n": "FajrWakeScreen",
+"c": "await Q.load(); App.showTab(4); App.push(FajrWakeScreen())"
+},
+{
+"n": "FridayScreen",
+"c": "await Q.load(); App.showTab(4); App.push(FridayScreen())"
+},
+{
+"n": "RamadanHome",
+"c": "await Q.load(); App.showTab(4); App.push(RamadanHome())"
+},
+{
+"n": "ImsakiyaScreen",
+"c": "await Q.load(); App.showTab(4); App.push(ImsakiyaScreen())"
+},
+{
+"n": "CardStudio",
+"c": "await Q.load(); App.showTab(4); App.push(CardStudio())"
+},
+{
+"n": "SettingsScreen",
+"c": "await Q.load(); App.showTab(4); App.push(SettingsScreen())"
+},
+{
+"n": "AboutScreen",
+"c": "await Q.load(); App.showTab(4); App.push(AboutScreen())"
+},
+{
+"n": "TestsScreen",
+"c": "await Q.load(); App.showTab(4); App.push(TestsScreen())"
+},
+{
+"n": "M-1441-p1",
+"c": "await Q.load(); P.put('q_ed','hafs');P.put('q_view',0);P.put('q_view_ed',0);P.put('tj_mushaf',false);P.put('q_night',false);P.put('q_paper',0); const r=QuranReader(0); App.showTab(1); App.push(r); ",
+"w": 2600,
+"canvas": 1
+},
+{
+"n": "M-1441-p2",
+"c": "await Q.load(); P.put('q_ed','hafs');P.put('q_view',0);P.put('q_view_ed',0);P.put('tj_mushaf',false);P.put('q_night',false);P.put('q_paper',1); const r=QuranReader(1); App.showTab(1); App.push(r); ",
+"w": 2600,
+"canvas": 1
+},
+{
+"n": "M-1441-p50",
+"c": "await Q.load(); P.put('q_ed','hafs');P.put('q_view',0);P.put('q_view_ed',0);P.put('tj_mushaf',false);P.put('q_night',false);P.put('q_paper',0); const r=QuranReader(49); App.showTab(1); App.push(r); ",
+"w": 2600,
+"canvas": 1
+},
+{
+"n": "M-1441-p604",
+"c": "await Q.load(); P.put('q_ed','hafs');P.put('q_view',0);P.put('q_view_ed',0);P.put('tj_mushaf',false);P.put('q_night',false);P.put('q_paper',0); const r=QuranReader(603); App.showTab(1); App.push(r); ",
+"w": 2600,
+"canvas": 1
+},
+{
+"n": "M-1441-night",
+"c": "await Q.load(); P.put('q_ed','hafs');P.put('q_view',0);P.put('q_view_ed',0);P.put('tj_mushaf',false);P.put('q_night',true);P.put('q_paper',0); const r=QuranReader(105); App.showTab(1); App.push(r); ",
+"w": 2600,
+"canvas": 1
+},
+{
+"n": "M-1405-p1",
+"c": "await Q.load(); P.put('q_ed','hafs');P.put('q_view',4);P.put('q_view_ed',0);P.put('tj_mushaf',false);P.put('q_night',false);P.put('q_paper',0); const r=QuranReader(0); App.showTab(1); App.push(r); ",
+"w": 2600,
+"canvas": 1
+},
+{
+"n": "M-1405-p50",
+"c": "await Q.load(); P.put('q_ed','hafs');P.put('q_view',4);P.put('q_view_ed',0);P.put('tj_mushaf',false);P.put('q_night',false);P.put('q_paper',0); const r=QuranReader(49); App.showTab(1); App.push(r); ",
+"w": 2600,
+"canvas": 1
+},
+{
+"n": "M-1421-p2",
+"c": "await Q.load(); P.put('q_ed','hafs');P.put('q_view',5);P.put('q_view_ed',0);P.put('tj_mushaf',false);P.put('q_night',false);P.put('q_paper',0); const r=QuranReader(1); App.showTab(1); App.push(r); ",
+"w": 2600,
+"canvas": 1
+},
+{
+"n": "M-1421-p106",
+"c": "await Q.load(); P.put('q_ed','hafs');P.put('q_view',5);P.put('q_view_ed',0);P.put('tj_mushaf',false);P.put('q_night',false);P.put('q_paper',0); const r=QuranReader(105); App.showTab(1); App.push(r); ",
+"w": 2600,
+"canvas": 1
+},
+{
+"n": "M-color-p3",
+"c": "await Q.load(); P.put('q_ed','hafs');P.put('q_view',6);P.put('q_view_ed',0);P.put('tj_mushaf',false);P.put('q_night',false);P.put('q_paper',0); const r=QuranReader(2); App.showTab(1); App.push(r); ",
+"w": 2600,
+"canvas": 1
+},
+{
+"n": "M-color-night",
+"c": "await Q.load(); P.put('q_ed','hafs');P.put('q_view',6);P.put('q_view_ed',0);P.put('tj_mushaf',false);P.put('q_night',true);P.put('q_paper',0); const r=QuranReader(49); App.showTab(1); App.push(r); ",
+"w": 2600,
+"canvas": 1
+},
+{
+"n": "M-color-p1",
+"c": "await Q.load(); P.put('q_ed','hafs');P.put('q_view',6);P.put('q_view_ed',0);P.put('tj_mushaf',false);P.put('q_night',false);P.put('q_paper',0); const r=QuranReader(0); App.showTab(1); App.push(r); ",
+"w": 2600,
+"canvas": 1
+},
+{
+"n": "M-lines-p1",
+"c": "await Q.load(); P.put('q_ed','hafs');P.put('q_view',1);P.put('q_view_ed',0);P.put('tj_mushaf',false);P.put('q_night',false);P.put('q_paper',0); const r=QuranReader(0); App.showTab(1); App.push(r); ",
+"w": 2600,
+"canvas": 1
+},
+{
+"n": "M-lines-p50",
+"c": "await Q.load(); P.put('q_ed','hafs');P.put('q_view',1);P.put('q_view_ed',0);P.put('tj_mushaf',false);P.put('q_night',false);P.put('q_paper',0); const r=QuranReader(49); App.showTab(1); App.push(r); ",
+"w": 2600,
+"canvas": 1
+},
+{
+"n": "M-lines-tj",
+"c": "await Q.load(); P.put('q_ed','hafs');P.put('q_view',1);P.put('q_view_ed',0);P.put('tj_mushaf',false);P.put('q_night',false);P.put('q_paper',0);P.put('tj_mushaf',true); const r=QuranReader(49); App.showTab(1); App.push(r); ",
+"w": 2600,
+"canvas": 1
+},
+{
+"n": "M-lines-p604",
+"c": "await Q.load(); P.put('q_ed','hafs');P.put('q_view',1);P.put('q_view_ed',0);P.put('tj_mushaf',false);P.put('q_night',true);P.put('q_paper',0); const r=QuranReader(603); App.showTab(1); App.push(r); ",
+"w": 2600,
+"canvas": 1
+},
+{
+"n": "M-flow",
+"c": "await Q.load(); P.put('q_ed','hafs');P.put('q_view',2);P.put('q_view_ed',0);P.put('tj_mushaf',false);P.put('q_night',false);P.put('q_paper',0); const r=QuranReader(49); App.showTab(1); App.push(r); ",
+"w": 2600,
+"canvas": 1
+},
+{
+"n": "M-flow-tj",
+"c": "await Q.load(); P.put('q_ed','hafs');P.put('q_view',2);P.put('q_view_ed',0);P.put('tj_mushaf',false);P.put('q_night',false);P.put('q_paper',0);P.put('tj_mushaf',true); const r=QuranReader(2); App.showTab(1); App.push(r); ",
+"w": 2600,
+"canvas": 1
+},
+{
+"n": "M-warsh",
+"c": "await Q.load(); P.put('q_ed','warsh');P.put('q_view',0);P.put('q_view_ed',0);P.put('tj_mushaf',false);P.put('q_night',false);P.put('q_paper',0); const r=QuranReader(49); App.showTab(1); App.push(r); ",
+"w": 2600,
+"canvas": 1
+},
+{
+"n": "M-warsh-digital",
+"c": "await Q.load(); P.put('q_ed','warsh');P.put('q_view',1);P.put('q_view_ed',1);P.put('tj_mushaf',false);P.put('q_night',false);P.put('q_paper',0); const r=QuranReader(49); App.showTab(1); App.push(r); ",
+"w": 2600,
+"canvas": 1
+},
+{
+"n": "M-qalun-digital-p1",
+"c": "await Q.load(); P.put('q_ed','qalun');P.put('q_view',1);P.put('q_view_ed',1);P.put('tj_mushaf',false);P.put('q_night',false);P.put('q_paper',0); const r=QuranReader(0); App.showTab(1); App.push(r); ",
+"w": 2600,
+"canvas": 1
+},
+{
+"n": "M-duri-digital",
+"c": "await Q.load(); P.put('q_ed','duri');P.put('q_view',1);P.put('q_view_ed',1);P.put('tj_mushaf',false);P.put('q_night',false);P.put('q_paper',0); const r=QuranReader(105); App.showTab(1); App.push(r); ",
+"w": 2600,
+"canvas": 1
+},
+{
+"n": "M-susi",
+"c": "await Q.load(); P.put('q_ed','susi');P.put('q_view',1);P.put('q_view_ed',0);P.put('tj_mushaf',false);P.put('q_night',false);P.put('q_paper',0); const r=QuranReader(1); App.showTab(1); App.push(r); ",
+"w": 2600,
+"canvas": 1
+},
+{
+"n": "M-bazzi",
+"c": "await Q.load(); P.put('q_ed','bazzi');P.put('q_view',1);P.put('q_view_ed',0);P.put('tj_mushaf',false);P.put('q_night',false);P.put('q_paper',0); const r=QuranReader(49); App.showTab(1); App.push(r); ",
+"w": 2600,
+"canvas": 1
+},
+{
+"n": "M-shubah",
+"c": "await Q.load(); P.put('q_ed','shubah');P.put('q_view',0);P.put('q_view_ed',0);P.put('tj_mushaf',false);P.put('q_night',false);P.put('q_paper',0); const r=QuranReader(49); App.showTab(1); App.push(r); ",
+"w": 2600,
+"canvas": 1
+},
+{
+"n": "M-bars",
+"c": "await Q.load(); P.put('q_ed','hafs');P.put('q_view',0);P.put('q_view_ed',0);P.put('tj_mushaf',false);P.put('q_night',false);P.put('q_paper',0); const r=QuranReader(49); App.showTab(1); App.push(r); await new Promise(x=>setTimeout(x,1500));r.setBars(true)",
+"w": 2600,
+"canvas": 1
+},
+{
+"n": "M-bars-khatma",
+"c": "await Q.load(); P.put('q_ed','hafs');P.put('q_view',0);P.put('q_view_ed',0);P.put('tj_mushaf',false);P.put('q_night',false);P.put('q_paper',0);Khatma.quick(30,\"ختمتي\"); const r=QuranReader(49); App.showTab(1); App.push(r); await new Promise(x=>setTimeout(x,1500));r.setBars(true)",
+"w": 2600,
+"canvas": 1
+},
+{
+"n": "M-ayah-bar",
+"c": "await Q.load(); P.put('q_ed','hafs');P.put('q_view',0);P.put('q_view_ed',0);P.put('tj_mushaf',false);P.put('q_night',false);P.put('q_paper',0); const r=QuranReader(49); App.showTab(1); App.push(r); await new Promise(x=>setTimeout(x,1500));r.pickAyah(Q.ayahOfWord(Q.pageStarts[49])+2)",
+"w": 2600,
+"canvas": 1
+},
+{
+"n": "M-options",
+"c": "await Q.load(); P.put('q_ed','hafs');P.put('q_view',0);P.put('q_view_ed',0);P.put('tj_mushaf',false);P.put('q_night',false);P.put('q_paper',0); const r=QuranReader(49); App.showTab(1); App.push(r); await new Promise(x=>setTimeout(x,1500));r.options()",
+"w": 2600,
+"canvas": 1
+},
+{
+"n": "M-editions",
+"c": "await Q.load(); P.put('q_ed','hafs');P.put('q_view',0);P.put('q_view_ed',0);P.put('tj_mushaf',false);P.put('q_night',false);P.put('q_paper',0); const r=QuranReader(49); App.showTab(1); App.push(r); await new Promise(x=>setTimeout(x,1500));App.push(EditionPicker(r)); await new Promise(x=>setTimeout(x,1500))",
+"w": 2600,
+"canvas": 1
+},
+{
+"n": "M-turn",
+"c": "await Q.load(); P.put('q_ed','hafs');P.put('q_view',0);P.put('q_view_ed',0);P.put('tj_mushaf',false);P.put('q_night',false);P.put('q_paper',0); const r=QuranReader(49); App.showTab(1); App.push(r); await new Promise(x=>setTimeout(x,1500));r.turn(1)",
+"w": 2600,
+"canvas": 1
+},
+{
+"n": "M-tafsir-under",
+"c": "await Q.load(); P.put('q_ed','hafs');P.put('q_view',0);P.put('q_view_ed',0);P.put('tj_mushaf',false);P.put('q_night',false);P.put('q_paper',0);P.put('q_tafsir_inline',true); const r=QuranReader(49); App.showTab(1); App.push(r); await new Promise(x=>setTimeout(x,1500));r.setBars(true); P.put('q_tafsir_inline',false)",
+"w": 2600,
+"canvas": 1
+},
+{
+"n": "M-jump",
+"c": "await Q.load(); P.put('q_ed','hafs');P.put('q_view',0);P.put('q_view_ed',0);P.put('tj_mushaf',false);P.put('q_night',false);P.put('q_paper',0); const r=QuranReader(49); App.showTab(1); App.push(r); await new Promise(x=>setTimeout(x,1500));r.jump()",
+"w": 2600,
+"canvas": 1
+},
+{
+"n": "M-focus",
+"c": "await Q.load(); P.put('q_ed','hafs');P.put('q_view',0);P.put('q_view_ed',0);P.put('tj_mushaf',false);P.put('q_night',false);P.put('q_paper',0); const r=QuranReader(49); App.showTab(1); App.push(r); await new Promise(x=>setTimeout(x,1500));r.focusMenu()",
+"w": 2600,
+"canvas": 1
+},
+{
+"n": "q-juz",
+"c": "App.showTab(1); await new Promise(r=>setTimeout(r,500)); document.querySelectorAll('#main .chip')[1].click()",
+"w": 700
+},
+{
+"n": "q-search",
+"c": "App.showTab(1); await new Promise(r=>setTimeout(r,500)); document.querySelectorAll('#main .chip')[3].click(); await new Promise(r=>setTimeout(r,500)); const i=document.querySelector('#main .input'); i.value='الصبر'; i.dispatchEvent(new Event('input'))",
+"w": 1500
+},
+{
+"n": "AyahSheet",
+"c": "await Q.load(); App.push(QuranReader(1)); AyahSheet(8)",
+"w": 1500
+},
+{
+"n": "AdhkarReader",
+"c": "App.push(AdhkarReader(0))"
+},
+{
+"n": "DuasScreen",
+"c": "await Q.load();App.push(DuasScreen(0))"
+},
+{
+"n": "Collection",
+"c": "await HadithLib.loadMeta(); App.push(CollectionScreen(1))"
+},
+{
+"n": "HBook",
+"c": "await HadithLib.loadMeta(); App.push(HBookScreen(1,0))",
+"w": 900
+},
+{
+"n": "Topic",
+"c": "await HadithLib.loadMeta(); App.push(TopicScreen(0))"
+},
+{
+"n": "HadithSearch",
+"c": "App.push(HadithSearch(1))"
+},
+{
+"n": "BookIndex-x_siyar_03",
+"c": "App.push(BookIndex('x_siyar_03'))",
+"w": 900
+},
+{
+"n": "BookIndex-x_tabaqat_03",
+"c": "App.push(BookIndex('x_tabaqat_03'))",
+"w": 900
+},
+{
+"n": "BookIndex-x_ibn_hibban_01",
+"c": "App.push(BookIndex('x_ibn_hibban_01'))",
+"w": 900
+},
+{
+"n": "BookIndex-x_qurtubi_02",
+"c": "App.push(BookIndex('x_qurtubi_02'))",
+"w": 900
+},
+{
+"n": "BookIndex-x_tahrir_02",
+"c": "App.push(BookIndex('x_tahrir_02'))",
+"w": 900
+},
+{
+"n": "BookIndex-x_majmu_fatawa_01",
+"c": "App.push(BookIndex('x_majmu_fatawa_01'))",
+"w": 900
+},
+{
+"n": "BookIndex-adhkar_nawawi",
+"c": "App.push(BookIndex('adhkar_nawawi'))",
+"w": 900
+},
+{
+"n": "BookReader-ibn_kathir",
+"c": "App.push(BookReader('x_ibn_kathir_01',2))",
+"w": 900
+},
+{
+"n": "BookReader-hibban",
+"c": "App.push(BookReader('x_ibn_hibban_01',5))",
+"w": 900
+},
+{
+"n": "BookReader-siyar",
+"c": "App.push(BookReader('x_siyar_03',0))",
+"w": 900
+},
+{
+"n": "BookSearch",
+"c": "await Books.load(); App.push(BookSearch('risala','الصلاة'))",
+"w": 2500
+},
+{
+"n": "BooksHome-used",
+"c": "P.put('bk_last','bulugh');P.put('bk_seen_tafsir_saadi',40);P.put('bk_seen_risala',9); App.push(BooksHome())",
+"w": 700
+},
+{
+"n": "BookReader-own",
+"c": "App.push(BookReader('bulugh',3))",
+"w": 700
+},
+{
+"n": "Narr",
+"c": "Narr.settings()",
+"w": 2200
+},
+{
+"n": "FiqhHadith",
+"c": "await Fiqh.load(); App.push(FiqhHadith(3))",
+"w": 900
+},
+{
+"n": "FiqhSearch-run",
+"c": "await Fiqh.load(); App.push(FiqhSearch('المسح على الخفين'))",
+"w": 1500
+},
+{
+"n": "Story-book",
+"c": "P.put('st_tab',1); App.push(StoryScreen(0,0))",
+"w": 1200
+},
+{
+"n": "Story-ayat",
+"c": "P.put('st_tab',2); App.push(StoryScreen(0,0))",
+"w": 900
+},
+{
+"n": "Story-tale",
+"c": "P.put('st_tab',0); App.push(StoryScreen(0,1))",
+"w": 900
+},
+{
+"n": "Scene-0-2",
+"c": "P.put('gd_anim',true); P.put('gd_0',2); App.push(GuideScreen(0))",
+"w": 2600,
+"canvas": 1
+},
+{
+"n": "Scene-1-3",
+"c": "P.put('gd_anim',true); P.put('gd_1',3); App.push(GuideScreen(1))",
+"w": 2600,
+"canvas": 1
+},
+{
+"n": "Scene-2-4",
+"c": "P.put('gd_anim',true); P.put('gd_2',4); App.push(GuideScreen(2))",
+"w": 2600,
+"canvas": 1
+},
+{
+"n": "Scene-3-5",
+"c": "P.put('gd_anim',true); P.put('gd_3',5); App.push(GuideScreen(3))",
+"w": 2600,
+"canvas": 1
+},
+{
+"n": "Scene-4-2",
+"c": "P.put('gd_anim',true); P.put('gd_4',2); App.push(GuideScreen(4))",
+"w": 2600,
+"canvas": 1
+},
+{
+"n": "Scene-4-5",
+"c": "P.put('gd_anim',true); P.put('gd_4',5); App.push(GuideScreen(4))",
+"w": 2600,
+"canvas": 1
+},
+{
+"n": "Scene-5-4",
+"c": "P.put('gd_anim',true); P.put('gd_5',4); App.push(GuideScreen(5))",
+"w": 2600,
+"canvas": 1
+},
+{
+"n": "Scene-5-6",
+"c": "P.put('gd_anim',true); P.put('gd_5',6); App.push(GuideScreen(5))",
+"w": 2600,
+"canvas": 1
+},
+{
+"n": "Scene-6-0",
+"c": "P.put('gd_anim',true); P.put('gd_6',0); App.push(GuideScreen(6))",
+"w": 2600,
+"canvas": 1
+},
+{
+"n": "Guide-pic",
+"c": "P.put('gd_anim',false); P.put('gd_3',4); App.push(GuideScreen(3))",
+"w": 900
+},
+{
+"n": "Cartoon-0",
+"c": "P.put('cart_tts',false); App.push(CartoonScreen(3))",
+"w": 1500,
+"canvas": 1
+},
+{
+"n": "Cartoon-mid",
+"c": "P.put('cart_tts',false); App.push(CartoonScreen(5)); await new Promise(r=>setTimeout(r,300)); const k=document.querySelector('input.range'); k.value=40000; k.dispatchEvent(new Event('input')); k.dispatchEvent(new Event('change'))",
+"w": 2600,
+"canvas": 1
+},
+{
+"n": "Cartoon-wudu",
+"c": "P.put('cart_tts',false); App.push(CartoonScreen(2)); await new Promise(r=>setTimeout(r,300)); const k=document.querySelector('input.range'); k.value=18000; k.dispatchEvent(new Event('input')); k.dispatchEvent(new Event('change'))",
+"w": 2600,
+"canvas": 1
+},
+{
+"n": "FiqhBook",
+"c": "await Fiqh.load(); App.push(FiqhBook(0))"
+},
+{
+"n": "FiqhChapter",
+"c": "await Fiqh.load(); App.push(FiqhChapter(0,0))"
+},
+{
+"n": "Stories-prophets",
+"c": "App.push(StoriesHome(0))"
+},
+{
+"n": "Stories-righteous",
+"c": "App.push(StoriesHome(1))"
+},
+{
+"n": "Story",
+"c": "App.push(StoryScreen(0,10))"
+},
+{
+"n": "GuideScreen",
+"c": "App.push(GuideScreen(0))"
+},
+{
+"n": "Ask-0",
+"c": "P.put('assist_smart',false); Ask.forget(); App.showTab(4); App.push(AssistantScreen('ما فضل الصبر على البلاء؟'))",
+"w": 9000
+},
+{
+"n": "Ask-1",
+"c": "P.put('assist_smart',false); Ask.forget(); App.showTab(4); App.push(AssistantScreen('الصلاة الجاية امتى؟'))",
+"w": 3500
+},
+{
+"n": "Ask-2",
+"c": "P.put('assist_smart',false); Ask.forget(); App.showTab(4); App.push(AssistantScreen('احاديث عن الصدقة'))",
+"w": 3500
+},
+{
+"n": "Ask-3",
+"c": "P.put('assist_smart',false); Ask.forget(); App.showTab(4); App.push(AssistantScreen('امتى رمضان؟'))",
+"w": 3500
+},
+{
+"n": "HadithView",
+"c": "await HadithLib.loadMeta(); App.push(HadithView(1,'1'))",
+"w": 900
+},
+{
+"n": "HadithSearch-run",
+"c": "await HadithLib.loadMeta(); App.push(HadithSearch(1,'النيات'))",
+"w": 2500
+},
+{
+"n": "HadithFavs-1",
+"c": "await HadithLib.loadMeta(); const R=await HadithLib.load(110); P.put('h_favs',[]); HadithLib.toggleFav(110,R[3].n,R[3].t); Had.setNote(110,R[3],'ملاحظة للتجربة'); App.push(HadithFavs())",
+"w": 900
+},
+{
+"n": "Reciter",
+"c": "App.push(ReciterScreen((await Reciters.load())[0]))"
+},
+{
+"n": "KidsList",
+"c": "App.push(KidsList(0))"
+},
+{
+"n": "KidsStory",
+"c": "const d=await Kids.load(); App.push(KidsStory(d.stories[0].id,0))"
+},
+{
+"n": "TajweedLesson",
+"c": "App.push(TajweedLesson(0))"
+},
+{
+"n": "TajweedQuiz",
+"c": "App.push(TajweedQuiz(0))"
+},
+{
+"n": "Hifz-new",
+"c": "await Hifz.ready(); ['hz_plan','hz_segs','hz_mem','hz_log','hz_weak','hz_slip','tjc_stats','tjc_best','hz_new_day'].forEach(k=>P.del(k));App.showTab(4); App.push(HifzHome())",
+"w": 700
+},
+{
+"n": "Hifz-home",
+"c": "await Hifz.ready(); ['hz_plan','hz_segs','hz_mem','hz_log','hz_weak','hz_slip','tjc_stats','tjc_best','hz_new_day'].forEach(k=>P.del(k));P.put('hz_plan',{amount:1,order:1,start:113,load:1}); Hifz.addMem(Q.surahFirst[77],Q.surahFirst[84]); Hifz.addNew(Q.surahFirst[113],Q.surahFirst[113]+5,4); { const s=Hifz.segs(); s.forEach((o,i)=>{ if(i<14&&!o.lr) o.due=dayOff(i<4?-2:0); }); Hifz.save(s); } P.del('hz_new_day'); Hifz.weak(5680,3); Hifz.weak(5680,3); Hifz.weak(5700,1); Hifz.log('r',3); { const l=P.get('hz_log',{}); for(let i=1;i<9;i++) l[dayOff(-i)]={n:5,r:i%4,t:1}; P.put('hz_log',l); }App.showTab(4); App.push(HifzHome())",
+"w": 700
+},
+{
+"n": "Hifz-home2",
+"c": "document.getElementById('main').scrollTop=780"
+},
+{
+"n": "Hifz-home3",
+"c": "document.getElementById('main').scrollTop=1700"
+},
+{
+"n": "Hifz-home4",
+"c": "document.getElementById('main').scrollTop=9999"
+},
+{
+"n": "HifzSetup",
+"c": "await Hifz.ready(); ['hz_plan','hz_segs','hz_mem','hz_log','hz_weak','hz_slip','tjc_stats','tjc_best','hz_new_day'].forEach(k=>P.del(k));P.put('hz_plan',{amount:1,order:1,start:113,load:1}); Hifz.addMem(Q.surahFirst[77],Q.surahFirst[84]); Hifz.addNew(Q.surahFirst[113],Q.surahFirst[113]+5,4); { const s=Hifz.segs(); s.forEach((o,i)=>{ if(i<14&&!o.lr) o.due=dayOff(i<4?-2:0); }); Hifz.save(s); } P.del('hz_new_day'); Hifz.weak(5680,3); Hifz.weak(5680,3); Hifz.weak(5700,1); Hifz.log('r',3); { const l=P.get('hz_log',{}); for(let i=1;i<9;i++) l[dayOff(-i)]={n:5,r:i%4,t:1}; P.put('hz_log',l); }App.showTab(4); App.push(HifzSetup())",
+"w": 600
+},
+{
+"n": "HifzMap",
+"c": "await Hifz.ready(); ['hz_plan','hz_segs','hz_mem','hz_log','hz_weak','hz_slip','tjc_stats','tjc_best','hz_new_day'].forEach(k=>P.del(k));P.put('hz_plan',{amount:1,order:1,start:113,load:1}); Hifz.addMem(Q.surahFirst[77],Q.surahFirst[84]); Hifz.addNew(Q.surahFirst[113],Q.surahFirst[113]+5,4); { const s=Hifz.segs(); s.forEach((o,i)=>{ if(i<14&&!o.lr) o.due=dayOff(i<4?-2:0); }); Hifz.save(s); } P.del('hz_new_day'); Hifz.weak(5680,3); Hifz.weak(5680,3); Hifz.weak(5700,1); Hifz.log('r',3); { const l=P.get('hz_log',{}); for(let i=1;i<9;i++) l[dayOff(-i)]={n:5,r:i%4,t:1}; P.put('hz_log',l); }App.showTab(4); App.push(HifzMap())",
+"w": 600
+},
+{
+"n": "HifzStats",
+"c": "await Hifz.ready(); ['hz_plan','hz_segs','hz_mem','hz_log','hz_weak','hz_slip','tjc_stats','tjc_best','hz_new_day'].forEach(k=>P.del(k));P.put('hz_plan',{amount:1,order:1,start:113,load:1}); Hifz.addMem(Q.surahFirst[77],Q.surahFirst[84]); Hifz.addNew(Q.surahFirst[113],Q.surahFirst[113]+5,4); { const s=Hifz.segs(); s.forEach((o,i)=>{ if(i<14&&!o.lr) o.due=dayOff(i<4?-2:0); }); Hifz.save(s); } P.del('hz_new_day'); Hifz.weak(5680,3); Hifz.weak(5680,3); Hifz.weak(5700,1); Hifz.log('r',3); { const l=P.get('hz_log',{}); for(let i=1;i<9;i++) l[dayOff(-i)]={n:5,r:i%4,t:1}; P.put('hz_log',l); }App.showTab(4); App.push(HifzStats())",
+"w": 600
+},
+{
+"n": "HifzWeak",
+"c": "await Hifz.ready(); ['hz_plan','hz_segs','hz_mem','hz_log','hz_weak','hz_slip','tjc_stats','tjc_best','hz_new_day'].forEach(k=>P.del(k));P.put('hz_plan',{amount:1,order:1,start:113,load:1}); Hifz.addMem(Q.surahFirst[77],Q.surahFirst[84]); Hifz.addNew(Q.surahFirst[113],Q.surahFirst[113]+5,4); { const s=Hifz.segs(); s.forEach((o,i)=>{ if(i<14&&!o.lr) o.due=dayOff(i<4?-2:0); }); Hifz.save(s); } P.del('hz_new_day'); Hifz.weak(5680,3); Hifz.weak(5680,3); Hifz.weak(5700,1); Hifz.log('r',3); { const l=P.get('hz_log',{}); for(let i=1;i<9;i++) l[dayOff(-i)]={n:5,r:i%4,t:1}; P.put('hz_log',l); }App.showTab(4); App.push(HifzWeak())",
+"w": 600
+},
+{
+"n": "HifzQuiz",
+"c": "await Hifz.ready(); ['hz_plan','hz_segs','hz_mem','hz_log','hz_weak','hz_slip','tjc_stats','tjc_best','hz_new_day'].forEach(k=>P.del(k));P.put('hz_plan',{amount:1,order:1,start:113,load:1}); Hifz.addMem(Q.surahFirst[77],Q.surahFirst[84]); Hifz.addNew(Q.surahFirst[113],Q.surahFirst[113]+5,4); { const s=Hifz.segs(); s.forEach((o,i)=>{ if(i<14&&!o.lr) o.due=dayOff(i<4?-2:0); }); Hifz.save(s); } P.del('hz_new_day'); Hifz.weak(5680,3); Hifz.weak(5680,3); Hifz.weak(5700,1); Hifz.log('r',3); { const l=P.get('hz_log',{}); for(let i=1;i<9;i++) l[dayOff(-i)]={n:5,r:i%4,t:1}; P.put('hz_log',l); }App.showTab(4); App.push(HifzQuiz())",
+"w": 600
+},
+{
+"n": "QuickReview",
+"c": "await Hifz.ready(); ['hz_plan','hz_segs','hz_mem','hz_log','hz_weak','hz_slip','tjc_stats','tjc_best','hz_new_day'].forEach(k=>P.del(k));P.put('hz_plan',{amount:1,order:1,start:113,load:1}); Hifz.addMem(Q.surahFirst[77],Q.surahFirst[84]); Hifz.addNew(Q.surahFirst[113],Q.surahFirst[113]+5,4); { const s=Hifz.segs(); s.forEach((o,i)=>{ if(i<14&&!o.lr) o.due=dayOff(i<4?-2:0); }); Hifz.save(s); } P.del('hz_new_day'); Hifz.weak(5680,3); Hifz.weak(5680,3); Hifz.weak(5700,1); Hifz.log('r',3); { const l=P.get('hz_log',{}); for(let i=1;i<9;i++) l[dayOff(-i)]={n:5,r:i%4,t:1}; P.put('hz_log',l); }App.showTab(4); App.push(QuickReview())",
+"w": 600
+},
+{
+"n": "ReviewPlan",
+"c": "await Hifz.ready(); ['hz_plan','hz_segs','hz_mem','hz_log','hz_weak','hz_slip','tjc_stats','tjc_best','hz_new_day'].forEach(k=>P.del(k));P.put('hz_plan',{amount:1,order:1,start:113,load:1}); Hifz.addMem(Q.surahFirst[77],Q.surahFirst[84]); Hifz.addNew(Q.surahFirst[113],Q.surahFirst[113]+5,4); { const s=Hifz.segs(); s.forEach((o,i)=>{ if(i<14&&!o.lr) o.due=dayOff(i<4?-2:0); }); Hifz.save(s); } P.del('hz_new_day'); Hifz.weak(5680,3); Hifz.weak(5680,3); Hifz.weak(5700,1); Hifz.log('r',3); { const l=P.get('hz_log',{}); for(let i=1;i<9;i++) l[dayOff(-i)]={n:5,r:i%4,t:1}; P.put('hz_log',l); }App.showTab(4); App.push(ReviewPlan())",
+"w": 600
+},
+{
+"n": "TajweedProfile",
+"c": "await Hifz.ready(); ['hz_plan','hz_segs','hz_mem','hz_log','hz_weak','hz_slip','tjc_stats','tjc_best','hz_new_day'].forEach(k=>P.del(k));P.put('hz_plan',{amount:1,order:1,start:113,load:1}); Hifz.addMem(Q.surahFirst[77],Q.surahFirst[84]); Hifz.addNew(Q.surahFirst[113],Q.surahFirst[113]+5,4); { const s=Hifz.segs(); s.forEach((o,i)=>{ if(i<14&&!o.lr) o.due=dayOff(i<4?-2:0); }); Hifz.save(s); } P.del('hz_new_day'); Hifz.weak(5680,3); Hifz.weak(5680,3); Hifz.weak(5700,1); Hifz.log('r',3); { const l=P.get('hz_log',{}); for(let i=1;i<9;i++) l[dayOff(-i)]={n:5,r:i%4,t:1}; P.put('hz_log',l); }App.showTab(4); App.push(TajweedProfile())",
+"w": 600
+},
+{
+"n": "HifzSession-listen",
+"c": "await Hifz.ready(); ['hz_plan','hz_segs','hz_mem','hz_log','hz_weak','hz_slip','tjc_stats','tjc_best','hz_new_day'].forEach(k=>P.del(k));P.put('hz_plan',{amount:1,order:1,start:113,load:1}); Hifz.addMem(Q.surahFirst[77],Q.surahFirst[84]); Hifz.addNew(Q.surahFirst[113],Q.surahFirst[113]+5,4); { const s=Hifz.segs(); s.forEach((o,i)=>{ if(i<14&&!o.lr) o.due=dayOff(i<4?-2:0); }); Hifz.save(s); } P.del('hz_new_day'); Hifz.weak(5680,3); Hifz.weak(5680,3); Hifz.weak(5700,1); Hifz.log('r',3); { const l=P.get('hz_log',{}); for(let i=1;i<9;i++) l[dayOff(-i)]={n:5,r:i%4,t:1}; P.put('hz_log',l); }App.showTab(4); App.push(HifzSession(0,6,0,null,0))",
+"w": 600
+},
+{
+"n": "HifzSession-read",
+"c": "await Hifz.ready(); ['hz_plan','hz_segs','hz_mem','hz_log','hz_weak','hz_slip','tjc_stats','tjc_best','hz_new_day'].forEach(k=>P.del(k));P.put('hz_plan',{amount:1,order:1,start:113,load:1}); Hifz.addMem(Q.surahFirst[77],Q.surahFirst[84]); Hifz.addNew(Q.surahFirst[113],Q.surahFirst[113]+5,4); { const s=Hifz.segs(); s.forEach((o,i)=>{ if(i<14&&!o.lr) o.due=dayOff(i<4?-2:0); }); Hifz.save(s); } P.del('hz_new_day'); Hifz.weak(5680,3); Hifz.weak(5680,3); Hifz.weak(5700,1); Hifz.log('r',3); { const l=P.get('hz_log',{}); for(let i=1;i<9;i++) l[dayOff(-i)]={n:5,r:i%4,t:1}; P.put('hz_log',l); }App.showTab(4); App.push(HifzSession(0,6,0,null,1))",
+"w": 600
+},
+{
+"n": "HifzSession-hide",
+"c": "await Hifz.ready(); ['hz_plan','hz_segs','hz_mem','hz_log','hz_weak','hz_slip','tjc_stats','tjc_best','hz_new_day'].forEach(k=>P.del(k));P.put('hz_plan',{amount:1,order:1,start:113,load:1}); Hifz.addMem(Q.surahFirst[77],Q.surahFirst[84]); Hifz.addNew(Q.surahFirst[113],Q.surahFirst[113]+5,4); { const s=Hifz.segs(); s.forEach((o,i)=>{ if(i<14&&!o.lr) o.due=dayOff(i<4?-2:0); }); Hifz.save(s); } P.del('hz_new_day'); Hifz.weak(5680,3); Hifz.weak(5680,3); Hifz.weak(5700,1); Hifz.log('r',3); { const l=P.get('hz_log',{}); for(let i=1;i<9;i++) l[dayOff(-i)]={n:5,r:i%4,t:1}; P.put('hz_log',l); }App.showTab(4); App.push(HifzSession(0,6,0,null,2))",
+"w": 600
+},
+{
+"n": "HifzSession-recite",
+"c": "await Hifz.ready(); ['hz_plan','hz_segs','hz_mem','hz_log','hz_weak','hz_slip','tjc_stats','tjc_best','hz_new_day'].forEach(k=>P.del(k));P.put('hz_plan',{amount:1,order:1,start:113,load:1}); Hifz.addMem(Q.surahFirst[77],Q.surahFirst[84]); Hifz.addNew(Q.surahFirst[113],Q.surahFirst[113]+5,4); { const s=Hifz.segs(); s.forEach((o,i)=>{ if(i<14&&!o.lr) o.due=dayOff(i<4?-2:0); }); Hifz.save(s); } P.del('hz_new_day'); Hifz.weak(5680,3); Hifz.weak(5680,3); Hifz.weak(5700,1); Hifz.log('r',3); { const l=P.get('hz_log',{}); for(let i=1;i<9;i++) l[dayOff(-i)]={n:5,r:i%4,t:1}; P.put('hz_log',l); }App.showTab(4); App.push(HifzSession(0,6,0,null,3))",
+"w": 600
+},
+{
+"n": "HifzSession-result",
+"c": "await Hifz.ready(); ['hz_plan','hz_segs','hz_mem','hz_log','hz_weak','hz_slip','tjc_stats','tjc_best','hz_new_day'].forEach(k=>P.del(k));P.put('hz_plan',{amount:1,order:1,start:113,load:1}); Hifz.addMem(Q.surahFirst[77],Q.surahFirst[84]); Hifz.addNew(Q.surahFirst[113],Q.surahFirst[113]+5,4); { const s=Hifz.segs(); s.forEach((o,i)=>{ if(i<14&&!o.lr) o.due=dayOff(i<4?-2:0); }); Hifz.save(s); } P.del('hz_new_day'); Hifz.weak(5680,3); Hifz.weak(5680,3); Hifz.weak(5700,1); Hifz.log('r',3); { const l=P.get('hz_log',{}); for(let i=1;i<9;i++) l[dayOff(-i)]={n:5,r:i%4,t:1}; P.put('hz_log',l); }App.showTab(4); const s=HifzSession(0,6,2,null,3); App.push(s); await new Promise(r=>setTimeout(r,400)); [...document.querySelectorAll('.chip')].find(x=>x.textContent==='اختبار بالكتابة').click(); await new Promise(r=>setTimeout(r,300)); document.querySelector('.sheet textarea').value='بسم الله الرحمن الرحيم الحمد لله رب العالمين الرحمن الرحيم مالك يوم الدين اياك نستعين واياك نعبد اهدنا السراط المستقيم صراط الذين انعمت عليهم غير المغضوب عليهم'; document.querySelector('.sheet .btn.pri').click()",
+"w": 700
+},
+{
+"n": "RepeatCoach",
+"c": "await Hifz.ready(); ['hz_plan','hz_segs','hz_mem','hz_log','hz_weak','hz_slip','tjc_stats','tjc_best','hz_new_day'].forEach(k=>P.del(k));P.put('hz_plan',{amount:1,order:1,start:113,load:1}); Hifz.addMem(Q.surahFirst[77],Q.surahFirst[84]); Hifz.addNew(Q.surahFirst[113],Q.surahFirst[113]+5,4); { const s=Hifz.segs(); s.forEach((o,i)=>{ if(i<14&&!o.lr) o.due=dayOff(i<4?-2:0); }); Hifz.save(s); } P.del('hz_new_day'); Hifz.weak(5680,3); Hifz.weak(5680,3); Hifz.weak(5700,1); Hifz.log('r',3); { const l=P.get('hz_log',{}); for(let i=1;i<9;i++) l[dayOff(-i)]={n:5,r:i%4,t:1}; P.put('hz_log',l); }App.showTab(4); App.push(RepeatCoach(0,6,0))",
+"w": 600
+},
+{
+"n": "RepeatCoach-2",
+"c": "await Hifz.ready(); ['hz_plan','hz_segs','hz_mem','hz_log','hz_weak','hz_slip','tjc_stats','tjc_best','hz_new_day'].forEach(k=>P.del(k));P.put('hz_plan',{amount:1,order:1,start:113,load:1}); Hifz.addMem(Q.surahFirst[77],Q.surahFirst[84]); Hifz.addNew(Q.surahFirst[113],Q.surahFirst[113]+5,4); { const s=Hifz.segs(); s.forEach((o,i)=>{ if(i<14&&!o.lr) o.due=dayOff(i<4?-2:0); }); Hifz.save(s); } P.del('hz_new_day'); Hifz.weak(5680,3); Hifz.weak(5680,3); Hifz.weak(5700,1); Hifz.log('r',3); { const l=P.get('hz_log',{}); for(let i=1;i<9;i++) l[dayOff(-i)]={n:5,r:i%4,t:1}; P.put('hz_log',l); }App.showTab(4); App.push(RepeatCoach(0,6,1))",
+"w": 600
+},
+{
+"n": "PartnerTasmee",
+"c": "await Hifz.ready(); ['hz_plan','hz_segs','hz_mem','hz_log','hz_weak','hz_slip','tjc_stats','tjc_best','hz_new_day'].forEach(k=>P.del(k));P.put('hz_plan',{amount:1,order:1,start:113,load:1}); Hifz.addMem(Q.surahFirst[77],Q.surahFirst[84]); Hifz.addNew(Q.surahFirst[113],Q.surahFirst[113]+5,4); { const s=Hifz.segs(); s.forEach((o,i)=>{ if(i<14&&!o.lr) o.due=dayOff(i<4?-2:0); }); Hifz.save(s); } P.del('hz_new_day'); Hifz.weak(5680,3); Hifz.weak(5680,3); Hifz.weak(5700,1); Hifz.log('r',3); { const l=P.get('hz_log',{}); for(let i=1;i<9;i++) l[dayOff(-i)]={n:5,r:i%4,t:1}; P.put('hz_log',l); }App.showTab(4); App.push(PartnerTasmee(0,6))",
+"w": 500
+},
+{
+"n": "RecordCompare",
+"c": "await Hifz.ready(); ['hz_plan','hz_segs','hz_mem','hz_log','hz_weak','hz_slip','tjc_stats','tjc_best','hz_new_day'].forEach(k=>P.del(k));P.put('hz_plan',{amount:1,order:1,start:113,load:1}); Hifz.addMem(Q.surahFirst[77],Q.surahFirst[84]); Hifz.addNew(Q.surahFirst[113],Q.surahFirst[113]+5,4); { const s=Hifz.segs(); s.forEach((o,i)=>{ if(i<14&&!o.lr) o.due=dayOff(i<4?-2:0); }); Hifz.save(s); } P.del('hz_new_day'); Hifz.weak(5680,3); Hifz.weak(5680,3); Hifz.weak(5700,1); Hifz.log('r',3); { const l=P.get('hz_log',{}); for(let i=1;i<9;i++) l[dayOff(-i)]={n:5,r:i%4,t:1}; P.put('hz_log',l); }App.showTab(4); App.push(RecordCompare(0,6))",
+"w": 500
+},
+{
+"n": "AyahOrder",
+"c": "await Hifz.ready(); ['hz_plan','hz_segs','hz_mem','hz_log','hz_weak','hz_slip','tjc_stats','tjc_best','hz_new_day'].forEach(k=>P.del(k));P.put('hz_plan',{amount:1,order:1,start:113,load:1}); Hifz.addMem(Q.surahFirst[77],Q.surahFirst[84]); Hifz.addNew(Q.surahFirst[113],Q.surahFirst[113]+5,4); { const s=Hifz.segs(); s.forEach((o,i)=>{ if(i<14&&!o.lr) o.due=dayOff(i<4?-2:0); }); Hifz.save(s); } P.del('hz_new_day'); Hifz.weak(5680,3); Hifz.weak(5680,3); Hifz.weak(5700,1); Hifz.log('r',3); { const l=P.get('hz_log',{}); for(let i=1;i<9;i++) l[dayOff(-i)]={n:5,r:i%4,t:1}; P.put('hz_log',l); }App.showTab(4); App.push(AyahOrder(0,6))",
+"w": 500
+},
+{
+"n": "AlternateRecite",
+"c": "await Hifz.ready(); ['hz_plan','hz_segs','hz_mem','hz_log','hz_weak','hz_slip','tjc_stats','tjc_best','hz_new_day'].forEach(k=>P.del(k));P.put('hz_plan',{amount:1,order:1,start:113,load:1}); Hifz.addMem(Q.surahFirst[77],Q.surahFirst[84]); Hifz.addNew(Q.surahFirst[113],Q.surahFirst[113]+5,4); { const s=Hifz.segs(); s.forEach((o,i)=>{ if(i<14&&!o.lr) o.due=dayOff(i<4?-2:0); }); Hifz.save(s); } P.del('hz_new_day'); Hifz.weak(5680,3); Hifz.weak(5680,3); Hifz.weak(5700,1); Hifz.log('r',3); { const l=P.get('hz_log',{}); for(let i=1;i<9;i++) l[dayOff(-i)]={n:5,r:i%4,t:1}; P.put('hz_log',l); }App.showTab(4); App.push(AlternateRecite(0,6))",
+"w": 500
+},
+{
+"n": "TypeRecall",
+"c": "await Hifz.ready(); ['hz_plan','hz_segs','hz_mem','hz_log','hz_weak','hz_slip','tjc_stats','tjc_best','hz_new_day'].forEach(k=>P.del(k));P.put('hz_plan',{amount:1,order:1,start:113,load:1}); Hifz.addMem(Q.surahFirst[77],Q.surahFirst[84]); Hifz.addNew(Q.surahFirst[113],Q.surahFirst[113]+5,4); { const s=Hifz.segs(); s.forEach((o,i)=>{ if(i<14&&!o.lr) o.due=dayOff(i<4?-2:0); }); Hifz.save(s); } P.del('hz_new_day'); Hifz.weak(5680,3); Hifz.weak(5680,3); Hifz.weak(5700,1); Hifz.log('r',3); { const l=P.get('hz_log',{}); for(let i=1;i<9;i++) l[dayOff(-i)]={n:5,r:i%4,t:1}; P.put('hz_log',l); }App.showTab(4); App.push(TypeRecall(0,6))",
+"w": 500
+},
+{
+"n": "WordReveal",
+"c": "await Hifz.ready(); ['hz_plan','hz_segs','hz_mem','hz_log','hz_weak','hz_slip','tjc_stats','tjc_best','hz_new_day'].forEach(k=>P.del(k));P.put('hz_plan',{amount:1,order:1,start:113,load:1}); Hifz.addMem(Q.surahFirst[77],Q.surahFirst[84]); Hifz.addNew(Q.surahFirst[113],Q.surahFirst[113]+5,4); { const s=Hifz.segs(); s.forEach((o,i)=>{ if(i<14&&!o.lr) o.due=dayOff(i<4?-2:0); }); Hifz.save(s); } P.del('hz_new_day'); Hifz.weak(5680,3); Hifz.weak(5680,3); Hifz.weak(5700,1); Hifz.log('r',3); { const l=P.get('hz_log',{}); for(let i=1;i<9;i++) l[dayOff(-i)]={n:5,r:i%4,t:1}; P.put('hz_log',l); }App.showTab(4); App.push(WordReveal(0,6))",
+"w": 500
+},
+{
+"n": "Tasmee-follow",
+"c": "await Hifz.ready(); ['hz_plan','hz_segs','hz_mem','hz_log','hz_weak','hz_slip','tjc_stats','tjc_best','hz_new_day'].forEach(k=>P.del(k));P.put('hz_plan',{amount:1,order:1,start:113,load:1}); Hifz.addMem(Q.surahFirst[77],Q.surahFirst[84]); Hifz.addNew(Q.surahFirst[113],Q.surahFirst[113]+5,4); { const s=Hifz.segs(); s.forEach((o,i)=>{ if(i<14&&!o.lr) o.due=dayOff(i<4?-2:0); }); Hifz.save(s); } P.del('hz_new_day'); Hifz.weak(5680,3); Hifz.weak(5680,3); Hifz.weak(5700,1); Hifz.log('r',3); { const l=P.get('hz_log',{}); for(let i=1;i<9;i++) l[dayOff(-i)]={n:5,r:i%4,t:1}; P.put('hz_log',l); }App.showTab(4); const o=makeEar; let E; makeEar=x=>(E=x,{start(){return true},stop(){},cancel(){}}); P.put('hear_ok',true); App.push(TasmeeScreen()); await new Promise(r=>setTimeout(r,2500)); document.querySelector('.mic-btn').click(); E.text('تبارك الذي بيده الملك وهو على كل شيء قدير الذي خلق الموت والحياة ليبلوكم ايكم احسن عملا وهو العزيز الغفور الذي خلق سبع سماوات طباقا'); makeEar=o",
+"w": 900
+},
+{
+"n": "BuildSurah",
+"c": "await Q.load(); App.push(BuildSurah(111))"
+},
+{
+"n": "QuizPlay",
+"c": "await QuizBank.load(); App.push(QuizPlay(0,null,null))"
+},
+{
+"n": "Calendar-shawwal",
+"c": "const c=CalendarScreen(); App.push(c); c.turn(1); c.turn(1);c.turn(1)"
+},
+{
+"n": "FajrRing",
+"c": "await FajrWake.ring(true)",
+"w": 800,
+"canvas": 1
+},
+{
+"n": "Fajr-off",
+"c": "document.querySelectorAll('.fjw').forEach(e=>e.remove()); FajrWake.on=false; App.showTab(0)"
+},
+{
+"n": "sky-3",
+"c": "const R=Date.now.bind(Date); const d=new Date(); d.setHours(3,30,0,0); const t=d.getTime(); LiveSky.colors_=LiveSky.colors; const o=Date.now; Date.now=()=>t; App.showTab(0); setTimeout(()=>Date.now=o,1400)",
+"w": 900
+},
+{
+"n": "sky-9",
+"c": "const R=Date.now.bind(Date); const d=new Date(); d.setHours(9,30,0,0); const t=d.getTime(); LiveSky.colors_=LiveSky.colors; const o=Date.now; Date.now=()=>t; App.showTab(0); setTimeout(()=>Date.now=o,1400)",
+"w": 900
+},
+{
+"n": "sky-13",
+"c": "const R=Date.now.bind(Date); const d=new Date(); d.setHours(13,30,0,0); const t=d.getTime(); LiveSky.colors_=LiveSky.colors; const o=Date.now; Date.now=()=>t; App.showTab(0); setTimeout(()=>Date.now=o,1400)",
+"w": 900
+},
+{
+"n": "sky-16",
+"c": "const R=Date.now.bind(Date); const d=new Date(); d.setHours(16,30,0,0); const t=d.getTime(); LiveSky.colors_=LiveSky.colors; const o=Date.now; Date.now=()=>t; App.showTab(0); setTimeout(()=>Date.now=o,1400)",
+"w": 900
+},
+{
+"n": "sky-18",
+"c": "const R=Date.now.bind(Date); const d=new Date(); d.setHours(18,30,0,0); const t=d.getTime(); LiveSky.colors_=LiveSky.colors; const o=Date.now; Date.now=()=>t; App.showTab(0); setTimeout(()=>Date.now=o,1400)",
+"w": 900
+},
+{
+"n": "home-dark",
+"c": "P.put('night',2); applyTheme(); App.showTab(0)",
+"w": 1200
+},
+{
+"n": "more-dark",
+"c": "P.put('night',2); applyTheme(); App.showTab(4)"
+},
+{
+"n": "light-again",
+"c": "P.put('night',1); applyTheme(); App.showTab(0)",
+"w": 600
+},
+{
+"n": "Ruqyah-0",
+"c": "P.put('ruq_tab2',0); App.showTab(2); App.push(RuqyahScreen())",
+"w": 900
+},
+{
+"n": "Ruqyah-1",
+"c": "P.put('ruq_tab2',1); App.showTab(2); App.push(RuqyahScreen())",
+"w": 900
+},
+{
+"n": "Ruqyah-2",
+"c": "P.put('ruq_tab2',2); App.showTab(2); App.push(RuqyahScreen())",
+"w": 900
+},
+{
+"n": "Ruqyah-3",
+"c": "P.put('ruq_tab2',3); App.showTab(2); App.push(RuqyahScreen())",
+"w": 900
+},
+{
+"n": "Ruqyah-4",
+"c": "P.put('ruq_tab2',4); App.showTab(2); App.push(RuqyahScreen())",
+"w": 900
+},
+{
+"n": "Ruqyah-5",
+"c": "P.put('ruq_tab2',5); App.showTab(2); App.push(RuqyahScreen())",
+"w": 900
+},
+{
+"n": "RuqyahNeed",
+"c": "App.showTab(2); App.push(RuqyahNeed(0))"
+},
+{
+"n": "RuqyahGuided-1",
+"c": "App.showTab(2); App.push(RuqyahGuided(-1)); await new Promise(r=>setTimeout(r,300)); [...document.querySelectorAll('.btn.pri')].pop().click()"
+},
+{
+"n": "RuqyahGuided-dua",
+"c": "App.showTab(2); App.push(RuqyahGuided(1)); for(let i=0;i<4;i++){await new Promise(r=>setTimeout(r,300)); [...document.querySelectorAll('.btn.pri')].pop().click()}"
+},
+{
+"n": "Player",
+"c": "await Q.load(); const L=await Reciters.load(); const o=Player.start; Player.start=function(){this.el();this.gen++;this.ui()}; await Player.playSurah(L.find(x=>/العفاسي/.test(x.name))||L[0],67,0,[18,36,67,56]); Player.start=o; App.showTab(1); App.push(PlayerScreen())",
+"w": 900
+},
+{
+"n": "Player-list",
+"c": "const o=Player.start; Player.start=function(){this.el();this.gen++;this.ui()}; Player.playList('الرقية الشرعية','مشاري راشد العفاسي',['a','b','c'],['سورة الفاتحة','آية الكرسي','خواتيم البقرة'],1); Player.start=o; App.showTab(2); App.push(PlayerScreen())",
+"w": 900
+},
+{
+"n": "Player-mini",
+"c": "Player.mode='surah'; Player.title='سورة الملك'; Player.sub='مشاري راشد العفاسي'; App.showTab(0); Player.ui()",
+"w": 600
+},
+{
+"n": "Player-off",
+"c": "Player.stop(); App.showTab(0)"
+},
+{
+"n": "InstallGuide",
+"c": "App.showTab(4); InstallGuide()",
+"w": 500
+},
+{
+"n": "Splash",
+"c": "document.querySelectorAll('.sheet,.sheet-bg').forEach(e=>e.remove()); sessionStorage.removeItem('splash'); window._splash=1; setTimeout(splash,10)",
+"w": 1100
+},
+{
+"n": "KidsStory-2",
+"c": "const d=await Kids.load(); App.showTab(4); App.push(KidsStory(d.stories[0].id,2))",
+"w": 700
+},
+{
+"n": "KidsStory-end",
+"c": "const d=await Kids.load(); App.showTab(4); App.push(KidsStory(d.stories[2].id,99))",
+"w": 700
+},
+{
+"n": "KidsStory-turn",
+"c": "const d=await Kids.load(); App.showTab(4); const s=KidsStory(d.stories[1].id,0); App.push(s); await new Promise(r=>setTimeout(r,300)); s.turn(1)",
+"w": 900
+},
+{
+"n": "KidsQuiz-riddle",
+"c": "const d=await Kids.load(); App.showTab(4); App.push(KidsQuiz('riddle'))",
+"w": 700
+},
+{
+"n": "KidsQuiz-tf",
+"c": "const d=await Kids.load(); App.showTab(4); App.push(KidsQuiz('tf'))",
+"w": 700
+},
+{
+"n": "KidsQuiz-all",
+"c": "const d=await Kids.load(); App.showTab(4); App.push(KidsQuiz('all'))",
+"w": 700
+},
+{
+"n": "KidsQuiz-dhikr",
+"c": "const d=await Kids.load(); App.showTab(4); App.push(KidsQuiz('dhikr'))",
+"w": 700
+},
+{
+"n": "KidsQuiz-arkan",
+"c": "const d=await Kids.load(); App.showTab(4); App.push(KidsQuiz('arkan'))",
+"w": 700
+},
+{
+"n": "KidsQuiz-nabi",
+"c": "const d=await Kids.load(); App.showTab(4); App.push(KidsQuiz('nabi'))",
+"w": 700
+},
+{
+"n": "KidsQuiz-play",
+"c": "const d=await Kids.load(); App.showTab(4); App.push(KidsQuiz('story',d.stories[0].id)); for(let i=0;i<d.stories[0].q.length;i++){ await new Promise(r=>setTimeout(r,1500)); const b=[...document.querySelectorAll('.kans')], x=d.stories[0].q[i]; b.find(y=>y.textContent===x[1][x[2]]).click() }",
+"w": 1900
+},
+{
+"n": "KidsLearn-islam",
+"c": "const d=await Kids.load(); App.showTab(4); App.push(KidsLearn('islam'))",
+"w": 500
+},
+{
+"n": "KidsLearn-iman",
+"c": "const d=await Kids.load(); App.showTab(4); App.push(KidsLearn('iman'))",
+"w": 500
+},
+{
+"n": "KidsLearn-habib",
+"c": "const d=await Kids.load(); App.showTab(4); App.push(KidsLearn('habib'))",
+"w": 500
+},
+{
+"n": "KidsLearn-anbiya",
+"c": "const d=await Kids.load(); App.showTab(4); App.push(KidsLearn('anbiya'))",
+"w": 500
+},
+{
+"n": "KidsLearn-adhkar",
+"c": "const d=await Kids.load(); App.showTab(4); App.push(KidsLearn('adhkar'))",
+"w": 500
+},
+{
+"n": "KidsLearn-adab",
+"c": "const d=await Kids.load(); App.showTab(4); App.push(KidsLearn('adab'))",
+"w": 500
+},
+{
+"n": "KidsSurah",
+"c": "const d=await Kids.load(); App.showTab(4); App.push(KidsSurah(111))",
+"w": 500
+},
+{
+"n": "KidsWudu-3",
+"c": "const d=await Kids.load(); App.showTab(4); App.push(KidsWudu()); for(let i=0;i<3;i++){ await new Promise(r=>setTimeout(r,250)); [...document.querySelectorAll('.kans')].find(y=>y.textContent===d.wudu.steps[i]).click() }",
+"w": 500
+},
+{
+"n": "NamesGame",
+"c": "App.push(NamesGame())"
+},
+{
+"n": "Shuaisha",
+"c": "App.push(ShuaishaScreen())",
+"w": 1200
+},
+{
+"n": "Friday",
+"c": "App.push(FridayScreen())",
+"w": 700
+},
+{
+"n": "Reciter-2",
+"c": "const L=await Reciters.load(); App.push(ReciterScreen(L.find(x=>/عبد الباسط|عبدالباسط/.test(x.name))||L[5]))",
+"w": 900
+},
+{
+"n": "Wird-khatma",
+"c": "await Q.load(); Khatma.quick(30,\"ختمتي\"); App.push(WirdScreen())",
+"w": 700
+},
+{
+"n": "Quiz-run",
+"c": "App.push(QuizScreen()); await new Promise(r=>setTimeout(r,500)); document.querySelector('.btn.pri').click(); await new Promise(r=>setTimeout(r,300)); document.querySelector('.qopt').click()",
+"w": 500
+},
+{
+"n": "Challenge-run",
+"c": "P.del('dc_last'); App.push(DailyChallenge()); for(let k=0;k<400&&document.querySelector('.wchip,.qopt');k++){ const b=[...document.querySelectorAll('.wchip,.qopt:not(.no):not(.ok)')]; if(!b.length){await new Promise(r=>setTimeout(r,200));continue} b[k%b.length].click(); if(k%5==0) await new Promise(r=>setTimeout(r,120)); }",
+"w": 1200
+},
+{
+"n": "BuildSurah-long",
+"c": "await Q.load(); P.put('bs_pos_1',Q.surahFirst[1]+4); App.push(BuildSurah(1))",
+"w": 500
+},
+{
+"n": "XBooks-open",
+"c": "App.push(XBooksHome()); await new Promise(r=>setTimeout(r,900)); document.querySelector('.card .tap').click(); await new Promise(r=>setTimeout(r,400)); XDl.add([Books.xb[0].vols[0]])",
+"w": 4500
+},
+{
+"n": "MicScreen",
+"c": "App.push(MicScreen())"
+},
+{
+"n": "About-2",
+"c": "App.push(AboutScreen()); document.getElementById('main').scrollTop=700",
+"w": 700
+},
+{
+"n": "Muezzin-2",
+"c": "App.push(MuezzinScreen()); await new Promise(r=>setTimeout(r,3500)); document.getElementById('main').scrollTop=2300",
+"w": 900
+},
+{
+"n": "M-turn2",
+"c": "await Q.load(); P.put('q_view',0); P.put('q_ed','hafs'); const r=QuranReader(49); App.showTab(1); App.push(r); await new Promise(x=>setTimeout(x,1500)); r.turn(1); await new Promise(x=>setTimeout(x,700)); r.turn(1); await new Promise(x=>setTimeout(x,700)); r.turn(-1); await new Promise(x=>setTimeout(x,900)); const c=document.querySelector('.mvw canvas').getBoundingClientRect(); if(Math.abs(c.left+c.width/2-innerWidth/2)>2) throw new Error('page shifted '+c.left)",
+"w": 300,
+"canvas": 1
+},
+{
+"n": "Ramadan-in",
+"c": "{ let k=0; for(let i=0;i<400;i++){ const d=new Date(Date.now()+i*864e5); if(Hijri.of(d.getFullYear(),d.getMonth()+1,d.getDate())[1]===9){k=i;break} } window._now=Date.now; const D=Date, off=(k+20)*864e5; window._D=D; window.Date=class extends D{constructor(...a){a.length?super(...a):super(D.now()+off)} static now(){return D.now()+off}}; App.showTab(4); App.push(RamadanHome()); }",
+"w": 900
+},
+{
+"n": "Ramadan-home",
+"c": "{ let k=0; for(let i=0;i<400;i++){ const d=new Date(Date.now()+i*864e5); if(Hijri.of(d.getFullYear(),d.getMonth()+1,d.getDate())[1]===9){k=i;break} } window._now=Date.now; const D=Date, off=(k+20)*864e5; window._D=D; window.Date=class extends D{constructor(...a){a.length?super(...a):super(D.now()+off)} static now(){return D.now()+off}}; App.showTab(4); App.showTab(0); }",
+"w": 900
+},
+{
+"n": "Alerts-off",
+"c": "window.Notification=window.Notification||function(){};Alerts.can=()=>true;Object.defineProperty(Notification,'permission',{get:()=>'default',configurable:true});P.put('push_on',false);App.showTab(0);App.push(AlertsScreen());",
+"w": 900
+},
+{
+"n": "Alerts-on",
+"c": "window.Notification=window.Notification||function(){};Alerts.can=()=>true;Object.defineProperty(Notification,'permission',{get:()=>'granted',configurable:true});P.put('push_on',true);App.showTab(0);App.push(AlertsScreen());P.put('push_on',true);",
+"w": 900
+},
+{
+"n": "Alerts-blocked",
+"c": "window.Notification=window.Notification||function(){};Alerts.can=()=>true;Object.defineProperty(Notification,'permission',{get:()=>'denied',configurable:true});P.put('push_on',false);App.showTab(0);App.push(AlertsScreen());",
+"w": 900
+},
+{
+"n": "Alerts-none",
+"c": "P.put('push_on',false);Alerts.can=()=>false;App.showTab(0);App.push(AlertsScreen());",
+"w": 900
+},
+{
+"n": "Alerts-home",
+"c": "window.Notification=window.Notification||function(){};Alerts.can=()=>true;Object.defineProperty(Notification,'permission',{get:()=>'default',configurable:true});Alerts.can=()=>true;P.put('push_on',false);P.del('al_off');App.showTab(0);",
+"w": 900
+},
+{
+"n": "More-links",
+"c": "App.showTab(4);setTimeout(()=>{const e=[...document.querySelectorAll('b,span,div')].find(x=>x.children.length===0&&x.textContent==='صفحة جهاد على GitHub');if(!e)throw Error('no link');e.scrollIntoView({block:'center'})},300)",
+"w": 1000
+},
+{
+"n": "Loc-rough",
+"c": "P.put('loc_mode',0);P.put('loc_acc',3200);P.put('loc_name','المعادي، القاهرة');P.put('loc_time',Date.now());App.showTab(0);App.push(LocationScreen())",
+"w": 600
+},
+{
+"n": "Loc-about",
+"c": "App.showTab(4);App.push(AboutScreen());setTimeout(()=>{const m=document.getElementById('main'),e=[...m.querySelectorAll('b')].find(x=>x.textContent==='GeoNames');m.scrollTop+=e.getBoundingClientRect().top-200;P.put('loc_mode',-1);P.put('loc_acc',-1);P.put('loc_name','القاهرة')},300)",
+"w": 800
+},
+{
+"n": "wird-start",
+"c": "await Q.load(); App.showTab(3); P.put('kh_plans',[]);P.del('kh_cur');const T=Khatma.today(),K=KCore,mk=o=>{const p=Object.assign(Khatma.fresh(),{id:Math.random()*1e9|0},o);Khatma.save(p);P.put('kh_cur',p.id);return p;};P.del('kh_plans');P.del('khatma_days');App.push(WirdScreen())",
+"w": 900
+},
+{
+"n": "wird-juz",
+"c": "await Q.load(); App.showTab(3); P.put('kh_plans',[]);P.del('kh_cur');const T=Khatma.today(),K=KCore,mk=o=>{const p=Object.assign(Khatma.fresh(),{id:Math.random()*1e9|0},o);Khatma.save(p);P.put('kh_cur',p.id);return p;};const p=mk({name:'ختمتي - ١٨ رجب',u:1,days:30,start:K.date(T-6),pos:K.startOf(1,6)});p.log={};for(let i=0;i<6;i++)p.log[K.date(T-6+i)]=[K.startOf(1,i),K.startOf(1,i+1),1];Khatma.save(p);mk({name:'مراجعة جزء عمّ',c:1,u:4,by:'a',amt:4,f:K.startOf(4,77),pos:K.startOf(4,79)});P.put('kh_cur',p.id);P.put('kh_split',true);App.push(WirdScreen())",
+"w": 900
+},
+{
+"n": "wird-late",
+"c": "await Q.load(); App.showTab(3); P.put('kh_plans',[]);P.del('kh_cur');const T=Khatma.today(),K=KCore,mk=o=>{const p=Object.assign(Khatma.fresh(),{id:Math.random()*1e9|0},o);Khatma.save(p);P.put('kh_cur',p.id);return p;};P.put('kh_split',false);const p=mk({name:'ختمة رمضان',c:2,u:0,days:30,start:K.date(T-12),pos:K.startOf(0,100)});App.push(WirdScreen())",
+"w": 900
+},
+{
+"n": "wird-over",
+"c": "await Q.load(); App.showTab(3); P.put('kh_plans',[]);P.del('kh_cur');const T=Khatma.today(),K=KCore,mk=o=>{const p=Object.assign(Khatma.fresh(),{id:Math.random()*1e9|0},o);Khatma.save(p);P.put('kh_cur',p.id);return p;};const p=mk({name:'ختمتي',c:3,u:2,days:60,start:K.date(T-62),pos:K.startOf(2,50)});App.push(WirdScreen())",
+"w": 900
+},
+{
+"n": "wird-rest",
+"c": "await Q.load(); App.showTab(3); P.put('kh_plans',[]);P.del('kh_cur');const T=Khatma.today(),K=KCore,mk=o=>{const p=Object.assign(Khatma.fresh(),{id:Math.random()*1e9|0},o);Khatma.save(p);P.put('kh_cur',p.id);return p;};const p=mk({name:'ورد أيام الشغل',c:4,u:4,by:'a',amt:2,week:127^(1<<K.dow(T)),start:K.date(T-3),pos:K.startOf(4,10)});App.push(WirdScreen())",
+"w": 900
+},
+{
+"n": "wird-done",
+"c": "await Q.load(); App.showTab(3); P.put('kh_plans',[]);P.del('kh_cur');const T=Khatma.today(),K=KCore,mk=o=>{const p=Object.assign(Khatma.fresh(),{id:Math.random()*1e9|0},o);Khatma.save(p);P.put('kh_cur',p.id);return p;};const p=mk({name:'ختمتي',u:1,days:30,start:K.date(T-2),pos:K.startOf(1,2)});Khatma.record(p,K.startOf(1,3));App.push(WirdScreen())",
+"w": 900
+},
+{
+"n": "wird-finished",
+"c": "await Q.load(); App.showTab(3); P.put('kh_plans',[]);P.del('kh_cur');const T=Khatma.today(),K=KCore,mk=o=>{const p=Object.assign(Khatma.fresh(),{id:Math.random()*1e9|0},o);Khatma.save(p);P.put('kh_cur',p.id);return p;};P.del('kh_hist');const p=mk({name:'ختمة رجب',c:1,u:1,days:30,start:K.date(T-29),pos:K.startOf(1,29)});Khatma.record(p,K.END);App.push(WirdScreen())",
+"w": 900
+},
+{
+"n": "wird-form-juz",
+"c": "await Q.load(); App.showTab(3); P.put('kh_plans',[]);P.del('kh_cur');const T=Khatma.today(),K=KCore,mk=o=>{const p=Object.assign(Khatma.fresh(),{id:Math.random()*1e9|0},o);Khatma.save(p);P.put('kh_cur',p.id);return p;};App.push(KhatmaForm(null))",
+"w": 900
+},
+{
+"n": "wird-form-surah",
+"c": "await Q.load(); App.showTab(3); P.put('kh_plans',[]);P.del('kh_cur');const T=Khatma.today(),K=KCore,mk=o=>{const p=Object.assign(Khatma.fresh(),{id:Math.random()*1e9|0},o);Khatma.save(p);P.put('kh_cur',p.id);return p;};App.push(KhatmaForm(Object.assign(Khatma.fresh(),{name:'من يونس للنحل',c:4,u:4,by:'a',amt:1,f:K.startOf(4,9),e:K.startOf(4,16),pos:K.startOf(4,9),week:62}),false))",
+"w": 900
+},
+{
+"n": "wird-form-page",
+"c": "await Q.load(); App.showTab(3); P.put('kh_plans',[]);P.del('kh_cur');const T=Khatma.today(),K=KCore,mk=o=>{const p=Object.assign(Khatma.fresh(),{id:Math.random()*1e9|0},o);Khatma.save(p);P.put('kh_cur',p.id);return p;};App.push(KhatmaForm(Object.assign(Khatma.fresh(),{c:5,u:0,days:29}),false))",
+"w": 900
+},
+{
+"n": "wird-plan",
+"c": "await Q.load(); App.showTab(3); P.put('kh_plans',[]);P.del('kh_cur');const T=Khatma.today(),K=KCore,mk=o=>{const p=Object.assign(Khatma.fresh(),{id:Math.random()*1e9|0},o);Khatma.save(p);P.put('kh_cur',p.id);return p;};const p=mk({name:'ختمتي',u:1,days:30,start:K.date(T-6),pos:K.startOf(1,6)});p.log={};for(let i=0;i<6;i++)p.log[K.date(T-6+i)]=[K.startOf(1,i),K.startOf(1,i+1),i%3?1:0];Khatma.save(p);App.push(KhatmaPlan(p.id))",
+"w": 900
+},
+{
+"n": "wird-mushaf",
+"c": "await Q.load(); App.showTab(3); P.put('kh_plans',[]);P.del('kh_cur');const T=Khatma.today(),K=KCore,mk=o=>{const p=Object.assign(Khatma.fresh(),{id:Math.random()*1e9|0},o);Khatma.save(p);P.put('kh_cur',p.id);return p;};const p=mk({name:'ختمتي',u:1,days:30,start:K.date(T),pos:0});P.put('q_fs',false);const r=QuranReader(20);App.push(r);await new Promise(r=>setTimeout(r,1500));r.setBars(true);r.scr.scrollTop=9999",
+"w": 1500
+}
+]
