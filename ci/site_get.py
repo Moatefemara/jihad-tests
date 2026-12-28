@@ -7,7 +7,9 @@ def files(r): return sorted(os.path.relpath(os.path.join(d, f), r) for d, _, fs 
 def make(web, live):
     shutil.rmtree(HERE + "/changes", True); n = 0; out = []
     for f in files(web):
-        a, b = os.path.join(web, f), os.path.join(live, f); s = sha(a); same = f != "_headers" and os.path.exists(b) and sha(b) == s
+        a, b = os.path.join(web, f), os.path.join(live, f); s = sha(a)
+        if f == "shots/shots.json": continue  # build input, not served
+        same = f != "_headers" and os.path.exists(b) and sha(b) == s
         if not same: t = os.path.join(HERE, "changes", f); os.makedirs(os.path.dirname(t), exist_ok=True); shutil.copyfile(a, t); n += 1
         out.append(s + "  " + f)
     open(HERE + "/files.txt", "w", encoding="utf-8").write("\n".join(out) + "\n"); print(len(out), "files,", n, "changed")
