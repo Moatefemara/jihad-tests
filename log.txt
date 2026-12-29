@@ -1,0 +1,41 @@
+ok   chrome three surahs in a row {"T":["سورة الإخلاص","سورة الفلق","سورة الناس"],"on":true,"note":"","err":"","r":[314,"مشاري العفاسي","https://cdn.mp3quran.net/audio/mishary-alafasy/r1/",true]} 
+ok   chrome old switch off while the player says sequential {"T":["سورة الإخلاص","سورة الفلق","سورة الناس"],"on":true,"note":"","err":"","r":[314,"مشاري العفاسي","https://cdn.mp3quran.net/audio/mishary-alafasy/r1/",true]} 
+ok   chrome a missing surah is passed over {"T":["سورة الإخلاص","سورة الفلق","سورة الناس"],"on":true,"note":"","err":"","r":[314,"مشاري العفاسي","https://cdn.mp3quran.net/audio/mishary-alafasy/r1/",true]} 
+ok   chrome a surah that fails twice is tried again {"T":["سورة الإخلاص","سورة الفلق","سورة الناس"],"on":true,"note":"","err":"","r":[314,"مشاري العفاسي","https://cdn.mp3quran.net/audio/mishary-alafasy/r1/",true]} 
+ok   chrome no net: waits, then goes on {"T":["سورة الإخلاص","سورة الفلق"],"on":true,"note":"بيحاول تاني…","err":"","r":[314,"مشاري العفاسي","https://cdn.mp3quran.net/audio/mishary-alafasy/r1/",true]} 
+ok   chrome first surah missing: says so {"T":["سورة الفلق"],"on":false,"note":"","err":"تعذّر تشغيل الصوت، اتأكد من الإنترنت","r":[314,"مشاري العفاسي","https://cdn.mp3quran.net/audio/mishary-alafasy/r1/",true]} 
+ok   chrome a reciter with few surahs {"T":["سورة النصر","سورة الإخلاص","سورة الناس"],"on":true,"note":"","err":"","r":[314,"مشاري العفاسي","https://cdn.mp3quran.net/audio/mishary-alafasy/r1/",true]} 
+ok   chrome a reciter picked from the short list is still him
+ok   chrome stop after the surah {"T":["سورة الإخلاص"],"on":false,"note":"","err":"","r":[314,"مشاري العفاسي","https://cdn.mp3quran.net/audio/mishary-alafasy/r1/",true]} 
+ok   chrome switch follows the player
+ok   chrome stop after the surah, again 0 {"T":["سورة الإخلاص"],"on":false,"note":"","err":"","r":[314,"مشاري العفاسي","https://cdn.mp3quran.net/audio/mishary-alafasy/r1/",true]} 
+ok   chrome stop after the surah, again 1 {"T":["سورة الإخلاص"],"on":false,"note":"","err":"","r":[314,"مشاري العفاسي","https://cdn.mp3quran.net/audio/mishary-alafasy/r1/",true]} 
+ok   chrome stop after the surah, again 2 {"T":["سورة الإخلاص"],"on":false,"note":"","err":"","r":[314,"مشاري العفاسي","https://cdn.mp3quran.net/audio/mishary-alafasy/r1/",true]} 
+ok   chrome stop after the surah, again 3 {"T":["سورة الإخلاص"],"on":false,"note":"","err":"","r":[314,"مشاري العفاسي","https://cdn.mp3quran.net/audio/mishary-alafasy/r1/",true]} 
+ok   chrome stop after the surah, again 4 {"T":["سورة الإخلاص"],"on":false,"note":"","err":"","r":[314,"مشاري العفاسي","https://cdn.mp3quran.net/audio/mishary-alafasy/r1/",true]} 
+ok   chrome stop after the surah, again 5 {"T":["سورة الإخلاص"],"on":false,"note":"","err":"","r":[314,"مشاري العفاسي","https://cdn.mp3quran.net/audio/mishary-alafasy/r1/",true]} 
+ok   chrome clips go on even then {"T":["1","2","3"],"on":true,"note":"","err":"","r":[314,"مشاري العفاسي","https://cdn.mp3quran.net/audio/mishary-alafasy/r1/",true]} 
+ok   chrome ayah after ayah {"T":["سورة الناس، الآية ١","سورة الناس، الآية ٢","سورة الناس، الآية ٣","سورة الناس، الآية ٤"],"on":true,"note":"","err":"","r":[314,"مشاري العفاسي","https://cdn.mp3quran.net/audio/mishary-alafasy/r1/",true]} 
+ok   chrome clips: one missing {"T":["1","2","3"],"on":true,"note":"","err":"","r":[314,"مشاري العفاسي","https://cdn.mp3quran.net/audio/mishary-alafasy/r1/",true]} 
+ok   chrome switch on the reciter page
+ok   webkit three surahs in a row {"T":["سورة الإخلاص","سورة الفلق","سورة الناس"],"on":true,"note":"","err":"","r":[314,"مشاري العفاسي","https://cdn.mp3quran.net/audio/mishary-alafasy/r1/",true]} 
+ok   webkit old switch off while the player says sequential {"T":["سورة الإخلاص","سورة الفلق","سورة الناس"],"on":true,"note":"","err":"","r":[314,"مشاري العفاسي","https://cdn.mp3quran.net/audio/mishary-alafasy/r1/",true]} 
+ok   webkit a missing surah is passed over {"T":["سورة الإخلاص","سورة الفلق","سورة الناس"],"on":true,"note":"","err":"","r":[314,"مشاري العفاسي","https://cdn.mp3quran.net/audio/mishary-alafasy/r1/",true]} 
+ok   webkit a surah that fails twice is tried again {"T":["سورة الإخلاص","سورة الفلق","سورة الناس"],"on":true,"note":"","err":"","r":[314,"مشاري العفاسي","https://cdn.mp3quran.net/audio/mishary-alafasy/r1/",true]} 
+ok   webkit no net: waits, then goes on {"T":["سورة الإخلاص","سورة الفلق"],"on":true,"note":"بيحاول تاني…","err":"","r":[314,"مشاري العفاسي","https://cdn.mp3quran.net/audio/mishary-alafasy/r1/",true]} 
+ok   webkit first surah missing: says so {"T":["سورة الفلق"],"on":false,"note":"","err":"تعذّر تشغيل الصوت، اتأكد من الإنترنت","r":[314,"مشاري العفاسي","https://cdn.mp3quran.net/audio/mishary-alafasy/r1/",true]} 
+ok   webkit a reciter with few surahs {"T":["سورة النصر","سورة الإخلاص","سورة الناس"],"on":true,"note":"","err":"","r":[314,"مشاري العفاسي","https://cdn.mp3quran.net/audio/mishary-alafasy/r1/",true]} 
+ok   webkit a reciter picked from the short list is still him
+ok   webkit stop after the surah {"T":["سورة الإخلاص"],"on":false,"note":"","err":"","r":[314,"مشاري العفاسي","https://cdn.mp3quran.net/audio/mishary-alafasy/r1/",true]} 
+ok   webkit switch follows the player
+ok   webkit stop after the surah, again 0 {"T":["سورة الإخلاص"],"on":false,"note":"","err":"","r":[314,"مشاري العفاسي","https://cdn.mp3quran.net/audio/mishary-alafasy/r1/",true]} 
+ok   webkit stop after the surah, again 1 {"T":["سورة الإخلاص"],"on":false,"note":"","err":"","r":[314,"مشاري العفاسي","https://cdn.mp3quran.net/audio/mishary-alafasy/r1/",true]} 
+ok   webkit stop after the surah, again 2 {"T":["سورة الإخلاص"],"on":false,"note":"","err":"","r":[314,"مشاري العفاسي","https://cdn.mp3quran.net/audio/mishary-alafasy/r1/",true]} 
+ok   webkit stop after the surah, again 3 {"T":["سورة الإخلاص"],"on":false,"note":"","err":"","r":[314,"مشاري العفاسي","https://cdn.mp3quran.net/audio/mishary-alafasy/r1/",true]} 
+ok   webkit stop after the surah, again 4 {"T":["سورة الإخلاص"],"on":false,"note":"","err":"","r":[314,"مشاري العفاسي","https://cdn.mp3quran.net/audio/mishary-alafasy/r1/",true]} 
+ok   webkit stop after the surah, again 5 {"T":["سورة الإخلاص"],"on":false,"note":"","err":"","r":[314,"مشاري العفاسي","https://cdn.mp3quran.net/audio/mishary-alafasy/r1/",true]} 
+ok   webkit clips go on even then {"T":["1","2","3"],"on":true,"note":"","err":"","r":[314,"مشاري العفاسي","https://cdn.mp3quran.net/audio/mishary-alafasy/r1/",true]} 
+ok   webkit ayah after ayah {"T":["سورة الناس، الآية ١","سورة الناس، الآية ٢","سورة الناس، الآية ٣","سورة الناس، الآية ٤"],"on":true,"note":"","err":"","r":[314,"مشاري العفاسي","https://cdn.mp3quran.net/audio/mishary-alafasy/r1/",true]} 
+ok   webkit clips: one missing {"T":["1","2","3"],"on":true,"note":"","err":"","r":[314,"مشاري العفاسي","https://cdn.mp3quran.net/audio/mishary-alafasy/r1/",true]} 
+ok   webkit switch on the reciter page
+ALL GOOD
