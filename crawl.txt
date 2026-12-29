@@ -1,0 +1,47 @@
+ok  HisabScreen 
+  TINY MoreHome | التقويم الهجري [737, 275, 1021, 281]
+  TINY MoreHome | وضع رمضان [398, 275, 683, 281]
+  TINY MoreHome | حاسبة الزكاة [59, 275, 344, 281]
+ok  MoreHome 
+  TEXT MoreHome > ؟ | خط العرض: ٣٠.٠٤٤٤٠   خط الطول: ٣١.٢٣٥٧٠
+  TEXT MoreHome > ؟ | مثال: ٣٠٫٠٤٤٤, ٣١٫٢٣٥٧
+ok  ZakatScreen 
+ok  KidsHome 
+ok  HifzHome 
+  TINY HifzHome > ابدأ إعداد خطتك | صفحتان [0, 391, 12, 477]
+ok  HifzStats 
+ok  RadioScreen 
+ok  SimilarQuiz 
+  TINY SimilarQuiz > ؟ | السؤال التالي [42, 2104, 1038, 2106]
+ok  QuickReview 
+  TINY QuranIndex | مدنية • ١٢٩ آية [171, 275, 870, 281]
+  TINY QuranIndex | سورة فاطر [174, 2105, 870, 2106]
+ok  QuranIndex 
+  EMPTY QuranIndex > ؟ []
+  EMPTY QuranIndex > ؟ []
+  TINY MuezzinScreen | مسجد الملك فهد بنجران [84, 2105, 996, 2106]
+  TINY MuezzinScreen | ٤:١٠ [84, 2105, 854, 2106]
+  TINY MuezzinScreen | أي تسجيل أذان عندك، للصلوات كلها [168, 2100, 827, 2106]
+ok  MuezzinScreen 
+  TINY GuidesHome | ١٠ خطوات [163, 2103, 733, 2106]
+  TINY GuidesHome | ▶ شاهدها كحلقة كارتون [530, 275, 985, 276]
+  TINY GuidesHome | 🧩 رتّب الخطوات [196, 275, 492, 276]
+ok  GuidesHome 
+CRASH  GuidesHome > ▶ شاهدها كحلقة كارتون 
+  EMPTY KinScreen []
+ok  KinScreen 
+  EMPTY NarrationStudio []
+ok  NarrationStudio 
+  EMPTY HistoryScreen []
+ok  HistoryScreen 
+  EMPTY WirdScreen []
+ok  WirdScreen 
+  EMPTY HomeEdit []
+ok  HomeEdit 
+  EMPTY PlayerScreen []
+ok  PlayerScreen 
+  EMPTY ImsakiyaScreen []
+ok  ImsakiyaScreen 
+  EMPTY TasbihScreen []
+ok  TasbihScreen 
+DONE 20 screens 119 pictures 1952 s
