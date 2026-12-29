@@ -1,0 +1,49 @@
+10:50:56 version versionName=2.7.2 android 14
+10:51:08 == reciter_fg
+10:51:28   MISS أحمد نعينع
+10:51:49   MISS مشاري
+10:52:34   MISS الكافرون
+10:52:34    +0s  | playing -
+10:55:05 RESULT reciter_fg: titles 0, sounds 0, longest silence ~150s, playing at end: NO
+10:55:19 == reciter_off
+10:55:38   MISS عبدالباسط
+10:55:58   MISS مشاري
+10:56:43   MISS الكوثر
+10:56:46    +0s  | playing -
+10:59:38 RESULT reciter_off: titles 0, sounds 0, longest silence ~171s, playing at end: NO
+10:59:58 == surah_fg
+11:00:07    +0s PLAYING(3) 0s سورة المسد, إبراهيم الأخضر, جهاد • القرآن الكريم  | playing -
+11:00:40    +33s PLAYING(3) 0s سورة الإخلاص, إبراهيم الأخضر, جهاد • القرآن الكريم  | playing -
+11:01:04    +57s PLAYING(3) 0s سورة الفلق, إبراهيم الأخضر, جهاد • القرآن الكريم  | playing -
+11:01:41    +93s PLAYING(3) 0s سورة الناس, إبراهيم الأخضر, جهاد • القرآن الكريم  | playing -
+11:01:50 RESULT surah_fg: titles 4, sounds 0, longest silence ~102s, playing at end: NO
+11:02:03 == surah_off
+11:02:09    +0s PLAYING(3) 0s سورة الكوثر, إبراهيم الأخضر, جهاد • القرآن الكريم  | playing -
+11:02:30    +21s PLAYING(3) 0s سورة الكافرون, إبراهيم الأخضر, جهاد • القرآن الكريم  | playing -
+11:03:25    +75s PLAYING(3) 0s سورة النصر, إبراهيم الأخضر, جهاد • القرآن الكريم  | playing -
+11:04:01    +112s PLAYING(3) 0s سورة المسد, إبراهيم الأخضر, جهاد • القرآن الكريم  | playing -
+11:04:44    +154s PLAYING(3) 0s سورة الإخلاص, إبراهيم الأخضر, جهاد • القرآن الكريم  | playing -
+11:05:02 RESULT surah_off: titles 5, sounds 0, longest silence ~171s, playing at end: NO
+11:05:17 == surah_home
+11:05:23    +0s PLAYING(3) 0s سورة النصر, إبراهيم الأخضر, جهاد • القرآن الكريم  | playing -
+11:05:53    +30s PLAYING(3) 0s سورة المسد, إبراهيم الأخضر, جهاد • القرآن الكريم  | playing -
+11:06:35    +72s PLAYING(3) 0s سورة الإخلاص, إبراهيم الأخضر, جهاد • القرآن الكريم  | playing -
+11:06:57    +93s PLAYING(3) 0s سورة الفلق, إبراهيم الأخضر, جهاد • القرآن الكريم  | playing -
+11:07:06 RESULT surah_home: titles 4, sounds 0, longest silence ~102s, playing at end: NO
+11:07:19 == surah_doze
+11:07:27    +0s PLAYING(3) 0s سورة الفيل, إبراهيم الأخضر, جهاد • القرآن الكريم  | playing -
+11:08:10    +42s PLAYING(3) 0s سورة قريش, إبراهيم الأخضر, جهاد • القرآن الكريم  | playing -
+11:08:31    +63s  | playing -
+11:10:50 RESULT surah_doze: titles 2, sounds 0, longest silence ~201s, playing at end: NO
+11:11:05 == mushaf_fg
+11:11:25   MISS play bar
+11:11:25    +0s  | playing -
+11:13:57 RESULT mushaf_fg: titles 0, sounds 0, longest silence ~150s, playing at end: NO
+11:14:10 == mushaf_off
+11:14:29   MISS play bar
+11:14:31    +0s  | playing -
+11:16:02 RESULT mushaf_off: titles 0, sounds 0, longest silence ~90s, playing at end: NO
+11:16:19 == mushaf_home
+11:16:39   MISS play bar
+11:16:40    +0s  | playing -
+11:18:11 RESULT mushaf_home: titles 0, sounds 0, longest silence ~90s, playing at end: NO
