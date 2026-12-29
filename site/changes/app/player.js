@@ -15,7 +15,7 @@ const Player = {
     a.addEventListener("ended", () => this.onEnd());
     a.addEventListener("play", () => this.ui()); a.addEventListener("pause", () => { this.keep(); this.ui(); });
     a.addEventListener("waiting", () => this.ui()); a.addEventListener("loadedmetadata", () => { if (this.at) { if (this.at < a.duration - 3) this.to(this.at); this.at = 0; } this.pos(); });
-    a.addEventListener("error", () => { if (!a.getAttribute("src")) return; if (this.mode === "stream" ? this.reconnect() : this.retry()) return; this.note = ""; if (this.mode === "stream") Radio.failed(this.url); this.err = this.mode === "stream" ? "تعذّر تشغيل الإذاعة، جرّب تاني أو اختار إذاعة تانية" : "تعذّر تشغيل الصوت، اتأكد من الإنترنت"; toast(this.err); this.ui(); });
+    a.addEventListener("error", () => { if (!a.getAttribute("src")) return; if (this.mode === "stream" ? this.reconnect() : this.retry()) return; this.note = ""; if (this.mode === "stream") Radio.failed(this.url); this.err = this.mode === "stream" ? "تعذّر تشغيل الإذاعة، جرّب تاني أو اختار إذاعة تانية" : "تعذّر تشغيل الصوت، اتأكد من الإنترنت"; toast(this.err); a.pause(); this.ui(); });
     a.addEventListener("playing", () => { this.err = ""; if (this.mode === "stream") { this.tries = 0; Radio.ok(this.url); } this.note = ""; this.skips = 0; this.media(); this.pos(); this.ui(); });
     // على الآيفون والشاشة مقفولة، الانتقال للمقطع اللي بعده لازم يحصل والصوت لسه شغّال: فالمقطع بيتعمله تكرار، وأول ما يرجع للأول بننقل
     a.addEventListener("timeupdate", () => {
@@ -40,7 +40,7 @@ const Player = {
     };
     fetch(this.cur, { mode: "no-cors", method: "HEAD", cache: "no-store" }).then(() => true, () => false).then(up => {
       if (g !== this.gen) return; if (!up && this.rt < 44) { this.note = "مستني النت يرجع…"; this.ui(); setTimeout(again, 15000); return; }
-      if (skip()) return; this.note = ""; this.err = "تعذّر تشغيل الصوت، اتأكد من الإنترنت"; toast(this.err); this.ui();
+      if (skip()) return; this.note = ""; this.err = "تعذّر تشغيل الصوت، اتأكد من الإنترنت"; toast(this.err); a.pause(); this.ui();
     });
     return true;
   },
