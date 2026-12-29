@@ -1,0 +1,39 @@
+  EMPTY MosqueScreen []
+ok  MosqueScreen 
+ok  CardStudio 
+ok  DuasScreen 
+  EMPTY DuasScreen > ؟ []
+  EMPTY DuasScreen > ؟ []
+  EMPTY DuasScreen > ؟ []
+ok  TestsScreen 
+ok  KidsOrder 
+ok  HifzMap 
+ok  DailyChallenge 
+ok  FiqhSearch 
+ok  AssistantScreen 
+ok  TajweedColors 
+ok  MuaalemScreen 
+  TINY XBooksScreen | ٥٥٦ ك.ب [131, 2100, 860, 2106]
+ok  XBooksScreen 
+ok  GoodDeedScreen 
+ok  PrayerBarStyles 
+  TINY LibraryHome | كتب التراث [131, 275, 885, 279]
+ok  LibraryHome 
+ok  TrackHome 
+  TINY HomeScreen | سؤال اليوم [84, 2097, 922, 2106]
+ok  HomeScreen 
+  TEXT HomeScreen > موقعي الحالي | خط العرض: ٣٠.٠٤٤٤٠   خط الطول: ٣١.٢٣٥٧٠
+  TEXT HomeScreen > موقعي الحالي | مثال: ٣٠٫٠٤٤٤, ٣١٫٢٣٥٧
+ok  TasmeeScreen 
+  EMPTY TasmeeScreen > ؟ ['التسميع بالصوت غير متاح', 'مفيش خدمة للتعرّف على الكلام في الموبايل ده. ثبّت تطبيق Google أو فعّل «الكتابة بالصوت» من إعدادات لوحة المفاتيح.']
+  TINY TimesScreen | ١٥
+٦ رجب [856, 275, 1022, 278]
+  TINY TimesScreen | ٥:١٧ [723, 2100, 856, 2106]
+  TINY TimesScreen | ٦:٥٠ [590, 2100, 723, 2106]
+  TINY TimesScreen | ١١:٥٨ [457, 2100, 590, 2106]
+  TINY TimesScreen | ٢:٤٥ [324, 2100, 457, 2106]
+  TINY TimesScreen | ٥:٠٤ [191, 2100, 324, 2106]
+  TINY TimesScreen | ٦:٢٧ [58, 2100, 191, 2106]
+ok  TimesScreen 
+ok  AdhkarHome 
+DONE 20 screens 159 pictures 1443 s
