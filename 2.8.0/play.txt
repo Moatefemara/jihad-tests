@@ -1,0 +1,24 @@
+11:22:36 version versionName=2.8.0 android 14
+11:22:50 == broken_next
+11:23:13    total 860 ; -rw------- 1 u0_a192 u0_a192_cache 875351 2026-12-29 11:22 afs_109.mp3 ; 
+11:23:13    +0s PLAYING(3) 0s سورة الكوثر, مشاري راشد العفاسي, جهاد • القرآن الكريم  | playing -
+11:23:25    +12s ERROR(7) 0s سورة الكافرون, مشاري راشد العفاسي, جهاد • القرآن الكريم تعذّر تشغيل التلاوة. اتأكد من الإنترنت أو نزّل السورة للاستماع بدون نت. | playing -
+11:25:06 RESULT broken_next: titles 2, sounds 0, longest silence ~105s, playing at end: NO
+11:25:22 == net_cut
+11:25:46    +0s PLAYING(3) 0s سورة الفيل, مشاري راشد العفاسي, جهاد • القرآن الكريم  | playing -
+11:26:19    +33s BUFFERING(6) 0s سورة قريش, مشاري راشد العفاسي, جهاد • القرآن الكريم  | playing -
+11:27:02 RESULT net_gone: titles 2, sounds 0, longest silence ~75s, playing at end: NO
+11:27:04    +0s PLAYING(3) 0s سورة قريش, مشاري راشد العفاسي, جهاد • القرآن الكريم  | playing -
+11:27:49    +45s PLAYING(3) 0s سورة الماعون, مشاري راشد العفاسي, جهاد • القرآن الكريم  | playing -
+11:28:35 RESULT net_back: titles 2, sounds 0, longest silence ~90s, playing at end: NO
+11:28:50 == rapid
+11:29:08    +0s PLAYING(3) 0s سورة التكاثر, مشاري راشد العفاسي, جهاد • القرآن الكريم  | playing -
+11:30:12    +63s PLAYING(3) 0s سورة العصر, مشاري راشد العفاسي, جهاد • القرآن الكريم  | playing -
+11:30:39    +91s PLAYING(3) 0s سورة الهمزة, مشاري راشد العفاسي, جهاد • القرآن الكريم  | playing -
+11:30:48 RESULT rapid: titles 3, sounds 0, longest silence ~99s, playing at end: NO
+11:31:02 == mushaf_off
+11:31:27    +0s  | playing -
+11:32:58 RESULT mushaf_off: titles 0, sounds 0, longest silence ~90s, playing at end: NO
+11:33:15 == mushaf_home
+11:33:41    +0s  | playing -
+11:35:12 RESULT mushaf_home: titles 0, sounds 0, longest silence ~90s, playing at end: NO
