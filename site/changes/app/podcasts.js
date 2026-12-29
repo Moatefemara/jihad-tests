@@ -127,7 +127,7 @@ const PodPlay = {
     Player.start(src);
     const a = Player.el(), k = this.k;
     const pos = P.get(k + "_done", false) ? 0 : P.get(k + "_pos", 0);
-    if (pos > 5) a.addEventListener("loadedmetadata", () => { if (this.k === k) a.currentTime = Math.max(0, pos - 3); }, { once: true });
+    if (pos > 5) a.addEventListener("loadedmetadata", () => { if (this.k === k) Player.to(Math.max(0, pos - 3)); }, { once: true });
     a.playbackRate = P.get("pod_speed", 1);
   },
   hook() {

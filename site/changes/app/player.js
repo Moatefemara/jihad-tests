@@ -11,15 +11,15 @@ const Player = {
   speed() { return P.get("audio_speed", 1); },
   el() {
     if (this.audio) return this.audio;
-    const a = this.audio = new Audio(); a.preload = "auto"; let last = 0;
+    const a = this.audio = new Audio(); a.preload = "auto"; this.last = 0;
     a.addEventListener("ended", () => this.onEnd());
     a.addEventListener("play", () => this.ui()); a.addEventListener("pause", () => { this.keep(); this.ui(); });
-    a.addEventListener("waiting", () => this.ui()); a.addEventListener("loadedmetadata", () => { if (this.at) { if (this.at < a.duration - 3) a.currentTime = this.at; this.at = 0; } this.pos(); });
+    a.addEventListener("waiting", () => this.ui()); a.addEventListener("loadedmetadata", () => { if (this.at) { if (this.at < a.duration - 3) this.to(this.at); this.at = 0; } this.pos(); });
     a.addEventListener("error", () => { if (!a.getAttribute("src")) return; if (this.mode === "stream" ? this.reconnect() : this.retry()) return; this.note = ""; if (this.mode === "stream") Radio.failed(this.url); this.err = this.mode === "stream" ? "تعذّر تشغيل الإذاعة، جرّب تاني أو اختار إذاعة تانية" : "تعذّر تشغيل الصوت، اتأكد من الإنترنت"; toast(this.err); this.ui(); });
     a.addEventListener("playing", () => { this.err = ""; if (this.mode === "stream") { this.tries = 0; Radio.ok(this.url); } this.note = ""; this.skips = 0; this.media(); this.pos(); this.ui(); });
     // على الآيفون والشاشة مقفولة، الانتقال للمقطع اللي بعده لازم يحصل والصوت لسه شغّال: فالمقطع بيتعمله تكرار، وأول ما يرجع للأول بننقل
     a.addEventListener("timeupdate", () => {
-      const t = a.currentTime; if (a.loop && !a.seeking && last > 1 && a.duration - last < 2.5 && t < 1 && last - t > 1) this.wrap(); last = a.currentTime; if (t > 1) this.lp = t; if (this.rt && t - (this.rat || 0) > 8) this.rt = 0;
+      const t = a.currentTime, last = this.last; this.last = t; if (a.loop && last > 1 && a.duration - last < 2.5 && t < 1 && last - t > 1) return this.wrap(); if (t > 1) this.lp = t; if (this.rt && t - (this.rat || 0) > 8) this.rt = 0;
       if (Math.abs(t - (this.kept || 0)) > 5) this.keep();
       if (this.sleepAt > 0 && Date.now() >= this.sleepAt) this.fade();
       if (a.duration - t < 25 && !this.pre_) this.preload();
@@ -47,6 +47,8 @@ const Player = {
   wrap() { const a = this.audio, g = this.gen, pi = typeof PodPlay !== "undefined" ? PodPlay.i : 0; a.muted = true; this.onEnd(); if (g === this.gen && !this.again) { if (this.mode === "pod" && PodPlay.i !== pi) return; a.pause(); } this.again = false; a.muted = false; },
   preload() { this.pre_ = true; const u = this.peek(); if (u) { const p = this.pre || (this.pre = new Audio()); p.preload = "auto"; p.muted = true; p.src = u; } },
   peek() { const n = this.mode === "surah" ? this.nextSurah() : 0; return n ? this.src(this.r, n) : this.mode === "ayah" && this.list && this.a < this.list[1] ? this.ayUrl(this.a + 1) : this.mode === "list" && this.L.i + 1 < this.L.urls.length ? this.L.urls[this.L.i + 1] : null; },
+  /** أي نقلة من المستخدم بتعدّي من هنا، فالرجوع لأول المقطع مايتحسبش إنه خلص */
+  to(t) { this.last = t; this.audio.currentTime = t; },
   keep() { const a = this.audio; if (this.mode === "surah" && a && a.currentTime > 1) { this.kept = a.currentTime; P.put("last_play_pos", Math.floor(a.currentTime)); } },
   fade() { this.sleepAt = 0; const a = this.audio; let v = 1; const t = setInterval(() => { v -= .1; if (v <= .05) { clearInterval(t); a.pause(); a.volume = 1; this.ui(); } else a.volume = v; }, 250); },
   setSleep(m) { clearTimeout(this._sleep); this.sleepAt = m > 0 ? Date.now() + m * 60000 : m; if (m > 0) this._sleep = setTimeout(() => { if (this.sleepAt > 0 && Date.now() >= this.sleepAt - 500) this.fade(); }, m * 60000); },
@@ -54,7 +56,7 @@ const Player = {
   media() {
     const ms = navigator.mediaSession; if (!ms) return; const on = (k, f) => { try { ms.setActionHandler(k, f); } catch (e) {} }, a = this.audio, live = this.mode === "stream";
     on("play", () => a.play()); on("pause", () => a.pause()); on("nexttrack", live && !this.stations ? null : () => this.step(1)); on("previoustrack", live && !this.stations ? null : () => this.step(-1));
-    on("seekto", live ? null : e => { if (e.seekTime != null) a.currentTime = e.seekTime; }); if (!IOS) { on("seekforward", live ? null : () => this.seek(10)); on("seekbackward", live ? null : () => this.seek(-10)); }
+    on("seekto", live ? null : e => { if (e.seekTime != null) this.to(e.seekTime); }); if (!IOS) { on("seekforward", live ? null : () => this.seek(10)); on("seekbackward", live ? null : () => this.seek(-10)); }
   },
   pos() { const a = this.audio, ms = navigator.mediaSession; try { if (ms && ms.setPositionState && isFinite(a.duration) && a.duration > 0) ms.setPositionState({ duration: a.duration, playbackRate: a.playbackRate || 1, position: Math.min(a.currentTime, a.duration) }); } catch (e) {} },
   src(r, s) { return SurahDl.has(r, s) ? SurahDl.key(r, s) : Reciters.url(r, s); },
@@ -84,11 +86,11 @@ const Player = {
   },
   playFile(url, title, sub) { this.mode = "file"; this.title = title; this.sub = sub || ""; this.start(url); },
   start(url) {
-    const a = this.el(); this.gen++; this.err = ""; this.pre_ = false; this.cur = url; this.lp = 0; this.rt = 0; this.rat = 0; if (this.mode !== "stream") this.note = ""; audioType("playback"); a.muted = false; a.src = url; a.loop = IOS && this.mode !== "stream"; const sp = this.mode === "surah" || this.mode === "list" ? this.speed() : 1; a.defaultPlaybackRate = sp; a.playbackRate = sp; a.play().catch(() => {});
+    const a = this.el(); this.gen++; this.err = ""; this.pre_ = false; this.cur = url; this.lp = 0; this.last = 0; this.rt = 0; this.rat = 0; if (this.mode !== "stream") this.note = ""; audioType("playback"); a.muted = false; a.src = url; a.loop = IOS && this.mode !== "stream"; const sp = this.mode === "surah" || this.mode === "list" ? this.speed() : 1; a.defaultPlaybackRate = sp; a.playbackRate = sp; a.play().catch(() => {});
     if ("mediaSession" in navigator) navigator.mediaSession.metadata = new MediaMetadata({ title: arDigits(this.title), artist: arDigits(this.sub), album: "جهاد", artwork: [{ src: "../icons/icon-512.png", sizes: "512x512", type: "image/png" }] });
     this.media(); this.ui();
   },
-  seek(d) { const a = this.audio; if (a && isFinite(a.duration)) a.currentTime = Math.max(0, Math.min(a.duration - 1.5, a.currentTime + d)); },
+  seek(d) { const a = this.audio; if (a && isFinite(a.duration)) this.to(Math.max(0, Math.min(a.duration - 1.5, a.currentTime + d))); },
   order() { const r = this.r; return this.queue || Q.surahs.map((_, i) => i + 1).filter(s => !r || Reciters.has(r, s)); },
   nextSurah() { const rp = this.rep(); if (rp === 1 || rp === 3) return 0; const q = this.order(), i = q.indexOf(this.s); return i + 1 < q.length ? q[i + 1] : rp === 2 ? q[0] : 0; },
   upcoming(n) { const rp = this.rep(), q = this.order(), i = q.indexOf(this.s), o = []; if (rp === 1 || rp === 3) return o; for (let k = 1; k <= n && k < q.length; k++) { const j = i + k; if (j < q.length) o.push(q[j]); else if (rp === 2) o.push(q[j - q.length]); } return o; },
@@ -98,7 +100,7 @@ const Player = {
     else if (this.mode === "list") { const i = this.L.i + d; if (i >= 0 && i < this.L.urls.length) this.playList(this.L.name, this.L.artist, this.L.urls, this.L.titles, i); }
     else if (this.mode === "ayah" && this.a + d >= 0 && this.a + d < Q.AYAHS) this.playAyah(this.a + d, this.list, this.folder, this.aname);
   },
-  replay() { const a = this.audio; this.again = true; a.currentTime = 0; a.play().catch(() => {}); },
+  replay() { const a = this.audio; this.again = true; this.to(0); a.play().catch(() => {}); },
   onEnd() {
     if (this._then) { const f = this._then; this._then = null; this.mode = ""; this.ui(); f(); return; }
     if (this.mode === "stream" && this.reconnect()) return;
@@ -133,7 +135,7 @@ function PlayerScreen() {
         const qr = md === "surah" || !md, k = P.get("reciter", ""), cur = qr ? Player.r || all.find(x => x.key === k) || all.find(x => /العفاسي/.test(x.name)) || all[0] : null, sn = md === "surah" ? Player.s : P.get("last_play_surah", 0), rp = Player.rep(), live = md === "stream";
         if (qr && !Player.r) Player.r = cur;
         this.cv = h("div", { class: "pcover" }, coverStars(), qr ? avatar(cur.name, photos) : icon(L ? "shield" : live ? "radio" : "headphones", 68));
-        this.pb = h("input", { type: "range", min: 0, max: 1000, value: 0, class: "range ltr", "aria-label": "موضع التلاوة" }); this.pb.oninput = () => { this.drag = true; }; this.pb.onchange = () => { this.drag = false; if (isFinite(a.duration)) a.currentTime = Math.min(a.duration - 1.5, this.pb.value / 1000 * a.duration); };
+        this.pb = h("input", { type: "range", min: 0, max: 1000, value: 0, class: "range ltr", "aria-label": "موضع التلاوة" }); this.pb.oninput = () => { this.drag = true; }; this.pb.onchange = () => { this.drag = false; if (isFinite(a.duration)) Player.to(Math.min(a.duration - 1.5, this.pb.value / 1000 * a.duration)); };
         this.t1 = h("b"); this.t2 = h("b"); this.pp = h("button", { class: "bigbtn", "aria-label": "تشغيل أو إيقاف", onclick: () => Player.toggle() }); this.er = h("div", { class: "center small", style: { color: "var(--danger)" } });
         const cb = (ic, sz, t, f) => h("button", { class: "hbtn", "aria-label": t, onclick: f }, icon(ic, sz)), rps = L ? ["متتابع", "تكرار المقطع", "تكرار الكل"] : Player.REP;
         const mins = [0, 15, 30, 45, 60, -1], slT = ["إيقاف المؤقّت", "١٥ دقيقة", "٣٠ دقيقة", "٤٥ دقيقة", "ساعة", "بنهاية السورة الحالية"], sl = Player.sleepAt, sp = Player.speed(), dl = qr && sn && SurahDl.has(cur, sn), pend = qr && sn && SurahDl.busy[SurahDl.id(cur, sn)];
