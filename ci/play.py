@@ -71,6 +71,13 @@ def surah_doze():
 def surah_restricted():
     "battery set to «restricted», the app left for the home screen"
     restrict(True); qa("play:108", 5); home(); watch("surah_restricted", 240); restrict(False)
+def doze_normal():
+    "ordinary battery setting, screen off, the phone forced into deep sleep"
+    sh("dumpsys battery unplug"); qa("play:105", 5); home(); screen(False); sh("dumpsys deviceidle force-idle"); watch("doze_normal", 260); sh("dumpsys deviceidle unforce; dumpsys battery reset"); screen(True)
+def cut_notice():
+    "restricted battery: the phone ends the recitation; the app says why on the next opening"
+    restrict(True); qa("play:105", 25); home(); watch("cut_notice", 95); adb("shell", "am", "start", "-W", "-n", f"{PKG}/.MainActivity"); time.sleep(5); shot("cut_notice")
+    log("  notice shown:", any("وقفت لوحدها" in t for t, d, b in nodes())); tap("افتح الإعدادات", miss=True); time.sleep(3); shot("cut_settings"); back(); qa("screen:AudioScreen", 5); shot("cut_card"); restrict(False)
 def message_sound():
     "another app takes the sound for three seconds, twice, with the app in the background"
     qa("play:105", 6); home()

@@ -22,6 +22,7 @@ for (const [en, eng, dev] of [["chrome", chromium, "Pixel 7"], ["webkit", webkit
   await run("a reciter with few surahs", `(async()=>{await Q.load();await Reciters.load();await Player.playSurah({key:"t",name:"تجربة",server:"https://server8.mp3quran.net/t/",surahs:"110,112,114"},110)})()`, null, 25000, x => x.T.length === 3 && x.T.at(-1).includes("الناس"));
   await p.evaluate(() => P.put("reciter", "basit")); say(await p.evaluate(async () => /عبد ?الباسط/.test(Reciters.cur(await Reciters.load()).name)), "a reciter picked from the short list is still him");  await p.evaluate(() => P.put("reciter", ""));
   await p.evaluate(() => Player.setRep(3)); await run("stop after the surah", play(112), null, 7000, (x, live) => !live && x.T.length === 1 && !x.on); say(await p.evaluate(() => P.get("autonext", true) === false), "switch follows the player");
+  for (let k = 0; k < 6; k++) await run("stop after the surah, again " + k, play(112), null, 6000, (x, live) => !live && x.T.length === 1 && !x.on);
   await run("clips go on even then", () => Player.playList("الرقية", "x", ["/a1.mp3", "/a2.mp3", "/a3.mp3"], ["1", "2", "3"], 0), null, 20000, x => x.T.length === 3);
   await p.evaluate(() => Player.setRep(0)); await run("ayah after ayah", () => Player.playAyah(6230, [6230, 6233]), null, 25000, x => x.T.length === 4);
   await run("clips: one missing", () => Player.playList("الرقية", "x", ["/a1.mp3", "/a2.mp3", "/a3.mp3"], ["1", "2", "3"], 0), null, 30000, x => x.T.length === 3 && x.on, u => u.includes("a2") ? "404" : "ok");

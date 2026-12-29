@@ -13,7 +13,11 @@ const Player = {
     if (this.audio) return this.audio;
     const a = this.audio = new Audio(); a.preload = "auto"; this.last = 0;
     a.addEventListener("ended", () => this.onEnd());
-    a.addEventListener("play", () => this.ui()); a.addEventListener("pause", () => { this.keep(); this.ui(); });
+    a.addEventListener("play", () => {
+      // الآيفون بيشغّل المقطع من الأول لوحده بعد ما نوقفه في آخره: نوقفه، ولو المستخدم شغّله نرجّع التكرار زي ما كان
+      if (this.halt && !this.want && Date.now() - this.halt < 700) { a.pause(); return; }
+      if (this.halt) { this.halt = 0; a.loop = IOS && this.mode !== "stream"; } this.want = false; this.ui();
+    }); a.addEventListener("pause", () => { this.keep(); this.ui(); });
     a.addEventListener("waiting", () => this.ui()); a.addEventListener("loadedmetadata", () => { if (this.at) { if (this.at < a.duration - 3) this.to(this.at); this.at = 0; } this.pos(); });
     a.addEventListener("error", () => { if (!a.getAttribute("src")) return; if (this.mode === "stream" ? this.reconnect() : this.retry()) return; this.note = ""; if (this.mode === "stream") Radio.failed(this.url); this.err = this.mode === "stream" ? "تعذّر تشغيل الإذاعة، جرّب تاني أو اختار إذاعة تانية" : "تعذّر تشغيل الصوت، اتأكد من الإنترنت"; toast(this.err); a.pause(); this.ui(); });
     a.addEventListener("playing", () => { this.err = ""; if (this.mode === "stream") { this.tries = 0; Radio.ok(this.url); } this.note = ""; this.skips = 0; this.media(); this.pos(); this.ui(); });
@@ -44,7 +48,7 @@ const Player = {
     });
     return true;
   },
-  wrap() { const a = this.audio, g = this.gen, pi = typeof PodPlay !== "undefined" ? PodPlay.i : 0; a.muted = true; this.onEnd(); if (g === this.gen && !this.again) { if (this.mode === "pod" && PodPlay.i !== pi) return; a.pause(); } this.again = false; a.muted = false; },
+  wrap() { const a = this.audio, g = this.gen, pi = typeof PodPlay !== "undefined" ? PodPlay.i : 0; a.muted = true; this.onEnd(); if (g === this.gen && !this.again) { if (this.mode === "pod" && PodPlay.i !== pi) return; a.loop = false; this.halt = Date.now(); a.pause(); } this.again = false; a.muted = false; },
   preload() { this.pre_ = true; const u = this.peek(); if (u) { const p = this.pre || (this.pre = new Audio()); p.preload = "auto"; p.muted = true; p.src = u; } },
   peek() { const n = this.mode === "surah" ? this.nextSurah() : 0; return n ? this.src(this.r, n) : this.mode === "ayah" && this.list && this.a < this.list[1] ? this.ayUrl(this.a + 1) : this.mode === "list" && this.L.i + 1 < this.L.urls.length ? this.L.urls[this.L.i + 1] : null; },
   /** أي نقلة من المستخدم بتعدّي من هنا، فالرجوع لأول المقطع مايتحسبش إنه خلص */
@@ -86,7 +90,7 @@ const Player = {
   },
   playFile(url, title, sub) { this.mode = "file"; this.title = title; this.sub = sub || ""; this.start(url); },
   start(url) {
-    const a = this.el(); this.gen++; this.err = ""; this.pre_ = false; this.cur = url; this.lp = 0; this.last = 0; this.rt = 0; this.rat = 0; if (this.mode !== "stream") this.note = ""; audioType("playback"); a.muted = false; a.src = url; a.loop = IOS && this.mode !== "stream"; const sp = this.mode === "surah" || this.mode === "list" ? this.speed() : 1; a.defaultPlaybackRate = sp; a.playbackRate = sp; a.play().catch(() => {});
+    const a = this.el(); this.gen++; this.halt = 0; this.err = ""; this.pre_ = false; this.cur = url; this.lp = 0; this.last = 0; this.rt = 0; this.rat = 0; if (this.mode !== "stream") this.note = ""; audioType("playback"); a.muted = false; a.src = url; a.loop = IOS && this.mode !== "stream"; const sp = this.mode === "surah" || this.mode === "list" ? this.speed() : 1; a.defaultPlaybackRate = sp; a.playbackRate = sp; a.play().catch(() => {});
     if ("mediaSession" in navigator) navigator.mediaSession.metadata = new MediaMetadata({ title: arDigits(this.title), artist: arDigits(this.sub), album: "جهاد", artwork: [{ src: "../icons/icon-512.png", sizes: "512x512", type: "image/png" }] });
     this.media(); this.ui();
   },
@@ -111,7 +115,7 @@ const Player = {
     else { this.audio.pause(); this.ui(); }
   },
   stop() { this._then = null; this.gen++; clearTimeout(this._rc); if (this.audio) { this.keep(); this.audio.loop = false; this.audio.pause(); this.audio.removeAttribute("src"); this.audio.load(); } this.mode = ""; this.sleepAt = 0; this.ui(); },
-  toggle() { const a = this.el(); if (!this.mode) { if (P.get("last_play_surah", 0)) this.resume(); else App.push(AudioScreen()); return; } if (a.paused) a.play().catch(() => {}); else a.pause(); },
+  toggle() { const a = this.el(); if (!this.mode) { if (P.get("last_play_surah", 0)) this.resume(); else App.push(AudioScreen()); return; } if (a.paused) { this.want = !!this.halt; a.play().catch(() => {}); } else a.pause(); },
   busy() { const a = this.audio; return !!(a && this.mode && !a.paused && a.readyState < 3); },
   ui() {
     const m = document.getElementById("mini"), ps = App.top();
