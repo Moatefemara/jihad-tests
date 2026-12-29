@@ -1,0 +1,41 @@
+name: crawl
+# Opens every screen of the test build, scrolls it and taps around.
+on:
+  workflow_dispatch:
+    inputs:
+      prefs: { type: string, default: "" }
+      tag: { type: string, default: "" }
+permissions:
+  contents: write
+jobs:
+  crawl:
+    runs-on: ubuntu-latest
+    timeout-minutes: 85
+    strategy:
+      fail-fast: false
+      matrix: { shard: [0, 1, 2, 3] }
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          curl -fsSL --retry 5 -o apk/base.apk "$(cat apk/base_url.txt)"; python3 -I ci/apk.py apply apk/base.apk apk/patch.bin apk/jihad.apk; rm apk/base.apk
+          command -v convert || (sudo apt-get update -qq; sudo apt-get install -y -qq imagemagick)
+      - run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules; sudo udevadm trigger --name-match=kvm
+      - uses: reactivecircus/android-emulator-runner@v2
+        env: { P: "${{ inputs.prefs }}" }
+        with:
+          api-level: 34
+          target: default
+          arch: x86_64
+          profile: pixel_6
+          ram-size: 4096M
+          disk-size: 8000M
+          emulator-options: -no-window -gpu swiftshader_indirect -no-snapshot -no-boot-anim -camera-back none
+          disable-animations: true
+          script: python3 ci/crawl.py ${{ matrix.shard }} 4 "$P"
+      - if: always()
+        env: { TOKEN: "${{ github.token }}" }
+        run: |
+          mkdir -p results; cd results; git init -q; git checkout -q -b r; git config user.name ci; git config user.email ci@users.noreply.github.com; git add -A; git commit -qm "crawl ${{ github.run_id }}"
+          git push -f -q "https://x-access-token:${TOKEN}@github.com/${{ github.repository }}" r:results-crawl-${{ matrix.shard }}${{ inputs.tag }}
