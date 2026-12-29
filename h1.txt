@@ -1,0 +1,30 @@
+HTTP/2 301 
+date: Tue, 29 Dec 2026 11:39:42 GMT
+content-type: text/html; charset=UTF-8
+location: https://www.mp3quran.net/api/v3/reciters?language=ar
+speculation-rules: "/cdn-cgi/speculation"
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=mdsAJhO94helfkMb1Mc%2B1Esg1rrhe78ZRZfa2v7itgWXfh3Dwwrq%2BRVbhrgRKbBvngU79pJxx%2BmpRKMsSSSWdYkCgcYDdyM%2FDj%2B0jtdIxp63iTJLx%2Fg2rTDoS3%2Fq3A%3D%3D"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+access-control-allow-origin: *
+server: cloudflare
+cf-ray: a71886964a6fe87d-IAD
+alt-svc: h3=":443"; ma=86400
+
+HTTP/2 200 
+date: Tue, 29 Dec 2026 11:39:42 GMT
+content-type: application/json
+server: cloudflare
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+vary: Accept-Encoding
+cache-control: public, max-age=86400, must-revalidate
+access-control-allow-origin: *
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=K15ZYC863ypXTnDbKJyvM9j2so63g722L5hSn0gtiVxadT0HBWhiIOFcVkZVJIiChw2KagweUOBKbPZ%2FfBCecoje9GKIDI54OeblYHI%2FtQyFjz%2B9b7%2FSK%2FuVtl0C5%2B3YOfM%3D"}]}
+access-control-allow-methods: GET, POST, PUT, DELETE, OPTIONS
+access-control-allow-headers: Authorization, Origin, X-Requested-With, Content-Type, Accept
+age: 66859
+last-modified: Mon, 28 Dec 2026 17:05:23 GMT
+cf-cache-status: HIT
+speculation-rules: "/cdn-cgi/speculation"
+cf-ray: a71886968dc13f01-IAD
+alt-svc: h3=":443"; ma=86400
+
