@@ -1,0 +1,35 @@
+ok   chrome old plan kept: {"n":1,"page":120,"from":110,"days":30,"remt":1200,"k":20,"u":0,"prog":"١٠ من ٢٠ صفحة","old":20,"end":24}
+ok   chrome home shows the wird
+ok   chrome done: true,130,20,خلّصت ورد النهارده، تقبّل الله
+ok   chrome undo: false,120,10
+ok   chrome five prayers: 5
+ok   chrome one prayer's part recorded
+ok   chrome read to the end of a surah: الأنفال ١
+ok   chrome form summary
+ok   chrome range slider moves the start
+ok   chrome surah khatma: {"n":2,"u":4,"by":"a","amt":4,"wk":95,"f":0,"days":29,"fri":false,"last":6236,"scr":"ورد القرآن"}
+ok   chrome finished: -1,1,true,1
+ok   chrome started again
+ok   chrome reminder: [[1200,null],[1200,["وردك اليومي: ختمتي - ٢٠ رجب","٤ سور: من أول الفاتحة إلى آخر النساء"]]]
+ok   chrome deleted one, the other stays
+ok   chrome mushaf button: صفحة ٤ ▾ | ✓ قريت لحد آخر الصفحة دي
+ok   chrome recorded from the mushaf
+ok   chrome no sideways scroll
+ok   webkit old plan kept: {"n":1,"page":120,"from":110,"days":30,"remt":1200,"k":20,"u":0,"prog":"١٠ من ٢٠ صفحة","old":20,"end":24}
+ok   webkit home shows the wird
+ok   webkit done: true,130,20,خلّصت ورد النهارده، تقبّل الله
+ok   webkit undo: false,120,10
+ok   webkit five prayers: 5
+ok   webkit one prayer's part recorded
+ok   webkit read to the end of a surah: الأنفال ١
+ok   webkit form summary
+ok   webkit range slider moves the start
+ok   webkit surah khatma: {"n":2,"u":4,"by":"a","amt":4,"wk":95,"f":0,"days":29,"fri":false,"last":6236,"scr":"ورد القرآن"}
+ok   webkit finished: -1,1,true,1
+ok   webkit started again
+ok   webkit reminder: [[1200,null],[1200,["وردك اليومي: ختمتي - ٢٠ رجب","٤ سور: من أول الفاتحة إلى آخر النساء"]]]
+ok   webkit deleted one, the other stays
+ok   webkit mushaf button: صفحة ٤ ▾ | ✓ قريت لحد آخر الصفحة دي
+ok   webkit recorded from the mushaf
+ok   webkit no sideways scroll
+ALL GOOD
