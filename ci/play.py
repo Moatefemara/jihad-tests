@@ -80,7 +80,7 @@ def ui_reciter(name, surah):
 def reciter_fg(): ui_reciter("أحمد نعينع", "الكافرون"); watch("reciter_fg", 150)
 def reciter_off(): ui_reciter("عبدالباسط", "الكوثر"); home(); screen(False); watch("reciter_off", 170); screen(True); op("player"); shot("reciter_player")
 def mushaf_start(page):
-    qa("pref:q_page=%d" % page, 1); op("ayah:%s" % AY, 6); tap("GOT IT", miss=False); shot("mushaf_open")
+    qa("pref:q_page=%d" % page, 1); op("ayah:%s" % AY, 6); clear(); tap("GOT IT", miss=False) or tap("Got it", miss=False); shot("mushaf_open")
     for _ in range(3):
         L = [b for t, d, b in nodes() if "تشغيل من أول الصفحة" in t]
         if L: y = (L[0][1] + L[0][3]) // 2; pt(205, y - 20); shot("mushaf_play"); return
@@ -93,11 +93,14 @@ def mushaf_home(): mushaf_start(601); home(); watch("mushaf_home", 90)
 def list_ruqyah(): qa("screen:RuqyahScreen"); shot("ruqyah"); (find("استمع", 4) or find("تشغيل", 4)); watch("list_ruqyah", 90)
 def podcast(): qa("screen:PodcastsHome", 8); shot("podcasts")
 def net(on): sh("svc wifi %s; svc data %s" % (("enable",) * 2 if on else ("disable",) * 2)); time.sleep(2)
+def clear():
+    "a system box about the launcher can cover the app"
+    if any("t responding" in t for t, d, b in nodes()): tap("Wait", miss=False)
 def fresh_play(): sh(f"rm -rf /data/data/{PKG}/cache/next_audio")
 def ui_play(surah, prefs=()):
     """same list the reciter page uses, then reads the player's own words"""
-    fresh_play()
-    for k in prefs: qa("pref:" + k, 1)
+    fresh_play(); clear()
+    for k in ("audio_repeat=0", "audio_continue=true") + tuple(prefs): qa("pref:" + k, 1)
     qa("play:%d" % surah, 5); op("player", 3); shot("player")
 def stop_off():
     "the old switch says «don't go on» while the player says «متتابع»"
@@ -107,7 +110,7 @@ def list_mode3():
     ui_play(112, ["audio_repeat=3", "audio_continue=true"]); watch("stop_after_picked", 70)
 def migrate():
     "the same two settings left by an older version, then the app opens again"
-    qa("pref:audio_seq_fix=false", 1); qa("pref:audio_continue=false", 1); qa("pref:audio_repeat=3", 1); stop(); ui_play(112); watch("after_update", 70)
+    qa("pref:audio_seq_fix=false", 1); qa("pref:audio_continue=false", 1); qa("pref:audio_repeat=3", 1); stop(); clear(); qa("play:112", 5); op("player", 3); shot("player"); watch("after_update", 70)
 def broken_next():
     "the next surah was cached damaged"
     ui_play(108); d = f"/data/data/{PKG}/cache/next_audio"; time.sleep(8); log("  ", sh(f"ls -l {d}").replace("\n", " ; "))
@@ -159,7 +162,7 @@ ALL = {k: v for k, v in globals().items() if callable(v)}
 if __name__ == "__main__":
     adb("install", "-r", "-g", sys.argv[1], t=400); adb("root"); time.sleep(4)
     for s in ("window_animation_scale", "transition_animation_scale", "animator_duration_scale"): sh(f"settings put global {s} 0")
-    sh("settings put system screen_off_timeout 1800000; settings put global hide_error_dialogs 1")
+    sh("settings put system screen_off_timeout 1800000; settings put global hide_error_dialogs 1; settings put secure immersive_mode_confirmations confirmed")
     u = re.search(r"userId=(\d+)", sh(f"dumpsys package {PKG}")); uid[0] = u[1] if u else "x"; log("version", re.search(r"versionName=\S+", sh(f"dumpsys package {PKG}"))[0], "android", sh("getprop ro.build.version.release").strip())
     adb("logcat", "-c"); lc = subprocess.Popen(["adb", "logcat", "-v", "time"], stdout=open(OUT + "/logcat_play.txt", "wb")); fresh(); shot("start")
     for k in sys.argv[2].split(","):
