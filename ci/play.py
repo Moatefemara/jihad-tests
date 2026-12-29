@@ -144,6 +144,11 @@ def net_flap():
             p = snap()[0]
             if "BUFFERING" in p or time.sleep(.4): break
         net(False); time.sleep(4 + 6 * (k % 3)); net(True); watch(f"net_flap{k}", 70); screen(True); stop()
+def net_hole():
+    "the network goes silent without any error (packets dropped) as the surah changes, for a minute"
+    ui_play(108); screen(False); time.sleep(5); sh(f"rm -rf /data/data/{PKG}/cache/next_audio")
+    R = "for t in iptables ip6tables; do $t -%s OUTPUT -p tcp -m multiport --dports 80,443 -j DROP; $t -%s INPUT -p tcp -m multiport --sports 80,443 -j DROP; done"
+    log("  drop", sh(R % ("I", "I"))[-200:].strip()); watch("hole", 75); sh(R % ("D", "D")); watch("hole_gone", 130); screen(True)
 def repeat_one(): ui_play(108, ["audio_repeat=1"]); watch("repeat_one", 60); qa("pref:audio_repeat=0", 1)
 def stop_after():
     ui_play(108, ["audio_repeat=3", "audio_continue=false"]); watch("stop_after", 60); qa("pref:audio_repeat=0", 1); qa("pref:audio_continue=true", 1)
