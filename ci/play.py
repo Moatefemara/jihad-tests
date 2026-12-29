@@ -152,6 +152,11 @@ def net_hole():
 def reels():
     qa("screen:ReelsScreen", 7)
     for k in range(6): shot("reel"); sh("input swipe 540 1700 540 600 250"); time.sleep(3)
+def looks():
+    for q in "KinScreen NarrationStudio HistoryScreen WirdScreen HomeEdit PlayerScreen ImsakiyaScreen TasbihScreen AchievementsScreen HisabScreen LecturesHome SeerahScreen LibraryHome".split():
+        qa("screen:" + q, 5); shot(q)
+        if q == "HistoryScreen": sh("input swipe 540 1700 540 800 350"); time.sleep(2); shot(q)
+    log("  alive", sh(f"pidof {PKG}").strip())
 def repeat_one(): ui_play(108, ["audio_repeat=1"]); watch("repeat_one", 60); qa("pref:audio_repeat=0", 1)
 def stop_after():
     ui_play(108, ["audio_repeat=3", "audio_continue=false"]); watch("stop_after", 60); qa("pref:audio_repeat=0", 1); qa("pref:audio_continue=true", 1)
