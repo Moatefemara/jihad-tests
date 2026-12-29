@@ -65,8 +65,17 @@ def stop(): sh(f"am force-stop {PKG}"); time.sleep(1); sh("dumpsys deviceidle un
 def surah_fg(): qa("play:111", 5); op("player"); watch("surah_fg", 100)
 def surah_off(): qa("play:108", 5); screen(False); watch("surah_off", 170); screen(True)
 def surah_home(): qa("play:110", 5); home(); watch("surah_home", 100)
+def restrict(on): sh("dumpsys battery unplug; am set-standby-bucket %s %s; cmd appops set %s RUN_ANY_IN_BACKGROUND %s" % (PKG, "rare" if on else "active", PKG, "ignore" if on else "allow"))
 def surah_doze():
-    qa("play:105", 6); home(); screen(False); sh("dumpsys battery unplug; am set-standby-bucket %s rare; cmd appops set %s RUN_ANY_IN_BACKGROUND ignore; dumpsys deviceidle force-idle" % (PKG, PKG)); watch("surah_doze", 200); sh("dumpsys deviceidle unforce; dumpsys battery reset; cmd appops set %s RUN_ANY_IN_BACKGROUND allow" % PKG); screen(True)
+    restrict(True); qa("play:105", 5); op("player", 3); shot("restricted"); home(); screen(False); sh("dumpsys deviceidle force-idle"); watch("surah_doze", 260); sh("dumpsys deviceidle unforce; dumpsys battery reset"); restrict(False); screen(True)
+def surah_restricted():
+    "battery set to «restricted», the app left for the home screen"
+    restrict(True); qa("play:108", 5); home(); watch("surah_restricted", 240); restrict(False)
+def message_sound():
+    "another app takes the sound for three seconds, twice, with the app in the background"
+    qa("play:105", 6); home()
+    for _ in range(2): time.sleep(8); sh("cmd media_session dispatch pause"); time.sleep(3); log("  ", snap()[0]); sh("cmd media_session dispatch play"); time.sleep(3); log("  ", snap()[0])
+    watch("message_sound", 170)
 def ui_reciter(name, surah):
     qa("screen:RecitersHome", 9); shot("reciters"); find(name, 3) or find("مشاري", 6); time.sleep(3); shot("reciter")
     for _ in range(14): sh("input swipe 540 1900 540 300 90")
