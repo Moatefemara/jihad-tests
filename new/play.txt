@@ -1,0 +1,22 @@
+11:36:19 version versionName=2.8.1 android 14
+11:36:32 == surah_restricted
+11:36:39    +0s PLAYING(3) 0s سورة الكوثر, مشاري راشد العفاسي, جهاد • القرآن الكريم  | playing -
+11:37:00    +21s PLAYING(3) 0s سورة الكافرون, مشاري راشد العفاسي, جهاد • القرآن الكريم  | playing -
+11:37:46    +67s  | playing -
+11:40:38 RESULT surah_restricted: titles 2, sounds 0, longest silence ~237s, playing at end: NO
+11:40:52 == surah_doze
+11:41:03    +0s PLAYING(3) 0s سورة الفيل, مشاري راشد العفاسي, جهاد • القرآن الكريم  | playing -
+11:41:45    +42s PLAYING(3) 0s سورة قريش, مشاري راشد العفاسي, جهاد • القرآن الكريم  | playing -
+11:42:03    +60s  | playing -
+11:45:23 RESULT surah_doze: titles 2, sounds 0, longest silence ~258s, playing at end: NO
+11:45:38 == message_sound
+11:45:57    PAUSED(2) 13s سورة الفيل, مشاري راشد العفاسي, جهاد • القرآن الكريم 
+11:46:00    PLAYING(3) 13s سورة الفيل, مشاري راشد العفاسي, جهاد • القرآن الكريم 
+11:46:11    PAUSED(2) 24s سورة الفيل, مشاري راشد العفاسي, جهاد • القرآن الكريم 
+11:46:14    PLAYING(3) 24s سورة الفيل, مشاري راشد العفاسي, جهاد • القرآن الكريم 
+11:46:14    +0s PLAYING(3) 24s سورة الفيل, مشاري راشد العفاسي, جهاد • القرآن الكريم  | playing -
+11:46:35    +21s PLAYING(3) 0s سورة قريش, مشاري راشد العفاسي, جهاد • القرآن الكريم  | playing -
+11:47:20    +66s PLAYING(3) 0s سورة الماعون, مشاري راشد العفاسي, جهاد • القرآن الكريم  | playing -
+11:48:18    +124s PLAYING(3) 0s سورة الكوثر, مشاري راشد العفاسي, جهاد • القرآن الكريم  | playing -
+11:48:42    +148s PLAYING(3) 0s سورة الكافرون, مشاري راشد العفاسي, جهاد • القرآن الكريم  | playing -
+11:49:06 RESULT message_sound: titles 5, sounds 0, longest silence ~171s, playing at end: NO
