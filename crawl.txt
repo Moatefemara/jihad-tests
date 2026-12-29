@@ -1,0 +1,44 @@
+  TINY AchievementsScreen | باني السور [116, 2103, 854, 2106]
+ok  AchievementsScreen 
+  TINY CalendarScreen | ٨ ذو الحجة ١٤٤٨ هـ • الجمعة، ١٤ مايو ٢٠٢ [296, 275, 875, 280]
+ok  CalendarScreen 
+  TINY SettingsScreen | ٢٣ [84, 2101, 911, 2106]
+ok  SettingsScreen 
+ok  KidsWords 
+  TINY HifzSetup | صفحتان [0, 400, 12, 486]
+ok  HifzSetup 
+  TINY HifzSetup > ٣ آيات | صفحتان [0, 400, 11, 486]
+  TINY HifzSetup > ٧ آيات | صفحتان [0, 400, 12, 486]
+  TINY HifzSetup > ١٥ آية | صفحتان [0, 400, 12, 486]
+  TINY HifzSetup > نصف صفحة | صفحتان [0, 400, 13, 486]
+  TINY HifzSetup > خفيفة | صفحتان [0, 400, 12, 486]
+ok  HifzWeak 
+ok  StatsScreen 
+ok  NamesGame 
+ok  ReviewPlan 
+  TINY AudioScreen | بث مباشر [289, 2099, 890, 2106]
+  TINY AudioScreen | سورة الفرقان [289, 2103, 890, 2106]
+ok  AudioScreen 
+  TINY AudioScreen > ؟ | بث مباشر [289, 2099, 890, 2106]
+  TINY AudioScreen > تشغيل السورة التالية تلقائيًا | بث مباشر [289, 2099, 890, 2106]
+  TINY AudioScreen > ؟ | بث مباشر [289, 2099, 890, 2106]
+  TINY AudioScreen > ؟ | بث مباشر [289, 2099, 890, 2106]
+  TINY AudioScreen > ؟ | بث مباشر [289, 2099, 890, 2106]
+  TINY AudioScreen > ؟ | بث مباشر [289, 2099, 890, 2106]
+ok  PodcastsHome 
+  TINY HadithScreen | ٧٢٧٧ حديث · ٩٧ كتاب · كله صحيح [137, 2105, 858, 2106]
+ok  HadithScreen 
+  TINY QuizHub | رتّب كلمات الآيات بالترتيب [116, 2097, 879, 2106]
+ok  QuizHub 
+ok  FajrWakeScreen 
+ok  HistoryQuiz 
+ok  FastScreen 
+  TINY FastScreen > › | الاثنين والخميس والأيام البيض (١٣ و١٤ و١ [74, 2105, 1006, 2106]
+  TINY BooksHome | الحديث وعلومه › أحاديث الأحكام • حوالي ١ [84, 2104, 791, 2106]
+ok  BooksHome 
+  TINY BooksHome > القرآن وعلومه (٢) | عبد الرحمن بن ناصر بن السعدي (ت ١٣٧٦ هـ) [84, 2104, 791, 2106]
+  TINY BooksHome > العقيدة (٤) | العقيدة › متون العقيدة • حوالي ٦ صفحة [84, 2098, 791, 2106]
+ok  QiblaScreen 
+ok  PrayersScreen 
+ok  RecitersHome 
+DONE 20 screens 163 pictures 1447 s
