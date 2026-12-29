@@ -147,6 +147,9 @@ def mushaf_keys():
 def mushaf_then_surah(): mushaf_start(601); time.sleep(5); qa("play:112", 5); watch("mushaf_then_surah", 50); back(); mushaf_start(601); watch("surah_then_mushaf", 30)
 def hifz_listen(): qa("screen:HifzHome", 5); shot("hifz")
 def wird_listen(): op("wird", 6); shot("wird"); (find("استمع", 4) or find("استماع", 2)); time.sleep(4); shot("wird_listen"); screen(False); watch("wird_listen", 70); screen(True)
+def default_reciter():
+    "nobody chosen yet: the full list arrives while a surah plays, the voice must stay the same"
+    ui_play(110); log("  before", snap()[0]); qa("screen:RecitersHome", 14); watch("default_reciter", 70)
 def reciters_health():
     import json, random, urllib.request, concurrent.futures as cf
     H = {"User-Agent": "Jihad-Android"}
