@@ -1,0 +1,42 @@
+  TINY HisabScreen | بِرّ الوالدين وصلة الرحم [95, 275, 885, 280]
+ok  HisabScreen 
+ok  MoreHome 
+  TEXT MoreHome > ؟ | خط العرض: ٣٠.٠٤٤٤٠   خط الطول: ٣١.٢٣٥٧٠
+  TEXT MoreHome > ؟ | مثال: ٣٠٫٠٤٤٤, ٣١٫٢٣٥٧
+ok  ZakatScreen 
+ok  KidsHome 
+ok  HifzHome 
+  TINY HifzHome > ابدأ إعداد خطتك | صفحتان [0, 391, 12, 477]
+ok  HifzStats 
+ok  RadioScreen 
+ok  SimilarQuiz 
+ok  QuickReview 
+  TINY QuranIndex | سورة الحج [181, 2101, 870, 2106]
+  TINY QuranIndex | ص ٢٨٢ [79, 275, 174, 278]
+ok  QuranIndex 
+  EMPTY QuranIndex > ؟ []
+  EMPTY QuranIndex > ؟ []
+  TINY MuezzinScreen | الشيخ مالك شيبة الحمد [84, 2103, 854, 2106]
+  TINY MuezzinScreen | أذان الفجر [84, 275, 996, 276]
+ok  MuezzinScreen 
+  TINY GuidesHome | المناسك يومًا بيوم على خريطة المشاعر [163, 2105, 733, 2106]
+  TINY GuidesHome | العمرة [163, 275, 733, 279]
+ok  GuidesHome 
+CRASH  GuidesHome > ▶ شاهدها كحلقة كارتون 
+  EMPTY KinScreen []
+ok  KinScreen 
+  EMPTY NarrationStudio []
+ok  NarrationStudio 
+  EMPTY HistoryScreen []
+ok  HistoryScreen 
+  EMPTY WirdScreen []
+ok  WirdScreen 
+  EMPTY HomeEdit []
+ok  HomeEdit 
+  EMPTY PlayerScreen []
+ok  PlayerScreen 
+  EMPTY ImsakiyaScreen []
+ok  ImsakiyaScreen 
+  EMPTY TasbihScreen []
+ok  TasbihScreen 
+DONE 20 screens 118 pictures 1892 s
