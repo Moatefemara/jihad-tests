@@ -172,7 +172,7 @@ if __name__ == "__main__":
     adb("install", "-r", "-g", sys.argv[1], t=400); adb("root"); time.sleep(4)
     for s in ("window_animation_scale", "transition_animation_scale", "animator_duration_scale"): sh(f"settings put global {s} 0")
     sh("settings put system screen_off_timeout 1800000; settings put global hide_error_dialogs 1; settings put secure immersive_mode_confirmations confirmed")
-    u = re.search(r"userId=(\d+)", sh(f"dumpsys package {PKG}")); uid[0] = u[1] if u else "x"; log("version", re.search(r"versionName=\S+", sh(f"dumpsys package {PKG}"))[0], "android", sh("getprop ro.build.version.release").strip())
+    u = re.search(r"(?:userId|appId)=(\d+)", sh(f"dumpsys package {PKG}")); uid[0] = u[1] if u else "x"; log("version", re.search(r"versionName=\S+", sh(f"dumpsys package {PKG}"))[0], "android", sh("getprop ro.build.version.release").strip())
     adb("logcat", "-c"); lc = subprocess.Popen(["adb", "logcat", "-v", "time"], stdout=open(OUT + "/logcat_play.txt", "wb")); fresh(); shot("start")
     for k in sys.argv[2].split(","):
         log("==", k)
