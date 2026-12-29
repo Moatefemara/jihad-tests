@@ -92,7 +92,70 @@ def mushaf_off(): mushaf_start(601); screen(False); watch("mushaf_off", 90); scr
 def mushaf_home(): mushaf_start(601); home(); watch("mushaf_home", 90)
 def list_ruqyah(): qa("screen:RuqyahScreen"); shot("ruqyah"); (find("استمع", 4) or find("تشغيل", 4)); watch("list_ruqyah", 90)
 def podcast(): qa("screen:PodcastsHome", 8); shot("podcasts")
-ALL = {k: v for k, v in globals().items() if callable(v) and k in ("reciter_fg", "reciter_off", "surah_fg", "surah_off", "surah_home", "surah_doze", "mushaf_fg", "mushaf_off", "mushaf_home", "list_ruqyah", "podcast")}
+def net(on): sh("svc wifi %s; svc data %s" % (("enable",) * 2 if on else ("disable",) * 2)); time.sleep(2)
+def fresh_play(): sh(f"rm -rf /data/data/{PKG}/cache/next_audio")
+def ui_play(surah, prefs=()):
+    """same list the reciter page uses, then reads the player's own words"""
+    fresh_play()
+    for k in prefs: qa("pref:" + k, 1)
+    qa("play:%d" % surah, 5); op("player", 3); shot("player")
+def stop_off():
+    "the old switch says «don't go on» while the player says «متتابع»"
+    ui_play(112, ["audio_continue=false", "audio_repeat=0"]); watch("switch_off_but_sequential", 70)
+def list_mode3():
+    "«stop after the last» picked in a clips list"
+    ui_play(112, ["audio_repeat=3", "audio_continue=true"]); watch("stop_after_picked", 70)
+def migrate():
+    "the same two settings left by an older version, then the app opens again"
+    qa("pref:audio_seq_fix=false", 1); qa("pref:audio_continue=false", 1); qa("pref:audio_repeat=3", 1); stop(); ui_play(112); watch("after_update", 70)
+def broken_next():
+    "the next surah was cached damaged"
+    ui_play(108); d = f"/data/data/{PKG}/cache/next_audio"; time.sleep(8); log("  ", sh(f"ls -l {d}").replace("\n", " ; "))
+    f = [x for x in sh(f"ls {d}").split() if x.endswith(".mp3")]
+    for x in f: sh(f"dd if=/dev/zero of={d}/{x} bs=1000 count=60")
+    watch("broken_next", 110)
+def net_cut():
+    "net goes while a surah plays and nothing is cached, comes back a minute later"
+    ui_play(105); screen(False); time.sleep(6); net(False); sh(f"rm -rf /data/data/{PKG}/cache/next_audio"); watch("net_gone", 75); net(True); watch("net_back", 90); screen(True)
+def repeat_one(): ui_play(108, ["audio_repeat=1"]); watch("repeat_one", 60); qa("pref:audio_repeat=0", 1)
+def stop_after():
+    ui_play(108, ["audio_repeat=3", "audio_continue=false"]); watch("stop_after", 60); qa("pref:audio_repeat=0", 1); qa("pref:audio_continue=true", 1)
+def rapid():
+    "next, next, previous, pause and play from the headset while loading"
+    ui_play(100)
+    for k in ("MEDIA_NEXT", "MEDIA_NEXT", "MEDIA_PREVIOUS", "MEDIA_PLAY_PAUSE", "MEDIA_PLAY_PAUSE", "MEDIA_NEXT"): sh("input keyevent KEYCODE_" + k); time.sleep(.7)
+    watch("rapid", 100)
+def interrupted():
+    "another app takes the sound for a moment while the next surah starts"
+    ui_play(108); time.sleep(4); sh("cmd media_session volume --stream 3 --set 5"); watch("volume", 40)
+def mushaf_keys():
+    mushaf_start(601); screen(False)
+    for k in ("MEDIA_NEXT", "MEDIA_PLAY_PAUSE", "MEDIA_PLAY_PAUSE", "MEDIA_PREVIOUS"): sh("input keyevent KEYCODE_" + k); time.sleep(3); log("  ", k, snap()[0])
+    watch("mushaf_keys", 60); screen(True); shot("mushaf_keys")
+def mushaf_then_surah(): mushaf_start(601); time.sleep(5); qa("play:112", 5); watch("mushaf_then_surah", 50); back(); mushaf_start(601); watch("surah_then_mushaf", 30)
+def hifz_listen(): qa("screen:HifzHome", 5); shot("hifz")
+def wird_listen(): op("wird", 6); shot("wird"); (find("استمع", 4) or find("استماع", 2)); time.sleep(4); shot("wird_listen"); screen(False); watch("wird_listen", 70); screen(True)
+def reciters_health():
+    import json, random, urllib.request, concurrent.futures as cf
+    H = {"User-Agent": "Jihad-Android"}
+    R = json.load(urllib.request.urlopen(urllib.request.Request("https://www.mp3quran.net/api/v3/reciters?language=ar", headers=H), timeout=60))["reciters"]; J = []; random.seed(7)
+    for r in R:
+        for m in r["moshaf"]:
+            L = [int(x) for x in m["surah_list"].split(",") if x.strip()]
+            for k in sorted(set(random.sample(L, min(5, len(L))) + L[-2:])): J.append((r["name"], m["name"], m["server"], k))
+    def one(j):
+        for _ in range(3):
+            try: return j, urllib.request.urlopen(urllib.request.Request(j[2] + "%03d.mp3" % j[3], headers=H, method="HEAD"), timeout=25).status
+            except urllib.error.HTTPError as e: return j, e.code
+            except Exception as e: c = type(e).__name__
+        return j, c
+    bad = {}
+    with cf.ThreadPoolExecutor(12) as ex:
+        for j, c in ex.map(one, J):
+            if c != 200: bad.setdefault((j[0], j[1], j[2]), []).append((j[3], c))
+    log("  checked", len(J), "files of", len(R), "reciters; not found:", sum(map(len, bad.values())))
+    for k, v in bad.items(): log("  BAD", *k, v)
+ALL = {k: v for k, v in globals().items() if callable(v)}
 if __name__ == "__main__":
     adb("install", "-r", "-g", sys.argv[1], t=400); adb("root"); time.sleep(4)
     for s in ("window_animation_scale", "transition_animation_scale", "animator_duration_scale"): sh(f"settings put global {s} 0")

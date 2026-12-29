@@ -5,6 +5,7 @@ on:
       versions: { type: string, default: "2.7.2 2.8.0" }
       tests: { type: string, default: "reciter_fg,reciter_off,surah_fg,surah_off,surah_home,surah_doze,mushaf_fg,mushaf_off,mushaf_home" }
       apis: { type: string, default: "[34,36]" }
+      tag: { type: string, default: "" }
 permissions:
   contents: write
 jobs:
@@ -39,9 +40,9 @@ jobs:
           disk-size: 8000M
           emulator-options: -no-window -gpu swiftshader_indirect -no-snapshot -no-boot-anim -camera-back none
           disable-animations: true
-          script: for v in $V; do timeout 2100 python3 ci/play.py b/$v.apk "$T"; adb uninstall com.jihad.app; done
+          script: for v in $V; do timeout 3000 python3 ci/play.py b/$v.apk "$T"; adb uninstall com.jihad.app; done
       - if: always()
         env: { TOKEN: "${{ github.token }}" }
         run: |
           mkdir -p results; cd results; gzip -f */logcat_play.txt || true; git init -q; git checkout -q -b r; git config user.name ci; git config user.email ci@users.noreply.github.com; git add -A; git commit -qm "play ${{ github.run_id }}"
-          git push -f -q "https://x-access-token:${TOKEN}@github.com/${{ github.repository }}" r:results-play-${{ matrix.api }}
+          git push -f -q "https://x-access-token:${TOKEN}@github.com/${{ github.repository }}" r:results-play-${{ matrix.api }}${{ inputs.tag }}
