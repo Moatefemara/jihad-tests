@@ -28,6 +28,12 @@ const Player = {
       if (this.sleepAt > 0 && Date.now() >= this.sleepAt) this.fade();
       if (a.duration - t < 25 && !this.pre_) this.preload();
     });
+    // التحميل ممكن يعلّق من غير خطأ لو النت اتبدّل: لو مفيش أي تقدّم ٤٠ ثانية نحاول تاني
+    let k = "", n = 0; setInterval(() => {
+      if (!this.mode || this.mode === "stream" || a.paused || a.readyState > 2 || !a.getAttribute("src") || this.note) { n = 0; return; }
+      const b = a.buffered, z = a.src + "|" + a.currentTime + "|" + a.readyState + "|" + (b.length ? b.end(b.length - 1) : 0);
+      if (z !== k) { k = z; n = 0; } else if (++n >= 8) { n = 0; this.retry(); }
+    }, 5000);
     return a;
   },
   // المقطع ماشتغلش: بيحاول تاني من نفس المكان، ولو النت مقطوع بيستناه، ولو السورة نفسها مش موجودة عند القارئ بيعدّي على اللي بعدها

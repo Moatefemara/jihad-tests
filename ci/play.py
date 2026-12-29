@@ -136,6 +136,14 @@ def broken_next():
 def net_cut():
     "net goes while a surah plays and nothing is cached, comes back a minute later"
     ui_play(105); screen(False); time.sleep(6); net(False); sh(f"rm -rf /data/data/{PKG}/cache/next_audio"); watch("net_gone", 75); net(True); watch("net_back", 90); screen(True)
+def net_flap():
+    "the net drops for a few seconds right as the surah changes, five times over"
+    for k in range(5):
+        ui_play(108 + k % 3); screen(False); time.sleep(5); sh(f"rm -rf /data/data/{PKG}/cache/next_audio")
+        for _ in range(40):
+            p = snap()[0]
+            if "BUFFERING" in p or time.sleep(.4): break
+        net(False); time.sleep(4 + 6 * (k % 3)); net(True); watch(f"net_flap{k}", 70); screen(True); stop()
 def repeat_one(): ui_play(108, ["audio_repeat=1"]); watch("repeat_one", 60); qa("pref:audio_repeat=0", 1)
 def stop_after():
     ui_play(108, ["audio_repeat=3", "audio_continue=false"]); watch("stop_after", 60); qa("pref:audio_repeat=0", 1); qa("pref:audio_continue=true", 1)
