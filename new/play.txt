@@ -1,0 +1,66 @@
+11:01:33 version versionName=2.8.1 android 16
+11:01:47 == reciter_fg
+11:02:19    +0s PLAYING(3) 0s سورة الكافرون, أحمد نعينع, جهاد • القرآن الكريم  | playing -
+11:02:53    +34s PLAYING(3) 0s سورة النصر, أحمد نعينع, جهاد • القرآن الكريم  | playing -
+11:03:27    +67s PLAYING(3) 0s سورة المسد, أحمد نعينع, جهاد • القرآن الكريم  | playing -
+11:04:03    +104s PLAYING(3) 0s سورة الإخلاص, أحمد نعينع, جهاد • القرآن الكريم  | playing -
+11:04:27    +128s PLAYING(3) 0s سورة الفلق, أحمد نعينع, جهاد • القرآن الكريم  | playing -
+11:04:52 RESULT reciter_fg: titles 5, sounds 0, longest silence ~150s, playing at end: NO
+11:05:05 == reciter_off
+11:05:36    +0s PLAYING(3) 0s سورة الكوثر, عبدالباسط عبدالصمد, جهاد • القرآن الكريم  | playing -
+11:05:51    +15s PLAYING(3) 0s سورة الكافرون, عبدالباسط عبدالصمد, جهاد • القرآن الكريم  | playing -
+11:06:30    +54s PLAYING(3) 0s سورة النصر, عبدالباسط عبدالصمد, جهاد • القرآن الكريم  | playing -
+11:07:01    +85s PLAYING(3) 0s سورة المسد, عبدالباسط عبدالصمد, جهاد • القرآن الكريم  | playing -
+11:07:34    +118s PLAYING(3) 0s سورة الإخلاص, عبدالباسط عبدالصمد, جهاد • القرآن الكريم  | playing -
+11:07:52    +136s PLAYING(3) 0s سورة الفلق, عبدالباسط عبدالصمد, جهاد • القرآن الكريم  | playing -
+11:08:20    +163s PLAYING(3) 0s سورة الناس, عبدالباسط عبدالصمد, جهاد • القرآن الكريم  | playing -
+11:08:29 RESULT reciter_off: titles 7, sounds 0, longest silence ~171s, playing at end: NO
+11:08:48 == surah_off
+11:08:54    +0s PLAYING(3) 0s سورة الكوثر, عبدالباسط عبدالصمد, جهاد • القرآن الكريم  | playing -
+11:09:09    +15s PLAYING(3) 0s سورة الكافرون, عبدالباسط عبدالصمد, جهاد • القرآن الكريم  | playing -
+11:09:52    +57s PLAYING(3) 0s سورة النصر, عبدالباسط عبدالصمد, جهاد • القرآن الكريم  | playing -
+11:10:19    +84s PLAYING(3) 0s سورة المسد, عبدالباسط عبدالصمد, جهاد • القرآن الكريم  | playing -
+11:10:53    +118s PLAYING(3) 0s سورة الإخلاص, عبدالباسط عبدالصمد, جهاد • القرآن الكريم  | playing -
+11:11:11    +136s PLAYING(3) 0s سورة الفلق, عبدالباسط عبدالصمد, جهاد • القرآن الكريم  | playing -
+11:11:38    +163s PLAYING(3) 0s سورة الناس, عبدالباسط عبدالصمد, جهاد • القرآن الكريم  | playing -
+11:11:47 RESULT surah_off: titles 7, sounds 0, longest silence ~171s, playing at end: NO
+11:12:02 == surah_home
+11:12:08    +0s PLAYING(3) 0s سورة النصر, عبدالباسط عبدالصمد, جهاد • القرآن الكريم  | playing -
+11:12:33    +24s PLAYING(3) 0s سورة المسد, عبدالباسط عبدالصمد, جهاد • القرآن الكريم  | playing -
+11:13:06    +57s PLAYING(3) 0s سورة الإخلاص, عبدالباسط عبدالصمد, جهاد • القرآن الكريم  | playing -
+11:13:24    +75s PLAYING(3) 0s سورة الفلق, عبدالباسط عبدالصمد, جهاد • القرآن الكريم  | playing -
+11:13:48 RESULT surah_home: titles 4, sounds 0, longest silence ~99s, playing at end: NO
+11:14:02 == surah_doze
+11:14:10    +0s PLAYING(3) 0s سورة الفيل, عبدالباسط عبدالصمد, جهاد • القرآن الكريم  | playing -
+11:14:38    +27s PLAYING(3) 0s سورة قريش, عبدالباسط عبدالصمد, جهاد • القرآن الكريم  | playing -
+11:15:08    +57s BUFFERING(6) 0s سورة الماعون, عبدالباسط عبدالصمد, جهاد • القرآن الكريم  | playing -
+11:15:14    +63s  | playing -
+11:17:31 RESULT surah_doze: titles 3, sounds 0, longest silence ~198s, playing at end: NO
+11:17:46 == mushaf_fg
+11:18:06   MISS play bar
+11:18:07    +0s  | playing -
+11:20:38 RESULT mushaf_fg: titles 0, sounds 0, longest silence ~150s, playing at end: NO
+11:20:52 == mushaf_off
+11:21:12   MISS play bar
+11:21:13    +0s  | playing -
+11:22:44 RESULT mushaf_off: titles 0, sounds 0, longest silence ~90s, playing at end: NO
+11:23:02 == mushaf_home
+11:23:22   MISS play bar
+11:23:23    +0s  | playing -
+11:24:54 RESULT mushaf_home: titles 0, sounds 0, longest silence ~90s, playing at end: NO
+11:25:08 == mushaf_keys
+11:25:28   MISS play bar
+11:25:33    MEDIA_NEXT 
+11:25:36    MEDIA_PLAY_PAUSE 
+11:25:39    MEDIA_PLAY_PAUSE 
+11:25:42    MEDIA_PREVIOUS 
+11:25:42    +0s  | playing -
+11:26:43 RESULT mushaf_keys: titles 0, sounds 0, longest silence ~60s, playing at end: NO
+11:26:58 == wird_listen
+11:27:18   MISS استمع
+11:27:25   MISS استماع
+11:27:30    +0s  | playing -
+11:28:43 RESULT wird_listen: titles 0, sounds 0, longest silence ~72s, playing at end: NO
+11:28:58 == list_ruqyah
+11:29:05    +0s  | playing -
+11:30:36 RESULT list_ruqyah: titles 0, sounds 0, longest silence ~90s, playing at end: NO
