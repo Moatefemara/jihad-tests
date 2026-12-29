@@ -1,0 +1,47 @@
+name: play
+on:
+  workflow_dispatch:
+    inputs:
+      versions: { type: string, default: "2.7.2 2.8.0" }
+      tests: { type: string, default: "surah_fg,surah_off,surah_home,surah_doze,mushaf_fg,mushaf_off,mushaf_home" }
+      apis: { type: string, default: "[34,36]" }
+permissions:
+  contents: write
+jobs:
+  play:
+    runs-on: ubuntu-latest
+    timeout-minutes: 80
+    strategy:
+      fail-fast: false
+      matrix: { api: "${{ fromJSON(inputs.apis) }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - name: Get the builds
+        env: { V: "${{ inputs.versions }}" }
+        run: |
+          mkdir -p b
+          for v in $V; do
+            if [ "$v" = new ]; then
+              curl -fsSL --retry 5 -o apk/base.apk "$(cat apk/base_url.txt)"; python3 -I ci/apk.py apply apk/base.apk apk/patch.bin b/new.apk; rm apk/base.apk
+            else curl -fsSL --retry 5 -o "b/$v.apk" "https://github.com/Moatefemara/jihad-app/releases/download/v$v/Jihad.apk"; fi
+          done; ls -la b
+      - run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules; sudo udevadm trigger --name-match=kvm
+      - uses: reactivecircus/android-emulator-runner@v2
+        env: { V: "${{ inputs.versions }}", T: "${{ inputs.tests }}" }
+        with:
+          api-level: ${{ matrix.api }}
+          target: google_apis
+          arch: x86_64
+          profile: pixel_6
+          ram-size: 4096M
+          disk-size: 8000M
+          emulator-options: -no-window -gpu swiftshader_indirect -no-snapshot -no-boot-anim -camera-back none
+          disable-animations: true
+          script: for v in $V; do timeout 2100 python3 ci/play.py b/$v.apk "$T"; adb uninstall com.jihad.app; done
+      - if: always()
+        env: { TOKEN: "${{ github.token }}" }
+        run: |
+          mkdir -p results; cd results; gzip -f */logcat_play.txt || true; git init -q; git checkout -q -b r; git config user.name ci; git config user.email ci@users.noreply.github.com; git add -A; git commit -qm "play ${{ github.run_id }}"
+          git push -f -q "https://x-access-token:${TOKEN}@github.com/${{ github.repository }}" r:results-play-${{ matrix.api }}
