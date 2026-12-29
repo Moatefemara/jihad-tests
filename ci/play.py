@@ -99,7 +99,7 @@ AY = 6204 - 1
 def mushaf_fg(): mushaf_start(601); watch("mushaf_fg", 150)
 def mushaf_off(): mushaf_start(601); screen(False); watch("mushaf_off", 90); screen(True); time.sleep(2); shot("mushaf_after_on")
 def mushaf_home(): mushaf_start(601); home(); watch("mushaf_home", 90)
-def list_ruqyah(): qa("screen:RuqyahScreen"); shot("ruqyah"); (find("استمع", 4) or find("تشغيل", 4)); watch("list_ruqyah", 90)
+def list_ruqyah(): qa("screen:RuqyahScreen"); shot("ruqyah"); (clear() or find("تشغيل الرقية", 2)); watch("list_ruqyah", 90)
 def podcast(): qa("screen:PodcastsHome", 8); shot("podcasts")
 def net(on): sh("svc wifi %s; svc data %s" % (("enable",) * 2 if on else ("disable",) * 2)); time.sleep(2)
 def clear():
@@ -142,11 +142,12 @@ def interrupted():
     ui_play(108); time.sleep(4); sh("cmd media_session volume --stream 3 --set 5"); watch("volume", 40)
 def mushaf_keys():
     mushaf_start(601); screen(False)
-    for k in ("MEDIA_NEXT", "MEDIA_PLAY_PAUSE", "MEDIA_PLAY_PAUSE", "MEDIA_PREVIOUS"): sh("input keyevent KEYCODE_" + k); time.sleep(3); log("  ", k, snap()[0])
+    for k in ("next", "next", "pause", "play", "previous"): sh("cmd media_session dispatch " + k); time.sleep(1.5); log("  ", k, snap()[0])
     watch("mushaf_keys", 60); screen(True); shot("mushaf_keys")
 def mushaf_then_surah(): mushaf_start(601); time.sleep(5); qa("play:112", 5); watch("mushaf_then_surah", 50); back(); mushaf_start(601); watch("surah_then_mushaf", 30)
 def hifz_listen(): qa("screen:HifzHome", 5); shot("hifz")
-def wird_listen(): op("wird", 6); shot("wird"); (find("استمع", 4) or find("استماع", 2)); time.sleep(4); shot("wird_listen"); screen(False); watch("wird_listen", 70); screen(True)
+def wird_listen():
+    op("wird", 6); clear(); find("جزء عمّ في أسبوع", 3); time.sleep(3); shot("wird"); (tap("ابدأ", miss=False)); time.sleep(2); op("wird", 4); shot("wird2"); (find("استمع", 4) or find("استماع", 2)); time.sleep(5); shot("wird_listen"); screen(False); watch("wird_listen", 90); screen(True); time.sleep(2); shot("wird_after")
 def default_reciter():
     "nobody chosen yet: the full list arrives while a surah plays, the voice must stay the same"
     ui_play(110); log("  before", snap()[0]); qa("screen:RecitersHome", 14); watch("default_reciter", 70)
