@@ -149,6 +149,9 @@ def net_hole():
     ui_play(108); screen(False); time.sleep(5); sh(f"rm -rf /data/data/{PKG}/cache/next_audio")
     R = "for t in iptables ip6tables; do $t -%s OUTPUT -p tcp -m multiport --dports 80,443 -j DROP; $t -%s INPUT -p tcp -m multiport --sports 80,443 -j DROP; done"
     log("  drop", sh(R % ("I", "I"))[-200:].strip()); watch("hole", 75); sh(R % ("D", "D")); watch("hole_gone", 130); screen(True)
+def reels():
+    qa("screen:ReelsScreen", 7)
+    for k in range(6): shot("reel"); sh("input swipe 540 1700 540 600 250"); time.sleep(3)
 def repeat_one(): ui_play(108, ["audio_repeat=1"]); watch("repeat_one", 60); qa("pref:audio_repeat=0", 1)
 def stop_after():
     ui_play(108, ["audio_repeat=3", "audio_continue=false"]); watch("stop_after", 60); qa("pref:audio_repeat=0", 1); qa("pref:audio_continue=true", 1)
