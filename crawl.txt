@@ -1,0 +1,43 @@
+  TINY HisabScreen | سجلت ٠ من ٥ في متابعة الصلاة [121, 275, 911, 279]
+ok  HisabScreen 
+ok  MoreHome 
+  TEXT MoreHome > ؟ | خط العرض: ٣٠.٠٤٤٤٠   خط الطول: ٣١.٢٣٥٧٠
+  TEXT MoreHome > ؟ | مثال: ٣٠٫٠٤٤٤, ٣١٫٢٣٥٧
+  TINY ZakatScreen | — [84, 275, 336, 284]
+ok  ZakatScreen 
+ok  KidsHome 
+ok  HifzHome 
+  TINY HifzHome > ابدأ إعداد خطتك | صفحتان [0, 391, 12, 477]
+ok  HifzStats 
+  TINY RadioScreen | تلاوات القرّاء [279, 275, 875, 283]
+  TINY RadioScreen | تلاوات القرّاء [279, 275, 875, 281]
+ok  RadioScreen 
+ok  SimilarQuiz 
+ok  QuickReview 
+  TINY QuranIndex | مكية • ١١٨ آية [175, 2100, 870, 2106]
+ok  QuranIndex 
+  EMPTY QuranIndex > ؟ []
+  EMPTY QuranIndex > ؟ []
+  TINY MuezzinScreen | الشيخ صهيب هاني [84, 275, 854, 276]
+ok  MuezzinScreen 
+  TINY GuidesHome | ▶ شاهدها كحلقة كارتون [530, 275, 985, 277]
+  TINY GuidesHome | 🧩 رتّب الخطوات [196, 275, 492, 277]
+ok  GuidesHome 
+ok  KinScreen 
+ok  NarrationStudio 
+ok  HistoryScreen 
+ok  WirdScreen 
+  TINY HomeEdit | الأذكار [137, 2102, 858, 2106]
+ok  HomeEdit 
+  TINY PlayerScreen | المنزّلة فقط (بدون نت) [0, 1644, 1, 1739]
+ok  PlayerScreen 
+  TINY ImsakiyaScreen | ٥ [885, 275, 1022, 283]
+  TINY ImsakiyaScreen | ١٢/٢ [748, 275, 885, 283]
+  TINY ImsakiyaScreen | ٥:٠٠ [610, 275, 748, 283]
+  TINY ImsakiyaScreen | ٥:١٠ [472, 275, 610, 283]
+  TINY ImsakiyaScreen | ١٢:١٠ [334, 275, 472, 283]
+  TINY ImsakiyaScreen | ٥:٤١ [196, 275, 334, 283]
+  TINY ImsakiyaScreen | ٦:٥٩ [58, 275, 196, 283]
+ok  ImsakiyaScreen 
+ok  TasbihScreen 
+DONE 20 screens 186 pictures 1648 s
