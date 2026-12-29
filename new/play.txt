@@ -1,0 +1,17 @@
+12:11:06 version versionName=2.8.1 android 14
+12:11:20 == doze_normal
+12:11:27    +0s PLAYING(3) 0s سورة الفيل, مشاري راشد العفاسي, جهاد • القرآن الكريم  | playing 111
+12:12:10    +42s PLAYING(3) 0s سورة قريش, مشاري راشد العفاسي, جهاد • القرآن الكريم  | playing 127
+12:12:55    +88s PLAYING(3) 0s سورة الماعون, مشاري راشد العفاسي, جهاد • القرآن الكريم  | playing 135
+12:13:53    +145s PLAYING(3) 0s سورة الكوثر, مشاري راشد العفاسي, جهاد • القرآن الكريم  | playing 143
+12:14:17    +170s PLAYING(3) 0s سورة الكافرون, مشاري راشد العفاسي, جهاد • القرآن الكريم  | playing 151
+12:15:12    +224s PLAYING(3) 0s سورة النصر, مشاري راشد العفاسي, جهاد • القرآن الكريم  | playing 159
+12:15:45    +257s PLAYING(3) 0s سورة المسد, مشاري راشد العفاسي, جهاد • القرآن الكريم  | playing 167
+12:15:48 RESULT doze_normal: titles 7, sounds 7, longest silence ~0s, playing at end: yes
+12:16:04 == cut_notice
+12:16:31    +0s PLAYING(3) 0s سورة الفيل, مشاري راشد العفاسي, جهاد • القرآن الكريم  | playing 191
+12:16:55    +24s PLAYING(3) 0s سورة قريش, مشاري راشد العفاسي, جهاد • القرآن الكريم  | playing 199
+12:17:31    +61s  | playing -
+12:18:08 RESULT cut_notice: titles 2, sounds 2, longest silence ~36s, playing at end: NO
+12:18:16   notice shown: True
+12:18:18   MISS افتح الإعدادات
