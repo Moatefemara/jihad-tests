@@ -1,0 +1,27 @@
+12:37:13 version versionName=2.8.0 android 14
+12:37:27 == net_cut
+12:37:53    +0s PLAYING(3) 0s سورة الفيل, مشاري راشد العفاسي, جهاد • القرآن الكريم  | playing 119
+12:38:27    +33s BUFFERING(6) 0s سورة قريش, مشاري راشد العفاسي, جهاد • القرآن الكريم  | playing -
+12:39:09 RESULT net_gone: titles 2, sounds 1, longest silence ~42s, playing at end: NO
+12:39:12    +0s PLAYING(3) 0s سورة قريش, مشاري راشد العفاسي, جهاد • القرآن الكريم  | playing 135
+12:39:54    +42s PLAYING(3) 0s سورة الماعون, مشاري راشد العفاسي, جهاد • القرآن الكريم  | playing 143
+12:40:43 RESULT net_back: titles 2, sounds 2, longest silence ~0s, playing at end: yes
+12:40:58 == net_flap
+12:41:44    +0s PLAYING(3) 0s سورة الكافرون, مشاري راشد العفاسي, جهاد • القرآن الكريم  | playing 159
+12:42:26    +42s PLAYING(3) 0s سورة النصر, مشاري راشد العفاسي, جهاد • القرآن الكريم  | playing 167
+12:42:56 RESULT net_flap0: titles 2, sounds 2, longest silence ~0s, playing at end: yes
+12:44:02    +0s PLAYING(3) 0s سورة الكافرون, مشاري راشد العفاسي, جهاد • القرآن الكريم  | playing 175
+12:44:14    +12s PLAYING(3) 0s سورة النصر, مشاري راشد العفاسي, جهاد • القرآن الكريم  | playing 183
+12:44:48    +45s PLAYING(3) 0s سورة المسد, مشاري راشد العفاسي, جهاد • القرآن الكريم  | playing 191
+12:45:15 RESULT net_flap1: titles 3, sounds 3, longest silence ~0s, playing at end: yes
+12:46:27    +0s PLAYING(3) 0s سورة المسد, مشاري راشد العفاسي, جهاد • القرآن الكريم  | playing 207
+12:47:10    +42s PLAYING(3) 0s سورة الإخلاص, مشاري راشد العفاسي, جهاد • القرآن الكريم  | playing 215
+12:47:31    +63s PLAYING(3) 0s سورة الفلق, مشاري راشد العفاسي, جهاد • القرآن الكريم  | playing 223
+12:47:40 RESULT net_flap2: titles 3, sounds 3, longest silence ~0s, playing at end: yes
+12:48:40    +0s PLAYING(3) 0s سورة الكافرون, مشاري راشد العفاسي, جهاد • القرآن الكريم  | playing 239
+12:49:23    +42s PLAYING(3) 0s سورة النصر, مشاري راشد العفاسي, جهاد • القرآن الكريم  | playing 247
+12:49:53 RESULT net_flap3: titles 2, sounds 2, longest silence ~0s, playing at end: yes
+12:50:59    +0s PLAYING(3) 0s سورة الكافرون, مشاري راشد العفاسي, جهاد • القرآن الكريم  | playing 255
+12:51:11    +12s PLAYING(3) 0s سورة النصر, مشاري راشد العفاسي, جهاد • القرآن الكريم  | playing 263
+12:51:44    +45s PLAYING(3) 0s سورة المسد, مشاري راشد العفاسي, جهاد • القرآن الكريم  | playing 271
+12:52:11 RESULT net_flap4: titles 3, sounds 3, longest silence ~0s, playing at end: yes
