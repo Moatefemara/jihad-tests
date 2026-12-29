@@ -1,0 +1,7 @@
+11:44:25 version versionName=2.8.0 android 14
+11:44:38 == default_reciter
+11:44:52   before PLAYING(3) 0s سورة النصر, مشاري راشد العفاسي, جهاد • القرآن الكريم 
+11:45:06    +0s PLAYING(3) 0s سورة النصر, مشاري راشد العفاسي, جهاد • القرآن الكريم  | playing 119
+11:45:21    +15s PLAYING(3) 0s سورة المسد, إبراهيم الأخضر, جهاد • القرآن الكريم  | playing 127
+11:46:04    +57s PLAYING(3) 0s سورة الإخلاص, إبراهيم الأخضر, جهاد • القرآن الكريم  | playing 135
+11:46:19 RESULT default_reciter: titles 3, sounds 3, longest silence ~0s, playing at end: yes
