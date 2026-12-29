@@ -1,0 +1,7 @@
+12:41:43 version versionName=2.8.1 android 14
+12:41:55 == cut_notice
+12:42:22    +0s PLAYING(3) 0s سورة الفيل, مشاري راشد العفاسي, جهاد • القرآن الكريم  | playing 127
+12:42:46    +24s PLAYING(3) 0s سورة قريش, مشاري راشد العفاسي, جهاد • القرآن الكريم  | playing 135
+12:43:23    +60s  | playing -
+12:43:59 RESULT cut_notice: titles 2, sounds 2, longest silence ~36s, playing at end: NO
+12:44:07   notice shown: True
