@@ -1,0 +1,12 @@
+إذاعة القرآن الكريم من القاهرة|https://stream.radiojar.com/8s5u5tpdtwzuv|200|audio/mpeg|155744|http://n07.radiojar.com/8s5u5tpdtwzuv?rj-ttl=5&rj-tok=AAABosHWA8YADY9MdM3YcOvLiw|`d
+إذاعة القرآن الكريم من القاهرة 2|https://n0a.radiojar.com/8s5u5tpdtwzuv|200|audio/mpeg|154922|http://n0d.radiojar.com/8s5u5tpdtwzuv?rj-ttl=5&rj-tok=AAABosHWMokAowkyMPBn4uK1xA|`d
+إذاعة القرآن الكريم من القاهرة 3|https://n02.radiojar.com/8s5u5tpdtwzuv|200|audio/mpeg|169333|http://n11.radiojar.com/8s5u5tpdtwzuv?rj-ttl=5&rj-tok=AAABosHWY1oAF-RrpGbkSlugNQ|Pd
+إذاعة القرآن الكريم السعودية|https://stream.radiojar.com/0tpy1h0kxtzuv|200|audio/mpeg|190335|http://n03.radiojar.com/0tpy1h0kxtzuv?rj-ttl=5&rj-tok=AAABosHWkV4ArgL9TYen4xwxeA|`d
+إذاعة القرآن الكريم السعودية 2|https://n0e.radiojar.com/0tpy1h0kxtzuv|200|audio/mpeg|187210|http://n0d.radiojar.com/0tpy1h0kxtzuv?rj-ttl=5&rj-tok=AAABosHWwMwAdpl_vNAxx38Peg|pd
+قناة القرآن الكريم مكة HLS|https://win.holol.com/live/quran/playlist.m3u8|206|application/vnd.apple.mpegurl|138|https://win.holol.com/live/quran/playlist.m3u8|#EXTM3U
+قناة السنة النبوية المدينة HLS|https://win.holol.com/live/sunnah/playlist.m3u8|206|application/vnd.apple.mpegurl|138|https://win.holol.com/live/sunnah/playlist.m3u8|#EXTM3U
+إذاعة الشارقة للقرآن|https://l3.itworkscdn.net/smcquranlive/quranradiolive/icecast.audio|200|audio/aacp|1151535|https://l3.itworkscdn.net/smcquranlive/quranradiolive/icecast.audio|LU
+إذاعة القرآن الكريم الكويت|https://stream.radiojar.com/xs0ka59ckwzuv|404||0|https://stream.radiojar.com/xs0ka59ckwzuv|
+إذاعة القرآن الكريم الأردن|https://stream.radiojar.com/7csmg90fuqruv|200|audio/aac|492500|https://n09.radiojar.com/7csmg90fuqruv?rj-ttl=5&rj-tok=AAABosHXJUcAjCBITz8O_z4d6A|\Q
+إذاعة القرآن الكريم نابلس|https://stream.radiojar.com/8hbyagv54yzuv|404||0|https://stream.radiojar.com/8hbyagv54yzuv|
+تلاوات خاشعة|https://backup.qurango.net/radio/salma|200|audio/mpeg|436528|https://backup.qurango.net/radio/salma|`

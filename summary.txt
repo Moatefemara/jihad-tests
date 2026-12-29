@@ -1,0 +1,37 @@
+== install
+== upgrade Performing Streamed Install
+Success
+Performing Streamed Install
+Success
+Install command complete in 337 ms
+grantbind: No shell command implementation.
+Starting: Intent { cmp=com.jihad.app/.MainActivity }
+Status: ok
+LaunchState: WARM
+Activity: com.jihad.app/.MainActivity
+TotalTime: 1583
+WaitTime: 1592
+Complete
+MISS السؤال اللي بعده
+MISS كل الأقسام
+tapped إذاعة القرآن الكريم من القاهرة
+radio state:       state=PlaybackState {state=PLAYING(3), position=-1, buffered position=0, speed=1.0, updated=1040004, actions=3591, custom actions=[], active item id=-1, error=null}
+      state=PlaybackState {state=ERROR(7), position=0, buffered position=0, speed=0.0, updated=31717, actions=0, custom actions=[], active item id=-1, error=Bluetooth audio disconnected}
+      state=PlaybackState {state=ERROR(7), position=0, buffered position=0, speed=0.0, updated=31759, actions=0, custom actions=[], active item id=-1, error=Bluetooth audio disconnected}
+radio qa state:       state=PlaybackState {state=PLAYING(3), position=-1, buffered position=0, speed=1.0, updated=1357831, actions=3591, custom actions=[], active item id=-1, error=null}
+      state=PlaybackState {state=ERROR(7), position=0, buffered position=0, speed=0.0, updated=31717, actions=0, custom actions=[], active item id=-1, error=Bluetooth audio disconnected}
+advance start:       state=PlaybackState {state=PLAYING(3), position=0, buffered position=0, speed=1.0, updated=1386530, actions=3967, custom actions=[], active item id=-1, error=null}       metadata: size=6, description=سورة الفلق, مشاري العفاسي, جهاد • القرآن الكريم 
+advance after:       state=PlaybackState {state=PAUSED(2), position=50051, buffered position=0, speed=0.0, updated=1470129, actions=3967, custom actions=[], active item id=-1, error=null}       metadata: size=6, description=سورة الناس, مشاري العفاسي, جهاد • القرآن الكريم 
+Starting: Intent { cmp=com.jihadtest.host/.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: com.android.settings/.AllowBindAppWidgetActivity
+TotalTime: 1799
+WaitTime: 1873
+Complete
+after widget tap:     topResumedActivity=ActivityRecord{51f52a6 u0 com.jihad.app/.MainActivity t13}
+PROCESS_DEAD after guide_cartoon
+== crashes / ANR
+== widget host
+== app warnings
+DONE

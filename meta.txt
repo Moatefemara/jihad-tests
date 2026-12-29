@@ -1,0 +1,44 @@
+== radiojar 8s5u5tpdtwzuv
+{"streamname": "8s5u5tpdtwzuv", "social_contact_info": {}, "station_category": 11, "pretty_url": "quran-radio-cairo", "activated": "Sun Aug 31 17:54:55 UTC+0000 2025", "tagline": "", "server_status": {"status": 1, "broadcluster_status": 0, "uploader_status": 0, "radio_server_status_task": null, "library_status": 0, "radio_server_status": 1}, "environment": 1, "monitoring_settings": {"link": false, "emails": []}, "type": 2, "public": false, "updated": "Sun Aug 31 17:54:55 UTC+0000 2025", "description": "", "show_tracks_playing": false, "tags": [""], "default_audio_format": "mp3", "reports_settings": 1, "default_type": 1, "default_timezone": "180,0", "key": "ag1zfnJhZGlvamFyY29tcjILEgpBdXRoQ2xpZW50GICA8N-awNoLDAsSDlN0YXRpb25Qcm9maWxlGICAiOiAocgKDKIBA2Rldg", "streambase": "http://stream.radiojar.com/", "radio_server_settings": {"failover_settings": [], "burst": 5000, "mix_offset": 550, "project_type": 2, "mix_speed": 300, "bitrate": 128000, "relay_url": null, "interrupt_master": null, "allow_secure": false, "mp4": false, "studio_allowed": false, "sample_rate": 44100, "media_type": "MP3", "metadata": "بث مباشر من تطبيق اذاعات القرآن"}, "name": "Quran Radio - Cairo", "created": "Mon Apr 20 15:55:02 UTC+0000 2020", "organization_size": 1, "country": "Saudi Arabia", "station_service_type": 8, "organization_type": 1, "followed_score": 0}
+{"album": "", "sku": "", "thumb": "", "artist": "", "title": "", "show": {}, "buy_urls": "", "info_urls": "", "duration": "0", "guid": null}
+== radiojar 0tpy1h0kxtzuv
+{"streamname": "0tpy1h0kxtzuv", "social_contact_info": {"website": null, "twitterurl": null, "facebookurl": null, "email": null}, "station_category": 17, "pretty_url": "saudi-quran-radio", "activated": "Thu Mar 19 18:37:40 UTC+0000 2020", "tagline": "", "server_status": {"status": 1, "broadcluster_status": 0, "uploader_status": 0, "radio_server_status_task": null, "library_status": 0, "radio_server_status": 1}, "environment": 1, "monitoring_settings": {"link": false, "emails": []}, "type": 2, "public": false, "updated": "Fri Oct 30 09:36:37 UTC+0000 2020", "description": "", "show_tracks_playing": false, "tags": [""], "default_audio_format": "mp3", "reports_settings": 1, "default_type": 1, "default_timezone": "180,0", "key": "ag1zfnJhZGlvamFyY29tcjILEgpBdXRoQ2xpZW50GICA8N-awNoLDAsSDlN0YXRpb25Qcm9maWxlGICA8P-U8f4IDKIBA2Rldg", "streambase": "http://stream.radiojar.com/", "radio_server_settings": {"failover_settings": [], "burst": 5000, "mix_offset": 550, "project_type": 2, "mix_speed": 300, "bitrate": 128000, "relay_url": null, "interrupt_master": null, "allow_secure": false, "mp4": false, "studio_allowed": false, "sample_rate": 44100, "media_type": "MP3", "metadata": "Cairo Quran Radio"}, "name": "Saudi Quran Radio", "created": "Thu Mar 19 18:37:29 UTC+0000 2020", "organization_size": 1, "country": "Saudi Arabia", "station_service_type": 8, "organization_type": 1, "followed_score": 0}
+{"album": "", "sku": "", "thumb": "", "artist": "", "title": "", "show": {}, "buy_urls": "", "info_urls": "", "duration": "0", "guid": null}
+== radiojar 7csmg90fuqruv
+{"streamname": "7csmg90fuqruv", "social_contact_info": {"website": "https://hardrockfm.com", "twitterurl": "https://twitter.com/hardrockfm", "facebookurl": "https://www.facebook.com/876hardrockfm/", "email": "program@hardrockfm.com"}, "station_category": 0, "pretty_url": "87-6-the-rockin-life-jakarta", "activated": "Fri Mar 06 02:35:21 UTC+0000 2020", "tagline": "Your Lifestyle and Entertainment Station", "server_status": {"status": 1, "broadcluster_status": 0, "uploader_status": 0, "radio_server_status_task": null, "library_status": 0, "radio_server_status": 1}, "environment": 1, "monitoring_settings": {"link": true, "emails": ["it_jkt@mramedia.com"]}, "type": 2, "public": false, "updated": "Mon May 25 10:27:23 UTC+0000 2026", "description": "Hard Rock FM adalah radio gaya hidup dan hiburan pertama di Indonesia yang memberikan berbagai informasi terkini seputar trend kepada pendengarnya.\n\nBerbeda dari namanya, Hard Rock FM tidak khusus memutarkan musik dengan aliran hard rock, tapi justru segala jenis musik: pop, jazz, alternative, techno dan berbagai genre yang tengah populer saat ini.", "show_tracks_playing": true, "tags": ["87.6FM", "therockinlife"], "default_audio_format": "mp3", "reports_settings": 1, "default_type": 1, "default_timezone": "420,0", "key": "ag1zfnJhZGlvamFyY29tcjILEgpBdXRoQ2xpZW50GICA8NOE6qELDAsSDlN0YXRpb25Qcm9maWxlGICA8MO36pAJDKIBA2Rldg", "streambase": "http://stream.radiojar.com/", "radio_server_settings": {"failover_settings": [], "burst": 20000, "mix_offset": 550, "project_type": 2, "mix_speed": 300, "bitrate": 128000, "relay_url": "http://stream.ollo.network/listen/trl/radio.mp3", "interrupt_master": null, "allow_secure": true, "mp4": false, "studio_allowed": false, "sample_rate": 44100, "media_type": "MP3", "metadata": ""}, "name": "87.6 The Rockin Life JAKARTA", "created": "Tue Dec 03 03:05:31 UTC+0000 2019", "organization_size": 3, "country": "Indonesia", "station_service_type": 40, "organization_type": 2, "followed_score": 0}
+{"album": null, "sku": "", "thumb": "", "artist": "SHAWN MENDES", "title": "STITCHES", "show": {}, "buy_urls": "", "info_urls": "", "duration": "0", "guid": null}
+== https://win.holol.com/live/quran/playlist.m3u8
+#EXTM3U
+#EXT-X-VERSION:3
+#EXT-X-STREAM-INF:BANDWIDTH=929096,CODECS="avc1.4d4020,mp4a.40.2",RESOLUTION=1280x720
+chunklist_w2074183151.m3u8
+-- chunklist_w1158805020.m3u8
+#EXTM3U
+#EXT-X-VERSION:3
+#EXT-X-TARGETDURATION:12
+#EXT-X-MEDIA-SEQUENCE:3710
+#EXT-X-DISCONTINUITY-SEQUENCE:0
+#EXTINF:12.0,
+media_w1158805020_3710.ts
+#EXTINF:9.616,
+media_w1158805020_3711.ts
+#EXTINF:9.615,
+media_w1158805020_3712.ts
+== https://win.holol.com/live/sunnah/playlist.m3u8
+#EXTM3U
+#EXT-X-VERSION:3
+#EXT-X-STREAM-INF:BANDWIDTH=934736,CODECS="avc1.4d4020,mp4a.40.2",RESOLUTION=1280x720
+chunklist_w723990027.m3u8
+-- chunklist_w1975713912.m3u8
+#EXTM3U
+#EXT-X-VERSION:3
+#EXT-X-TARGETDURATION:12
+#EXT-X-MEDIA-SEQUENCE:2175
+#EXT-X-DISCONTINUITY-SEQUENCE:0
+#EXTINF:9.616,
+media_w1975713912_2175.ts
+#EXTINF:9.615,
+media_w1975713912_2176.ts
+#EXTINF:9.577,
+media_w1975713912_2177.ts
+ترجمة معاني القرآن باللغة الكورية|https://backup.qurango.net/radio/translation_quran_Korean|401||0|https://backup.qurango.net/radio/translation_quran_Korean|

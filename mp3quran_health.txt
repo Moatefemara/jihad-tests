@@ -1,0 +1,178 @@
+أحمد صابر|https://backup.qurango.net/radio/ahmad_saber|200|audio/mpeg|433608|https://backup.qurango.net/radio/ahmad_saber|`o
+أكرم العلاقمي|https://backup.qurango.net/radio/akram_alalaqmi|200|audio/mpeg|437705|https://backup.qurango.net/radio/akram_alalaqmi|`
+إبراهيم الأخضر|https://backup.qurango.net/radio/ibrahim_alakdar|200|audio/mpeg|433632|https://backup.qurango.net/radio/ibrahim_alakdar|`l
+أحمد العجمي|https://backup.qurango.net/radio/ahmad_alajmy|200|audio/mpeg|433561|https://backup.qurango.net/radio/ahmad_alajmy|`
+أحمد الحواشي|https://backup.qurango.net/radio/ahmad_alhawashi|200|audio/mpeg|433640|https://backup.qurango.net/radio/ahmad_alhawashi|`
+الزين محمد أحمد|https://backup.qurango.net/radio/alzain_mohammad_ahmad|200|audio/mpeg|433629|https://backup.qurango.net/radio/alzain_mohammad_ahmad|`
+أحمد نعينع|https://backup.qurango.net/radio/ahmad_nauina|200|audio/mpeg|433616|https://backup.qurango.net/radio/ahmad_nauina|`
+شيخ أبو بكر الشاطري|https://backup.qurango.net/radio/shaik_abu_bakr_al_shatri|200|audio/mpeg|433624|https://backup.qurango.net/radio/shaik_abu_bakr_al_shatri|`
+العيون الكوشي|https://backup.qurango.net/radio/aloyoon_alkoshi|200|audio/mpeg|433632|https://backup.qurango.net/radio/aloyoon_alkoshi|`
+القارئ ياسين|https://backup.qurango.net/radio/alqaria_yassen|200|audio/mpeg|433640|https://backup.qurango.net/radio/alqaria_yassen|`
+جمال شاكر عبدالله|https://backup.qurango.net/radio/jamal_shaker_abdullah|200|audio/mpeg|433632|https://backup.qurango.net/radio/jamal_shaker_abdullah|`
+توفيق الصايغ|https://backup.qurango.net/radio/tawfeeq_assayegh|200|audio/mpeg|433550|https://backup.qurango.net/radio/tawfeeq_assayegh|`
+إدريس أبكر|https://backup.qurango.net/radio/idrees_abkr|200|audio/mpeg|433632|https://backup.qurango.net/radio/idrees_abkr|`
+خليفة الطنيجي|https://backup.qurango.net/radio/khalifa_altunaiji|200|audio/mpeg|433632|https://backup.qurango.net/radio/khalifa_altunaiji|`
+خالد عبدالكافي|https://backup.qurango.net/radio/khalid_abdulkafi|200|audio/mpeg|436544|https://backup.qurango.net/radio/khalid_abdulkafi|`
+خالد القحطاني|https://backup.qurango.net/radio/khaled_alqahtani|200|audio/mpeg|436457|https://backup.qurango.net/radio/khaled_alqahtani|`
+سعد الغامدي|https://backup.qurango.net/radio/saad_alghamdi|200|audio/mpeg|436512|https://backup.qurango.net/radio/saad_alghamdi|`
+سعود الشريم|https://backup.qurango.net/radio/saud_alshuraim|200|audio/mpeg|433600|https://backup.qurango.net/radio/saud_alshuraim|`
+سهل ياسين|https://backup.qurango.net/radio/sahl_yassin|200|audio/mpeg|433632|https://backup.qurango.net/radio/sahl_yassin|`
+زكي داغستاني|https://backup.qurango.net/radio/zaki_daghistani|200|audio/mpeg|436536|https://backup.qurango.net/radio/zaki_daghistani|`
+سيد رمضان|https://backup.qurango.net/radio/sayeed_ramadan|200|audio/mpeg|433624|https://backup.qurango.net/radio/sayeed_ramadan|`
+صابر عبدالحكم|https://backup.qurango.net/radio/saber_abdulhakm|200|audio/mpeg|436828|https://backup.qurango.net/radio/saber_abdulhakm|`
+شيرزاد عبدالرحمن طاهر|https://backup.qurango.net/radio/shirazad_taher|200|audio/mpeg|433632|https://backup.qurango.net/radio/shirazad_taher|`
+صلاح البدير|https://backup.qurango.net/radio/salah_albudair|200|audio/mpeg|433537|https://backup.qurango.net/radio/salah_albudair|`
+صلاح الهاشم|https://backup.qurango.net/radio/salah_alhashim|200|audio/mpeg|437529|https://backup.qurango.net/radio/salah_alhashim|`
+عبدالباسط عبدالصمد|https://backup.qurango.net/radio/abdulbasit_abdulsamad_mojawwad|200|audio/mpeg|433624|https://backup.qurango.net/radio/abdulbasit_abdulsamad_mojawwad|`
+صلاح بو خاطر|https://backup.qurango.net/radio/slaah_bukhatir|200|audio/mpeg|436517|https://backup.qurango.net/radio/slaah_bukhatir|`
+عبدالباسط عبدالصمد|https://backup.qurango.net/radio/abdulbasit_abdulsamad_warsh|200|audio/mpeg|436536|https://backup.qurango.net/radio/abdulbasit_abdulsamad_warsh|`
+عبدالبارئ محمد|https://backup.qurango.net/radio/abdulbari_mohammad|200|audio/mpeg|437815|https://backup.qurango.net/radio/abdulbari_mohammad|`
+عادل ريان|https://backup.qurango.net/radio/adel_ryyan|200|audio/mpeg|437153|https://backup.qurango.net/radio/adel_ryyan|`
+عبدالبارئ الثبيتي|https://backup.qurango.net/radio/abdelbari_altoubayti|200|audio/mpeg|433624|https://backup.qurango.net/radio/abdelbari_altoubayti|`
+عبدالباسط عبدالصمد|https://backup.qurango.net/radio/abdulbasit_abdulsamad|200|audio/mpeg|436552|https://backup.qurango.net/radio/abdulbasit_abdulsamad|`
+عبدالرحمن السديس|https://backup.qurango.net/radio/abdulrahman_alsudaes|200|audio/mpeg|433632|https://backup.qurango.net/radio/abdulrahman_alsudaes|`
+عبدالعزيز الأحمد|https://backup.qurango.net/radio/abdul_aziz_alahmad|200|audio/mpeg|436528|https://backup.qurango.net/radio/abdul_aziz_alahmad|`
+عبدالله المطرود|https://backup.qurango.net/radio/abdullah_almattrod|200|audio/mpeg|433719|https://backup.qurango.net/radio/abdullah_almattrod|`
+عبدالله بصفر|https://backup.qurango.net/radio/abdullah_basfer|200|audio/mpeg|433608|https://backup.qurango.net/radio/abdullah_basfer|`
+عبدالله خياط|https://backup.qurango.net/radio/abdullah_khayyat|200|audio/mpeg|433624|https://backup.qurango.net/radio/abdullah_khayyat|`
+عبدالله عواد الجهني|https://backup.qurango.net/radio/abdullah_aljohany|200|audio/mpeg|433624|https://backup.qurango.net/radio/abdullah_aljohany|`
+عبدالرشيد صوفي|https://backup.qurango.net/radio/abdulrasheed_soufi_khalaf|200|audio/mpeg|436525|https://backup.qurango.net/radio/abdulrasheed_soufi_khalaf|`
+عبدالرشيد صوفي|https://backup.qurango.net/radio/abdulrasheed_soufi_assosi|200|audio/mpeg|433608|https://backup.qurango.net/radio/abdulrasheed_soufi_assosi|`
+عبدالمحسن القاسم|https://backup.qurango.net/radio/abdulmohsen_alqasim|200|audio/mpeg|436520|https://backup.qurango.net/radio/abdulmohsen_alqasim|`
+عبدالمحسن الحارثي|https://backup.qurango.net/radio/abdulmohsin_alharthy|200|audio/mpeg|436552|https://backup.qurango.net/radio/abdulmohsin_alharthy|`
+علي بن عبدالرحمن الحذيفي|https://backup.qurango.net/radio/ali_alhuthaifi|200|audio/mpeg|433640|https://backup.qurango.net/radio/ali_alhuthaifi|`
+عبدالمحسن العبيكان|https://backup.qurango.net/radio/abdulmohsin_alobaikan|200|audio/mpeg|433719|https://backup.qurango.net/radio/abdulmohsin_alobaikan|`
+عبدالهادي أحمد كناكري|https://backup.qurango.net/radio/abdulhadi_kanakeri|200|audio/mpeg|433629|https://backup.qurango.net/radio/abdulhadi_kanakeri|`
+عبدالودود حنيف|https://backup.qurango.net/radio/abdulwadood_haneef|200|audio/mpeg|436517|https://backup.qurango.net/radio/abdulwadood_haneef|`
+علي الحذيفي|https://backup.qurango.net/radio/ali_alhuthaifi_qalon|200|audio/mpeg|436536|https://backup.qurango.net/radio/ali_alhuthaifi_qalon|`
+علي جابر|https://backup.qurango.net/radio/ali_jaber|200|audio/mpeg|440916|https://backup.qurango.net/radio/ali_jaber|`
+علي حجاج السويسي|https://backup.qurango.net/radio/ali_hajjaj_alsouasi|200|audio/mpeg|433616|https://backup.qurango.net/radio/ali_hajjaj_alsouasi|`
+عماد زهير حافظ|https://backup.qurango.net/radio/emad_hafez|200|audio/mpeg|433632|https://backup.qurango.net/radio/emad_hafez|`
+عمر القزابري|https://backup.qurango.net/radio/omar_alqazabri|200|audio/mpeg|433153|https://backup.qurango.net/radio/omar_alqazabri|`
+فارس عباد|https://backup.qurango.net/radio/fares_abbad|200|audio/mpeg|436812|https://backup.qurango.net/radio/fares_abbad|`
+ناصر القطامي|https://backup.qurango.net/radio/nasser_alqatami|200|audio/mpeg|436536|https://backup.qurango.net/radio/nasser_alqatami|`
+نبيل الرفاعي|https://backup.qurango.net/radio/nabil_al_rifay|200|audio/mpeg|433616|https://backup.qurango.net/radio/nabil_al_rifay|`
+نعمة الحسان|https://backup.qurango.net/radio/neamah_alhassan|200|audio/mpeg|436804|https://backup.qurango.net/radio/neamah_alhassan|`
+هاني الرفاعي|https://backup.qurango.net/radio/hani_arrifai|200|audio/mpeg|433616|https://backup.qurango.net/radio/hani_arrifai|`
+وليد النائحي|https://backup.qurango.net/radio/waleed_alnaehi|200|audio/mpeg|436552|https://backup.qurango.net/radio/waleed_alnaehi|`
+ياسر الدوسري|https://backup.qurango.net/radio/yasser_aldosari|200|audio/mpeg|440908|https://backup.qurango.net/radio/yasser_aldosari|`
+ياسر القرشي|https://backup.qurango.net/radio/yasser_alqurashi|200|audio/mpeg|433632|https://backup.qurango.net/radio/yasser_alqurashi|`
+ياسر المزروعي|https://backup.qurango.net/radio/yasser_almazroyee|200|audio/mpeg|432548|https://backup.qurango.net/radio/yasser_almazroyee|`
+يوسف الشويعي|https://backup.qurango.net/radio/yousef_alshoaey|200|audio/mpeg|436552|https://backup.qurango.net/radio/yousef_alshoaey|`g
+يحيى حوا|https://backup.qurango.net/radio/yahya_hawwa|200|audio/mpeg|433640|https://backup.qurango.net/radio/yahya_hawwa|`
+محمد الطبلاوي|https://backup.qurango.net/radio/mohammad_altablaway|200|audio/mpeg|437812|https://backup.qurango.net/radio/mohammad_altablaway|`
+ماهر المعيقلي|https://backup.qurango.net/radio/maher|200|audio/mpeg|436528|https://backup.qurango.net/radio/maher|`
+محمد اللحيدان|https://backup.qurango.net/radio/mohammed_allohaidan|200|audio/mpeg|436528|https://backup.qurango.net/radio/mohammed_allohaidan|`
+محمد أيوب|https://backup.qurango.net/radio/mohammed_ayyub|200|audio/mpeg|433605|https://backup.qurango.net/radio/mohammed_ayyub|`
+محمد صالح عالم شاه|https://backup.qurango.net/radio/mohammad_saleh_alim_shah|200|audio/mpeg|440900|https://backup.qurango.net/radio/mohammad_saleh_alim_shah|`
+محمد جبريل|https://backup.qurango.net/radio/mohammed_jibreel|200|audio/mpeg|433624|https://backup.qurango.net/radio/mohammed_jibreel|`
+محمد صديق المنشاوي|https://backup.qurango.net/radio/mohammed_siddiq_alminshawi|200|audio/mpeg|433608|https://backup.qurango.net/radio/mohammed_siddiq_alminshawi|`
+محمد صديق المنشاوي|https://backup.qurango.net/radio/mohammed_siddiq_alminshawi_mojawwad|200|audio/mpeg|433553|https://backup.qurango.net/radio/mohammed_siddiq_alminshawi_mojawwad|`
+محمد عبدالكريم|https://backup.qurango.net/radio/mohammad_abdullkarem|200|audio/mpeg|436544|https://backup.qurango.net/radio/mohammad_abdullkarem|`
+محمد عبدالحكيم سعيد العبدالله|https://backup.qurango.net/radio/mohammad_alabdullah_albizi|200|audio/mpeg|436512|https://backup.qurango.net/radio/mohammad_alabdullah_albizi|`
+محمد عبدالحكيم سعيد العبدالله|https://backup.qurango.net/radio/mohammad_alabdullah_aldorai|200|audio/mpeg|433632|https://backup.qurango.net/radio/mohammad_alabdullah_aldorai|`
+محمود خليل الحصري|https://backup.qurango.net/radio/mahmoud_khalil_alhussary_mojawwad|200|audio/mpeg|436520|https://backup.qurango.net/radio/mahmoud_khalil_alhussary_mojawwad|`
+محمود خليل الحصري|https://backup.qurango.net/radio/mahmoud_khalil_alhussary|200|audio/mpeg|436828|https://backup.qurango.net/radio/mahmoud_khalil_alhussary|`
+محمود خليل الحصري|https://backup.qurango.net/radio/mahmoud_khalil_alhussary_warsh|200|audio/mpeg|433616|https://backup.qurango.net/radio/mahmoud_khalil_alhussary_warsh|`
+محمود علي البنا|https://backup.qurango.net/radio/mahmoud_ali__albanna|200|audio/mpeg|436533|https://backup.qurango.net/radio/mahmoud_ali__albanna|`
+محمود علي البنا|https://backup.qurango.net/radio/mahmoud_ali__albanna_mojawwad|200|audio/mpeg|440853|https://backup.qurango.net/radio/mahmoud_ali__albanna_mojawwad|`
+مشاري العفاسي|https://backup.qurango.net/radio/mishary_alafasi|200|audio/mpeg|440913|https://backup.qurango.net/radio/mishary_alafasi|`
+مصطفى إسماعيل|https://backup.qurango.net/radio/mustafa_ismail|200|audio/mpeg|433632|https://backup.qurango.net/radio/mustafa_ismail|`
+مصطفى اللاهوني|https://backup.qurango.net/radio/mustafa_allahoni|200|audio/mpeg|433616|https://backup.qurango.net/radio/mustafa_allahoni|`
+مصطفى رعد العزاوي|https://backup.qurango.net/radio/mustafa_raad_alazawy|200|audio/mpeg|433632|https://backup.qurango.net/radio/mustafa_raad_alazawy|`
+مفتاح السلطني|https://backup.qurango.net/radio/muftah_alsaltany_aldori_an_abi_amr|200|audio/mpeg|433624|https://backup.qurango.net/radio/muftah_alsaltany_aldori_an_abi_amr|`p
+ماهر شخاشيرو|https://backup.qurango.net/radio/maher_shakhashero|200|audio/mpeg|433537|https://backup.qurango.net/radio/maher_shakhashero|`
+محمود الشيمي|https://backup.qurango.net/radio/mahmood_alsheimy|200|audio/mpeg|433624|https://backup.qurango.net/radio/mahmood_alsheimy|`
+خالد المهنا|https://backup.qurango.net/radio/khalid_almohana|200|audio/mpeg|440908|https://backup.qurango.net/radio/khalid_almohana|`
+عادل الكلباني|https://backup.qurango.net/radio/adel_alkhalbany|200|audio/mpeg|436520|https://backup.qurango.net/radio/adel_alkhalbany|`
+موسى بلال|https://backup.qurango.net/radio/mousa_bilal|200|audio/mpeg|436552|https://backup.qurango.net/radio/mousa_bilal|`
+حاتم فريد الواعر|https://backup.qurango.net/radio/hatem_fareed_alwaer|200|audio/mpeg|436536|https://backup.qurango.net/radio/hatem_fareed_alwaer|`
+محمود الرفاعي|https://backup.qurango.net/radio/mahmood_al_rifai|200|audio/mpeg|436544|https://backup.qurango.net/radio/mahmood_al_rifai|`
+ابراهيم الدوسري|https://backup.qurango.net/radio/ibrahim_aldosari|200|audio/mpeg|436552|https://backup.qurango.net/radio/ibrahim_aldosari|`
+مفتاح السلطني|https://backup.qurango.net/radio/muftah_alsaltany_aldorai|200|audio/mpeg|433613|https://backup.qurango.net/radio/muftah_alsaltany_aldorai|`
+جمعان العصيمي|https://backup.qurango.net/radio/jamaan_alosaimi|200|audio/mpeg|432733|https://backup.qurango.net/radio/jamaan_alosaimi|`
+مفتاح السلطني|https://backup.qurango.net/radio/muftah_alsaltany|200|audio/mpeg|436536|https://backup.qurango.net/radio/muftah_alsaltany|`
+يوسف بن نوح أحمد|https://backup.qurango.net/radio/yousef_bin_noah_ahmad|200|audio/mpeg|433719|https://backup.qurango.net/radio/yousef_bin_noah_ahmad|`
+مفتاح السلطني|https://backup.qurango.net/radio/muftah_alsaltany_ibn_thakwan_an_ibn_amr|200|audio/mpeg|436520|https://backup.qurango.net/radio/muftah_alsaltany_ibn_thakwan_an_ibn_amr|`
+معيض الحارثي|https://backup.qurango.net/radio/moeedh_alharthi|200|audio/mpeg|436536|https://backup.qurango.net/radio/moeedh_alharthi|`V
+محمد رشاد الشريف|https://backup.qurango.net/radio/mohammad_rashad_alshareef|200|audio/mpeg|436761|https://backup.qurango.net/radio/mohammad_rashad_alshareef|`
+أحمد خضر الطرابلسي|https://backup.qurango.net/radio/ahmad_khader_altarabulsi|200|audio/mpeg|433619|https://backup.qurango.net/radio/ahmad_khader_altarabulsi|`
+أحمد الطرابلسي|https://backup.qurango.net/radio/ahmed_altrabulsi|200|audio/mpeg|433600|https://backup.qurango.net/radio/ahmed_altrabulsi|`
+عبدالله الكندري|https://backup.qurango.net/radio/abdullah_alkandari|200|audio/mpeg|433632|https://backup.qurango.net/radio/abdullah_alkandari|`
+أحمد عامر|https://backup.qurango.net/radio/ahmed_amer|200|audio/mpeg|436544|https://backup.qurango.net/radio/ahmed_amer|`
+محمد عثمان خان|https://backup.qurango.net/radio/mohammed_osman_khan|200|audio/mpeg|433545|https://backup.qurango.net/radio/mohammed_osman_khan|`
+الدوكالي محمد العالم|https://backup.qurango.net/radio/addokali_mohammad_alalim|200|audio/mpeg|433542|https://backup.qurango.net/radio/addokali_mohammad_alalim|`
+محمد عبدالكريم|https://backup.qurango.net/radio/mohammad_abdullkarem_alasbahani|200|audio/mpeg|440900|https://backup.qurango.net/radio/mohammad_abdullkarem_alasbahani|`
+الفاتح محمد الزبير|https://backup.qurango.net/radio/alfateh_alzubair|200|audio/mpeg|433621|https://backup.qurango.net/radio/alfateh_alzubair|`
+طارق عبدالغني دعوب|https://backup.qurango.net/radio/tareq_abdulgani_daawob|200|audio/mpeg|441289|https://backup.qurango.net/radio/tareq_abdulgani_daawob|`
+العامة - متنوعة لمختلف القراء|https://backup.qurango.net/radio/mix|200|audio/mpeg|433608|https://backup.qurango.net/radio/mix|`
+تلاوات خاشعة-|https://backup.qurango.net/radio/salma|200|audio/mpeg|436528|https://backup.qurango.net/radio/salma|`r
+تكبيرات العيد|https://backup.qurango.net/radio/eid|200|audio/mpeg|436512|https://backup.qurango.net/radio/eid|`
+عبدالرحمن الماجد|https://backup.qurango.net/radio/abdulrahman_almajed|200|audio/mpeg|436544|https://backup.qurango.net/radio/abdulrahman_almajed|`
+الفتاوى العامة|https://backup.qurango.net/radio/fatwa|200|audio/mpeg|436544|https://backup.qurango.net/radio/fatwa|`
+الرقية الشرعية|https://backup.qurango.net/radio/roqiah|200|audio/mpeg|433640|https://backup.qurango.net/radio/roqiah|`
+سورة البقرة - لعدد من القراء---|https://backup.qurango.net/radio/albaqarah|200|audio/mpeg|433616|https://backup.qurango.net/radio/albaqarah|`
+تفسير القران الكريم--|https://backup.qurango.net/radio/tafseer|200|audio/mpeg|437815|https://backup.qurango.net/radio/tafseer|`
+خالد الجليل|https://backup.qurango.net/radio/khalid_aljileel|200|audio/mpeg|433330|https://backup.qurango.net/radio/khalid_aljileel|`
+ناصر الماجد|https://backup.qurango.net/radio/nasser_almajed|200|audio/mpeg|436536|https://backup.qurango.net/radio/nasser_almajed|`
+هيثم الجدعاني|https://backup.qurango.net/radio/hitham_aljadani|200|audio/mpeg|436528|https://backup.qurango.net/radio/hitham_aljadani|`
+أحمد خليل شاهين|https://backup.qurango.net/radio/ahmad_shaheen|200|audio/mpeg|433719|https://backup.qurango.net/radio/ahmad_shaheen|`
+عبدالله الموسى|https://backup.qurango.net/radio/abdullah_almousa|200|audio/mpeg|436552|https://backup.qurango.net/radio/abdullah_almousa|`
+عبدالله الخلف|https://backup.qurango.net/radio/abdullah_alkhalaf|200|audio/mpeg|436536|https://backup.qurango.net/radio/abdullah_alkhalaf|`
+تراتيل قصيرة متميزة-|https://backup.qurango.net/radio/tarateel|200|audio/mpeg|433093|https://backup.qurango.net/radio/tarateel|`
+ماجد الزامل|https://backup.qurango.net/radio/majed_alzamel|200|audio/mpeg|433624|https://backup.qurango.net/radio/majed_alzamel|`
+بندر بليلة|https://backup.qurango.net/radio/bandar_balilah|200|audio/mpeg|432456|https://backup.qurango.net/radio/bandar_balilah|`
+ناصر العصفور|https://backup.qurango.net/radio/nasser_alosfor|200|audio/mpeg|436528|https://backup.qurango.net/radio/nasser_alosfor|`
+محمد أيوب - قراءة مميزة-|https://backup.qurango.net/radio/ayyoub2|200|audio/mpeg|433719|https://backup.qurango.net/radio/ayyoub2|`
+أحمد ديبان|https://backup.qurango.net/radio/ahmad_deban|200|audio/mpeg|433561|https://backup.qurango.net/radio/ahmad_deban|`
+أذاعة محمد أبوسنينة|https://backup.qurango.net/radio/sneineh|200|audio/mpeg|436520|https://backup.qurango.net/radio/sneineh|`
+محمد الأمين قنيوة|https://backup.qurango.net/radio/qeniwa|200|audio/mpeg|440913|https://backup.qurango.net/radio/qeniwa|`
+عبدالرحمن الشحات|https://backup.qurango.net/radio/a_alshahhat|200|audio/mpeg|436544|https://backup.qurango.net/radio/a_alshahhat|`
+عبدالعزيز سحيم|https://backup.qurango.net/radio/a_sheim|200|audio/mpeg|436552|https://backup.qurango.net/radio/a_sheim|`
+آيات السكينة|https://backup.qurango.net/radio/sakeenah|200|audio/mpeg|436536|https://backup.qurango.net/radio/sakeenah|`
+صور من حياة الصحابة والتابعين رضوان الله عليهم---|https://backup.qurango.net/radio/sahabah|200|audio/mpeg|436536|https://backup.qurango.net/radio/sahabah|`
+المختصر في تفسير القرآن الكريم|https://backup.qurango.net/radio/mukhtasartafsir|200|audio/mpeg|433632|https://backup.qurango.net/radio/mukhtasartafsir|`
+أذكار الصباح|https://backup.qurango.net/radio/athkar_sabah|200|audio/mpeg|436552|https://backup.qurango.net/radio/athkar_sabah|`
+أذكار المساء|https://backup.qurango.net/radio/athkar_masa|200|audio/mpeg|436544|https://backup.qurango.net/radio/athkar_masa|`
+في ظلال السيرة النبوية - 400 حلقة عن سيرة نبينا محمد صلى الله عليه وسلم|https://backup.qurango.net/radio/fi_zilal_alsiyra|200|audio/mpeg|436512|https://backup.qurango.net/radio/fi_zilal_alsiyra|`
+المختصر في السيرة النبوية|https://backup.qurango.net/radio/almukhtasar_fi_alsiyra|200|audio/mpeg|436536|https://backup.qurango.net/radio/almukhtasar_fi_alsiyra|`
+كتاب الاختيارات الفقهية في مسائل العبادات والمعاملات|https://backup.qurango.net/radio/alaikhtiarat_alfiqhayh_bin_baz|200|audio/mpeg|436544|https://backup.qurango.net/radio/alaikhtiarat_alfiqhayh_bin_baz|`
+تفسير القران الكريم-الخلاصة من تفسير الطبري|https://backup.qurango.net/radio/tabri|200|audio/mpeg|433632|https://backup.qurango.net/radio/tabri|`
+صالح الهبدان|https://backup.qurango.net/radio/saleh_alhabdan|200|audio/mpeg|433616|https://backup.qurango.net/radio/saleh_alhabdan|`
+ترجمة معاني القرآن باللغة الأوردية - عبدالباسط عبدالصمد|https://backup.qurango.net/radio/translation_quran_urdu_basit|200|audio/mpeg|433632|https://backup.qurango.net/radio/translation_quran_urdu_basit|`
+ترجمة معاني القرآن باللغة الأسبانية|https://backup.qurango.net/radio/translation_quran_spanish_afs|200|audio/mpeg|433632|https://backup.qurango.net/radio/translation_quran_spanish_afs|`
+ترجمة معاني القرآن باللغة الألبانية|https://backup.qurango.net/radio/translation_quran_albanian|200|audio/mpeg|436544|https://backup.qurango.net/radio/translation_quran_albanian|`
+ترجمة معاني القرآن باللغة الكورية|https://backup.qurango.net/radio/translation_quran_Korean|401||0|https://backup.qurango.net/radio/translation_quran_Korean|
+ترجمة معاني القرآن باللغة الألمانية|https://backup.qurango.net/radio/translation_quran_german|200|audio/mpeg|436552|https://backup.qurango.net/radio/translation_quran_german|`
+ترجمة معاني القرآن باللغة الأمازيغية|https://backup.qurango.net/radio/translation_quran_tamazight|200|audio/mpeg|440908|https://backup.qurango.net/radio/translation_quran_tamazight|`
+ترجمة معاني القرآن باللغة الأوردية|https://backup.qurango.net/radio/translation_quran_urdu_sds_shur|200|audio/mpeg|433632|https://backup.qurango.net/radio/translation_quran_urdu_sds_shur|`
+ترجمة معاني القرآن باللغة الأوردية|https://backup.qurango.net/radio/translation_quran_urdu_minsh|200|audio/mpeg|436544|https://backup.qurango.net/radio/translation_quran_urdu_minsh|`
+ترجمة معاني القرآن باللغة الإنجليزية|https://backup.qurango.net/radio/translation_quran_english_basit|200|audio/mpeg|436510|https://backup.qurango.net/radio/translation_quran_english_basit|`
+ترجمة معاني القرآن باللغة الإنجليزية|https://backup.qurango.net/radio/translation_quran_english_bsfr|200|audio/mpeg|433616|https://backup.qurango.net/radio/translation_quran_english_bsfr|`
+ترجمة معاني القرآن باللغة الإنجليزية -ترجمة والك-|https://backup.qurango.net/radio/translation_quran_english_walk_basit|200|audio/mpeg|433632|https://backup.qurango.net/radio/translation_quran_english_walk_basit|`
+ترجمة معاني القرآن باللغة البرتغالية|https://backup.qurango.net/radio/translation_quran_portuguese|200|audio/mpeg|436536|https://backup.qurango.net/radio/translation_quran_portuguese|`
+ترجمة معاني القرآن باللغة البوسنية|https://backup.qurango.net/radio/translation_quran_bosnia|200|audio/mpeg|433608|https://backup.qurango.net/radio/translation_quran_bosnia|`
+ترجمة معاني القرآن باللغة التركية|https://backup.qurango.net/radio/translation_quran_turkish|200|audio/mpeg|436536|https://backup.qurango.net/radio/translation_quran_turkish|`
+ترجمة معاني القرآن باللغة الروسية|https://backup.qurango.net/radio/translation_quran_Russia|200|audio/mpeg|436552|https://backup.qurango.net/radio/translation_quran_Russia|`
+ترجمة معاني القرآن باللغة الصينية|https://backup.qurango.net/radio/translation_quran_chinese|200|audio/mpeg|433632|https://backup.qurango.net/radio/translation_quran_chinese|`
+ترجمة معاني القرآن باللغة الفارسية|https://backup.qurango.net/radio/translation_quran_farsi|200|audio/mpeg|433632|https://backup.qurango.net/radio/translation_quran_farsi|`
+ترجمة معاني القرآن باللغة الفرنسية|https://backup.qurango.net/radio/translation_quran_french|200|audio/mpeg|436520|https://backup.qurango.net/radio/translation_quran_french|`
+ترجمة معاني القرآن باللغة الكردية|https://backup.qurango.net/radio/translation_quran_kurdish|200|audio/mpeg|433632|https://backup.qurango.net/radio/translation_quran_kurdish|`
+ترجمة معاني القرآن باللغة المجرية|https://backup.qurango.net/radio/translation_quran_hungarian|200|audio/mpeg|436544|https://backup.qurango.net/radio/translation_quran_hungarian|`
+ترجمة معاني القرآن باللغة اليونانية|https://backup.qurango.net/radio/translation_quran_greek|200|audio/mpeg|433719|https://backup.qurango.net/radio/translation_quran_greek|`
+سورة الملك|https://backup.qurango.net/radio/Surah_Al-Mulk|200|audio/mpeg|436544|https://backup.qurango.net/radio/Surah_Al-Mulk|`
+فضل شهر رمضان|https://backup.qurango.net/radio/ramadan|200|audio/mpeg|436544|https://backup.qurango.net/radio/ramadan|`
+ترجمة معاني القرآن باللغة الهوسا|https://backup.qurango.net/radio/Translation_Quran_Hausa|200|audio/mpeg|436552|https://backup.qurango.net/radio/Translation_Quran_Hausa|`
+صحيح مسلم|https://backup.qurango.net/radio/saheh-muslim|200|audio/mpeg|436520|https://backup.qurango.net/radio/saheh-muslim|`h
+صحيح البخاري|https://backup.qurango.net/radio/saheh-bokharee|200|audio/mpeg|436520|https://backup.qurango.net/radio/saheh-bokharee|`
+***قصص الأنبياء***|https://backup.qurango.net/radio/alanbiya|200|audio/mpeg|436512|https://backup.qurango.net/radio/alanbiya|`
+رياض الصالحين|https://backup.qurango.net/radio/riyad|200|audio/mpeg|433719|https://backup.qurango.net/radio/riyad|`
+عبدالله البعيجان|https://backup.qurango.net/radio/buajan|200|audio/mpeg|433632|https://backup.qurango.net/radio/buajan|`
+أحمد طالب بن حميد|https://backup.qurango.net/radio/a_binhameed|200|audio/mpeg|440932|https://backup.qurango.net/radio/a_binhameed|`
+تفسير غريب القرآن|https://backup.qurango.net/radio/gareeb-quran|200|audio/mpeg|433608|https://backup.qurango.net/radio/gareeb-quran|`
+بدر التركي|https://backup.qurango.net/radio/bader|200|audio/mpeg|436536|https://backup.qurango.net/radio/bader|`
+هزاع البلوشي|https://backup.qurango.net/radio/hazza|200|audio/mpeg|433608|https://backup.qurango.net/radio/hazza|`
+الشمائل المحمدية|https://backup.qurango.net/radio/shmaeel|200|audio/mpeg|436517|https://backup.qurango.net/radio/shmaeel|`
+إذاعة القرآن الكريم - السعودية|https://stream.radiojar.com/0tpy1h0kxtzuv|200|audio/mpeg|188096|http://n0a.radiojar.com/0tpy1h0kxtzuv?rj-ttl=5&rj-tok=AAABosHZXLIAdk6snXB5GuNyuA|`d
+نورين محمد صديق|https://backup.qurango.net/radio/nourin_siddig|200|audio/mpeg|433592|https://backup.qurango.net/radio/nourin_siddig|`
+المختصر في تفسير القرآن الكريم باللغة الفلبينية|https://backup.qurango.net/radio/mokhtasr-filipino|200|audio/mpeg|433153|https://backup.qurango.net/radio/mokhtasr-filipino|`
