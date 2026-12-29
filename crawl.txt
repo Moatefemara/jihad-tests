@@ -1,0 +1,36 @@
+  EMPTY MosqueScreen []
+ok  MosqueScreen 
+ok  CardStudio 
+  TINY DuasScreen | سورة البقرة (٢٨٦) [179, 275, 996, 281]
+ok  DuasScreen 
+  EMPTY DuasScreen > ؟ []
+  EMPTY DuasScreen > ؟ []
+  EMPTY DuasScreen > ؟ []
+ok  TestsScreen 
+ok  KidsOrder 
+  TINY HifzMap | المرسلات [810, 2105, 1032, 2106]
+  TINY HifzMap | النبإ [556, 2105, 778, 2106]
+  TINY HifzMap | النازعات [302, 2105, 524, 2106]
+  TINY HifzMap | عبس [48, 2105, 270, 2106]
+ok  HifzMap 
+ok  DailyChallenge 
+ok  FiqhSearch 
+ok  AssistantScreen 
+ok  TajweedColors 
+ok  MuaalemScreen 
+  TINY XBooksScreen | رياض الصالحين [131, 275, 860, 282]
+ok  XBooksScreen 
+ok  GoodDeedScreen 
+ok  PrayerBarStyles 
+  TINY LibraryHome | كتب التراث [131, 275, 885, 279]
+ok  LibraryHome 
+ok  TrackHome 
+ok  HomeScreen 
+  TEXT HomeScreen > موقعي الحالي | خط العرض: ٣٠.٠٤٤٤٠   خط الطول: ٣١.٢٣٥٧٠
+  TEXT HomeScreen > موقعي الحالي | مثال: ٣٠٫٠٤٤٤, ٣١٫٢٣٥٧
+ok  TasmeeScreen 
+  EMPTY TasmeeScreen > ؟ ['التسميع بالصوت غير متاح', 'مفيش خدمة للتعرّف على الكلام في الموبايل ده. ثبّت تطبيق Google أو فعّل «الكتابة بالصوت» من إعدادات لوحة المفاتيح.']
+ok  TimesScreen 
+  TINY AdhkarHome | ٤ أذكار [137, 2105, 990, 2106]
+ok  AdhkarHome 
+DONE 20 screens 159 pictures 1419 s
