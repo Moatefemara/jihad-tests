@@ -165,8 +165,9 @@ const Reciters = {
     this.list = out;
     return out;
   },
-  /** القارئ المختار، ولو اتغيّر رقمه بنلاقيه بمكان ملفاته، وإلا فالعفاسي بمصحفه الكامل */
-  cur(list) { const k = P.get("reciter", ""); return list.find(x => x.key === k && !(x.yt && !x.server)) || (k && list.find(x => x.server && x.server.endsWith("/" + k + "/"))) || list.find(x => (x.server || "").includes("/afs/")) || list.find(x => /العفاسي/.test(x.name)) || list[0]; },
+  /** القارئ المختار، ولو متسجّل باسمه في القائمة الاحتياطية بنلاقيه برقمه، وإلا فالعفاسي بمصحفه الكامل */
+  cur(list) { const k = P.get("reciter", ""), by = x => list.find(r => r.key === x && !(r.yt && !r.server)); return by(k) || by(this.IDS[k]) || by(this.IDS.afs) || by("afs") || list[0]; },
+  IDS: { afs: "123_123", basit: "51_53", husr: "118_118", minsh: "112_112", maher: "102_102", s_gmd: "30_30", sds: "54_54", shur: "31_31", yasser: "92_92", ajm: "5_5", frs_a: "81_81", abkr: "12_12", qtm: "86_86", ayyub: "109_109" },
   async photoMap() {
     if (this.photos) return this.photos;
     this.photos = {};
