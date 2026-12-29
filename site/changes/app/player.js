@@ -66,7 +66,7 @@ const Player = {
       P.put("reciter", r.key); P.put("last_play_surah", s); if (!at) P.put("last_play_pos", 0); this.r = r; this.s = s; this.mode = "surah"; this.queue = q || null; this.chain = !!chain; this.at = at || 0; this.title = "سورة " + Q.plain(s - 1); this.sub = r.name; this.start(this.src(r, s));
     };
     if (r && Q.words) return go(); await Q.load();
-    if (!r) { const list = await Reciters.load(), k = P.get("reciter", ""); r = list.find(x => x.key === k && !(x.yt && !x.server)) || list.find(x => /العفاسي/.test(x.name)) || list[0]; }
+    if (!r) { const list = await Reciters.load(); r = Reciters.cur(list); }
     go();
   },
   playQueue(q, i) { const ok = q.filter(s => !this.r || Reciters.has(this.r, s)); if (!ok.length) return toast("السور دي مش متاحة بصوت القارئ ده"); this.playSurah(this.r, ok[Math.min(i || 0, ok.length - 1)], 0, ok); toast("بدأت قائمة: " + num(ok.length) + " سورة"); },
@@ -132,7 +132,7 @@ function PlayerScreen() {
     build() {
       const a = Player.el(), md = Player.mode, L = md === "list" ? Player.L : null; this.key = this.k();
       return lazy(() => Promise.all([Q.load(), md === "surah" || !md ? Reciters.load() : null, Reciters.photoMap()]), ([, all, photos]) => {
-        const qr = md === "surah" || !md, k = P.get("reciter", ""), cur = qr ? Player.r || all.find(x => x.key === k) || all.find(x => /العفاسي/.test(x.name)) || all[0] : null, sn = md === "surah" ? Player.s : P.get("last_play_surah", 0), rp = Player.rep(), live = md === "stream";
+        const qr = md === "surah" || !md, cur = qr ? Player.r || Reciters.cur(all) : null, sn = md === "surah" ? Player.s : P.get("last_play_surah", 0), rp = Player.rep(), live = md === "stream";
         if (qr && !Player.r) Player.r = cur;
         this.cv = h("div", { class: "pcover" }, coverStars(), qr ? avatar(cur.name, photos) : icon(L ? "shield" : live ? "radio" : "headphones", 68));
         this.pb = h("input", { type: "range", min: 0, max: 1000, value: 0, class: "range ltr", "aria-label": "موضع التلاوة" }); this.pb.oninput = () => { this.drag = true; }; this.pb.onchange = () => { this.drag = false; if (isFinite(a.duration)) Player.to(Math.min(a.duration - 1.5, this.pb.value / 1000 * a.duration)); };

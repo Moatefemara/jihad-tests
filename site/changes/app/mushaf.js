@@ -619,7 +619,7 @@ const SurahDl = {
 };
 function AudioScreen(r0) {
   return screen("الاستماع للقرآن", () => lazy(() => Promise.all([Q.load(), Reciters.load()]), ([, all]) => {
-    const k = P.get("reciter", ""), cur = r0 || all.find(x => x.key === k && !(x.yt && !x.server)) || all.find(x => /العفاسي/.test(x.name)) || all[0], on = Player.mode === "surah", play = Player.audio && !Player.audio.paused;
+    const cur = r0 || Reciters.cur(all), on = Player.mode === "surah", play = Player.audio && !Player.audio.paused;
     const list = []; for (let s = 1; s <= 114; s++) if (Reciters.has(cur, s)) { const dl = SurahDl.has(cur, s), me = on && Player.s === s && Player.r === cur; list.push(h("div", { class: "srow" }, starNum(s), h("div", { class: "flex" }, h("b", { class: me ? "acc" : "" }, "سورة " + Q.plain(s - 1)), h("div", { class: "small " + (dl ? "acc" : "t3") }, dl ? "متاحة بدون إنترنت" : SurahDl.busy[SurahDl.id(cur, s)] ? "جاري التنزيل…" : "بث مباشر")),
       h("button", { class: "hbtn", "aria-label": dl ? "حذف التنزيل" : "تنزيل", onclick: () => dl ? confirmBox("حذف التنزيل", "حذف ملف سورة " + Q.plain(s - 1) + " من الجهاز؟", "حذف", () => SurahDl.del(cur, s).then(() => App.refresh())) : SurahDl.get(cur, s) }, icon(dl ? "trash" : "download", 19)),
       h("button", { class: "hbtn softb", "aria-label": "تشغيل", onclick: () => { if (me) Player.toggle(); else Player.playSurah(cur, s); setTimeout(() => App.top() && App.top().isAudio && App.refresh(), 200); } }, icon(me && play ? "pause" : "play", 19)))); }
