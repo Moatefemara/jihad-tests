@@ -77,7 +77,7 @@ def doze_normal():
 def cut_notice():
     "restricted battery: the phone ends the recitation; the app says why on the next opening"
     restrict(True); qa("play:105", 25); home(); watch("cut_notice", 95); adb("shell", "am", "start", "-W", "-n", f"{PKG}/.MainActivity"); time.sleep(5); shot("cut_notice")
-    log("  notice shown:", any("وقفت لوحدها" in t for t, d, b in nodes())); tap("افتح الإعدادات", miss=False) or tap("اسمح له"); time.sleep(3); shot("cut_settings"); back(); qa("screen:AudioScreen", 5); shot("cut_card"); restrict(False)
+    log("  notice shown:", any("وقفت لوحدها" in t for t, d, b in nodes())); tap("افتح الإعدادات", 1, miss=False) or tap("اسمح له", 1); time.sleep(3); shot("cut_settings"); back(); qa("screen:AudioScreen", 5); shot("cut_card"); restrict(False)
 def message_sound():
     "another app takes the sound for three seconds, twice, with the app in the background"
     qa("play:105", 6); home()
