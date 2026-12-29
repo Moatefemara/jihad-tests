@@ -1,0 +1,48 @@
+  TINY AchievementsScreen | أيام قرأت فيها وردك [84, 275, 822, 282]
+  TINY AchievementsScreen | طالب العلم [84, 275, 822, 284]
+ok  AchievementsScreen 
+  TINY CalendarScreen | ٨ ذو الحجة ١٤٤٨ هـ • الجمعة، ١٤ مايو ٢٠٢ [296, 275, 875, 280]
+ok  CalendarScreen 
+  TINY SettingsScreen | ١٩ [84, 275, 911, 284]
+ok  SettingsScreen 
+ok  KidsWords 
+  TINY HifzSetup | صفحتان [0, 400, 12, 486]
+ok  HifzSetup 
+  TINY HifzSetup > ٣ آيات | صفحتان [0, 400, 11, 486]
+  TINY HifzSetup > ٧ آيات | صفحتان [0, 400, 12, 486]
+  TINY HifzSetup > ١٥ آية | صفحتان [0, 400, 12, 486]
+  TINY HifzSetup > نصف صفحة | صفحتان [0, 400, 13, 486]
+  TINY HifzSetup > خفيفة | صفحتان [0, 400, 12, 486]
+ok  HifzWeak 
+ok  StatsScreen 
+ok  NamesGame 
+ok  ReviewPlan 
+  TINY AudioScreen | بث مباشر [289, 2099, 890, 2106]
+  TINY AudioScreen | بث مباشر [289, 275, 890, 283]
+  TINY AudioScreen | سورة السجدة [289, 2105, 890, 2106]
+  TINY AudioScreen | بث مباشر [289, 2098, 890, 2106]
+ok  AudioScreen 
+  TINY AudioScreen > ؟ | بث مباشر [289, 2099, 890, 2106]
+  TINY AudioScreen > تشغيل السورة التالية تلقائيًا | بث مباشر [289, 2099, 890, 2106]
+  TINY AudioScreen > ؟ | بث مباشر [289, 2099, 890, 2106]
+  TINY AudioScreen > ؟ | بث مباشر [289, 2099, 890, 2106]
+  TINY AudioScreen > ؟ | بث مباشر [289, 2099, 890, 2106]
+  TINY AudioScreen > ؟ | بث مباشر [289, 2099, 890, 2106]
+ok  PodcastsHome 
+ok  HadithScreen 
+ok  QuizHub 
+ok  FajrWakeScreen 
+ok  HistoryQuiz 
+ok  FastScreen 
+  TINY FastScreen > › | الاثنين والخميس والأيام البيض (١٣ و١٤ و١ [74, 2105, 1006, 2106]
+ok  BooksHome 
+  TINY BooksHome > القرآن وعلومه (٢) | عبد الرحمن بن ناصر بن السعدي (ت ١٣٧٦ هـ) [84, 2104, 791, 2106]
+  TINY BooksHome > العقيدة (٤) | العقيدة › متون العقيدة • حوالي ٦ صفحة [84, 2098, 791, 2106]
+ok  QiblaScreen 
+ok  PrayersScreen 
+  TINY RecitersHome | أحمد ديبان [97, 2103, 317, 2106]
+  TINY RecitersHome | بندر بليلة [732, 2103, 1026, 2106]
+  TINY RecitersHome | بيشه وا قادر الكردي [393, 2103, 688, 2106]
+  TINY RecitersHome | توفيق الصايغ [54, 2103, 349, 2106]
+ok  RecitersHome 
+DONE 20 screens 164 pictures 1458 s
