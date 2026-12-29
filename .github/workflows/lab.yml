@@ -3,7 +3,7 @@ name: lab
 on:
   workflow_dispatch:
     inputs:
-      test: { type: choice, options: [webkit, wird], default: wird }
+      test: { type: choice, options: [webkit, wird, play], default: wird }
       which: { type: string, default: "" }
 permissions:
   contents: write
