@@ -1,0 +1,11 @@
+13:00:49 version versionName=2.8.1 android 14
+13:01:01 == net_hole
+13:01:21   drop 
+13:01:21    +0s PLAYING(3) 0s سورة الكوثر, مشاري راشد العفاسي, جهاد • القرآن الكريم  | playing 151
+13:01:33    +12s BUFFERING(6) 0s سورة الكافرون, مشاري راشد العفاسي, جهاد • القرآن الكريم  | playing -
+13:02:37 RESULT hole: titles 2, sounds 1, longest silence ~63s, playing at end: NO
+13:02:37    +0s BUFFERING(6) 0s سورة الكافرون, مشاري راشد العفاسي, جهاد • القرآن الكريم  | playing -
+13:02:43    +6s PLAYING(3) 0s سورة الكافرون, مشاري راشد العفاسي, جهاد • القرآن الكريم  | playing 175
+13:03:38    +60s PLAYING(3) 0s سورة النصر, مشاري راشد العفاسي, جهاد • القرآن الكريم  | playing 183
+13:04:14    +96s PLAYING(3) 0s سورة المسد, مشاري راشد العفاسي, جهاد • القرآن الكريم  | playing 191
+13:04:47 RESULT hole_gone: titles 3, sounds 3, longest silence ~6s, playing at end: yes
