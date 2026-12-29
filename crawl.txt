@@ -1,0 +1,68 @@
+ok  MoodScreen 
+ok  QuizScreen 
+  TINY NamesScreen | ٧ [732, 275, 1026, 280]
+  TINY NamesScreen | ٨ [393, 275, 688, 280]
+  TINY NamesScreen | ٩ [54, 275, 349, 280]
+ok  NamesScreen 
+ok  About 
+ok  KidsSurahs 
+ok  HifzQuiz 
+  TINY MawarithScreen | بعد تكاليف الدفن والديون والوصية [116, 2099, 879, 2106]
+ok  MawarithScreen 
+  TINY MawarithScreen > − | بعد تكاليف الدفن والديون والوصية [116, 2099, 879, 2106]
+  TINY MawarithScreen > − | بعد تكاليف الدفن والديون والوصية [116, 2099, 879, 2106]
+  TINY MawarithScreen > − | بعد تكاليف الدفن والديون والوصية [116, 2099, 879, 2106]
+  TINY MawarithScreen > − | بعد تكاليف الدفن والديون والوصية [116, 2099, 879, 2106]
+  TINY MawarithScreen > − | بعد تكاليف الدفن والديون والوصية [116, 2099, 879, 2106]
+  TINY MawarithScreen > − | بعد تكاليف الدفن والديون والوصية [116, 2099, 879, 2106]
+  TINY MawarithScreen > − | بعد تكاليف الدفن والديون والوصية [116, 2099, 879, 2106]
+  TINY FiqhHome | الزكاة
+٥١ حديث [737, 275, 1021, 277]
+  TINY FiqhHome | الصيام
+٥٧ حديث [398, 275, 683, 277]
+  TINY FiqhHome | الحج
+٧٤ حديث [59, 275, 344, 277]
+ok  FiqhHome 
+ok  MicCheck 
+ok  TajweedHome 
+  TINY FridayScreen | الوقت التقريبي النهارده: من ٤:٠٤ م لحد ا [84, 2099, 996, 2106]
+ok  FridayScreen 
+  EMPTY FridayScreen > اقرأ الكهف []
+  EMPTY FridayScreen > استمع []
+  TINY FridayScreen > اللهم صلِّ وسلِّم على نبينا مح | الوقت التقريبي النهارده: من ٤:٠٤ م لحد ا [84, 2099, 996, 2106]
+  TINY FridayScreen > هدف ١٠٠ | الوقت التقريبي النهارده: من ٤:٠٤ م لحد ا [84, 2099, 996, 2106]
+  TINY FridayScreen > هدف ٣٠٠ | الوقت التقريبي النهارده: من ٤:٠٤ م لحد ا [84, 2099, 996, 2106]
+  TINY FridayScreen > هدف ٥٠٠ | الوقت التقريبي النهارده: من ٤:٠٤ م لحد ا [84, 2099, 996, 2106]
+  TINY FridayScreen > هدف ١٠٠٠ | الوقت التقريبي النهارده: من ٤:٠٤ م لحد ا [84, 2099, 996, 2106]
+  TINY WidgetStyles | أضف [37, 2104, 114, 2106]
+ok  WidgetStyles 
+ok  HadithFavs 
+ok  QuizStats 
+ok  ReelsScreen 
+  TINY RuqyahScreen | السحر والتحصين منه [638, 275, 955, 276]
+  TINY RuqyahScreen | الخوف والفزع في النوم [103, 275, 462, 276]
+ok  RuqyahScreen 
+ok  HabitsScreen 
+  TINY RamadanHome |   [844, 275, 996, 277]
+  TINY RamadanHome |   [692, 275, 844, 277]
+  TINY RamadanHome |   [540, 275, 692, 277]
+  TINY RamadanHome |   [388, 275, 540, 277]
+  TINY RamadanHome |   [236, 275, 388, 277]
+  TINY RamadanHome |   [84, 275, 236, 277]
+  TINY RamadanHome | ذَهَبَ الظَّمَأُ، وَابْتَلَّتِ الْعُرُوق [84, 2098, 996, 2106]
+  TINY RamadanHome | --:-- [336, 275, 996, 282]
+ok  RamadanHome 
+  TEXT LocationScreen | خط العرض: ٣٠.٠٤٤٤٠   خط الطول: ٣١.٢٣٥٧٠
+  TEXT LocationScreen | مثال: ٣٠٫٠٤٤٤, ٣١٫٢٣٥٧
+  TEXT LocationScreen | مثال: ٣٠٫٠٤٤٤, ٣١٫٢٣٥٧
+ok  LocationScreen 
+  TEXT LocationScreen > ؟ | خط العرض: ٣٠.٠٤٤٤٠   خط الطول: ٣١.٢٣٥٧٠
+  TEXT LocationScreen > ؟ | مثال: ٣٠٫٠٤٤٤, ٣١٫٢٣٥٧
+  TEXT LocationScreen > ؟ | خط العرض: ٣٠.٠٤٤٤٠   خط الطول: ٣١.٢٣٥٧٠
+  TEXT LocationScreen > ؟ | مثال: ٣٠٫٠٤٤٤, ٣١٫٢٣٥٧
+  TEXT LocationScreen > ؟ | ٣٠٫٠٤٤٤, ٣١٫٢٣٥٧
+  TEXT LocationScreen > ؟ | ٣٠٫٠٤٤٤, ٣١٫٢٣٥٧
+  TEXT LocationScreen > ؟ | ٣٠٫٠٤٤٤, ٣١٫٢٣٥٧
+ok  TajweedProfile 
+ok  LecturesHome 
+DONE 21 screens 173 pictures 1682 s
