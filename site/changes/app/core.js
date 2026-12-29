@@ -2,7 +2,7 @@
 /* جهاد — نسخة الويب: الأساسيات (التخزين، الأرقام، العناصر، الأيقونات، التنقل) */
 const COPYRIGHT = "© 2026 Eng. Mohamed Atef Emara — جميع الحقوق محفوظة";
 const OWNER = "Eng. Mohamed Atef Emara";
-const APP_VERSION = "2.8.0";
+const APP_VERSION = "2.8.1";
 
 // ---------- التخزين ----------
 const P = {
