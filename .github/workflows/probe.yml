@@ -1,0 +1,15 @@
+name: probe
+# Reads the public list of reciters the app uses.
+on: { workflow_dispatch: {} }
+permissions: { contents: write }
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          mkdir r; cd r
+          curl -sSL -A Jihad-Android -D h1.txt -o v3.json "https://mp3quran.net/api/v3/reciters?language=ar"
+          curl -sSL -A "Mozilla/5.0" -o www.json "https://www.mp3quran.net/api/v3/reciters?language=ar"
+          curl -sSL -o en.json "https://mp3quran.net/api/v3/reciters?language=eng"
+          for k in server8.mp3quran.net/afs server7.mp3quran.net/basit server13.mp3quran.net/husr server10.mp3quran.net/minsh server12.mp3quran.net/maher server7.mp3quran.net/s_gmd server11.mp3quran.net/sds server7.mp3quran.net/shur server11.mp3quran.net/yasser; do echo "$k $(curl -sIL -o /dev/null -w '%{http_code} %{url_effective}' https://$k/112.mp3)"; done > old.txt
+          ls -la; git init -q -b r; git config user.name ci; git config user.email ci@users.noreply.github.com; git add -A; git commit -qm probe; git push -q --force "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" r:results-probe
