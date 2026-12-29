@@ -13,7 +13,7 @@ def shot(name):
     subprocess.run(["convert", f, "-resize", "360x", "-quality", "60", f[:-3] + "jpg"]); os.path.exists(f[:-3] + "jpg") and os.remove(f)
 def nodes():
     for _ in range(2):
-        sh("uiautomator dump /sdcard/p.xml", 25); x = adb("exec-out", "cat", "/sdcard/p.xml").decode("utf-8", "replace")
+        sh("rm -f /sdcard/p.xml; uiautomator dump /sdcard/p.xml", 25); x = adb("exec-out", "cat", "/sdcard/p.xml").decode("utf-8", "replace")
         if "<node" in x: break
     out = []
     for m in re.finditer(r"<node ([^>]*?)/?>", x):
@@ -40,13 +40,13 @@ SKIP = re.compile("شارك|مشاركة|إرسال|ابعت|انشر|راسل|�
 def top(): return re.search(r"mCurrentFocus=.*? (\S+)}", sh("dumpsys window | grep mCurrentFocus") or "")
 S = [x.strip() for x in open("ci/screens_all.txt") if x.strip()][SH::OF]
 adb("install", "-r", "-g", "apk/jihad.apk", t=400); adb("root"); time.sleep(4)
-sh("settings put system screen_off_timeout 1800000; settings put global hide_error_dialogs 1"); adb("emu", "geo", "fix", "31.2357", "30.0444"); home(); crashes()
+sh("settings put system screen_off_timeout 1800000; settings put global hide_error_dialogs 1; settings put secure immersive_mode_confirmations confirmed; settings put global auto_time_zone 0; cmd alarm set-timezone Africa/Cairo"); adb("emu", "geo", "fix", "31.2357", "30.0444"); home(); crashes()
 if len(sys.argv) > 3 and sys.argv[3]:
     for kv in sys.argv[3].split(","): adb("shell", "am", "start", "-n", PKG + "/.MainActivity", "--es", "qa", "pref:" + kv); time.sleep(1)
     home()
 for q in S:
     if time.time() - T0 > LIMIT: log("STOPPED at", q); break
-    p0 = pid(); opens(q); N = nodes(); look(q, N); shot(q); sig = None; seen = []
+    home(); p0 = pid(); opens(q); N = nodes(); look(q, N); shot(q); sig = None; seen = []
     for k in range(5):
         for x in N:
             lab = x["t"] or x["d"]
@@ -73,6 +73,7 @@ for q in S:
         shot(q + "-" + (lab or "tap")); c = crashes(); a2 = pid() == p0
         if not a2 or c: log("CRASH ", tag, " || ".join(c))
         if not a2: home(); p0 = pid()
-        elif not own: sh("input keyevent KEYCODE_BACK"); time.sleep(1); adb("shell", "am", "start", "-n", PKG + "/.MainActivity"); time.sleep(1)
-        if n[0] % 12 == 0 and pid() == p0: home(); p0 = pid()
+        elif own: sh("input keyevent KEYCODE_BACK"); time.sleep(.6)
+        else: sh("input keyevent KEYCODE_BACK"); time.sleep(1); adb("shell", "am", "start", "-n", PKG + "/.MainActivity"); time.sleep(1)
+        if n[0] % 15 == 0: home(); p0 = pid()
 log("DONE", len(S), "screens", n[0], "pictures", int(time.time() - T0), "s")
