@@ -1,0 +1,24 @@
+11:40:14 version versionName=2.8.0 android 14
+11:40:27 == mushaf_off
+11:40:53    +0s  | playing 119
+11:40:59    +6s  | playing 127
+11:41:11    +18s  | playing 135
+11:41:20    +27s  | playing 143
+11:41:36    +42s  | playing 151
+11:41:48    +54s  | playing 159
+11:41:57    +63s  | playing 167
+11:42:09    +76s  | playing 175
+11:42:12    +79s  | playing 183
+11:42:24 RESULT mushaf_off: titles 0, sounds 9, longest silence ~0s, playing at end: yes
+11:42:41 == mushaf_home
+11:43:06    +0s  | playing 199
+11:43:13    +6s  | playing 207
+11:43:25    +18s  | playing 215
+11:43:34    +27s  | playing 223
+11:43:49    +42s  | playing 231
+11:44:01    +54s  | playing 239
+11:44:10    +63s  | playing 247
+11:44:22    +75s  | playing 255
+11:44:25    +78s  | playing 263
+11:44:34    +87s  | playing 271
+11:44:37 RESULT mushaf_home: titles 0, sounds 10, longest silence ~0s, playing at end: yes
