@@ -1,0 +1,50 @@
+ok  MoodScreen 
+ok  QuizScreen 
+ok  NamesScreen 
+ok  About 
+ok  KidsSurahs 
+ok  HifzQuiz 
+  TINY MawarithScreen | بعد تكاليف الدفن والديون والوصية [116, 2099, 879, 2106]
+ok  MawarithScreen 
+  TINY MawarithScreen > − | بعد تكاليف الدفن والديون والوصية [116, 2099, 879, 2106]
+  TINY MawarithScreen > − | بعد تكاليف الدفن والديون والوصية [116, 2099, 879, 2106]
+  TINY MawarithScreen > − | بعد تكاليف الدفن والديون والوصية [116, 2099, 879, 2106]
+  TINY MawarithScreen > − | بعد تكاليف الدفن والديون والوصية [116, 2099, 879, 2106]
+  TINY MawarithScreen > − | بعد تكاليف الدفن والديون والوصية [116, 2099, 879, 2106]
+  TINY MawarithScreen > − | بعد تكاليف الدفن والديون والوصية [116, 2099, 879, 2106]
+  TINY MawarithScreen > − | بعد تكاليف الدفن والديون والوصية [116, 2099, 879, 2106]
+ok  FiqhHome 
+ok  MicCheck 
+ok  TajweedHome 
+  TINY FridayScreen | الوقت التقريبي النهارده: من ٤:٠٤ م لحد ا [84, 2099, 996, 2106]
+ok  FridayScreen 
+  EMPTY FridayScreen > اقرأ الكهف []
+  EMPTY FridayScreen > استمع []
+  TINY FridayScreen > اللهم صلِّ وسلِّم على نبينا مح | الوقت التقريبي النهارده: من ٤:٠٤ م لحد ا [84, 2099, 996, 2106]
+  TINY FridayScreen > هدف ١٠٠ | الوقت التقريبي النهارده: من ٤:٠٤ م لحد ا [84, 2099, 996, 2106]
+  TINY FridayScreen > هدف ٣٠٠ | الوقت التقريبي النهارده: من ٤:٠٤ م لحد ا [84, 2099, 996, 2106]
+  TINY FridayScreen > هدف ٥٠٠ | الوقت التقريبي النهارده: من ٤:٠٤ م لحد ا [84, 2099, 996, 2106]
+  TINY FridayScreen > هدف ١٠٠٠ | الوقت التقريبي النهارده: من ٤:٠٤ م لحد ا [84, 2099, 996, 2106]
+ok  WidgetStyles 
+ok  HadithFavs 
+ok  QuizStats 
+ok  ReelsScreen 
+  TINY RuqyahScreen | اختار الحالة [58, 275, 1022, 278]
+  TINY RuqyahScreen | السحر والتحصين منه [638, 275, 955, 276]
+  TINY RuqyahScreen | الخوف والفزع في النوم [103, 275, 462, 276]
+ok  RuqyahScreen 
+ok  HabitsScreen 
+ok  RamadanHome 
+  TEXT LocationScreen | خط العرض: ٣٠.٠٤٤٤٠   خط الطول: ٣١.٢٣٥٧٠
+  TEXT LocationScreen | مثال: ٣٠٫٠٤٤٤, ٣١٫٢٣٥٧
+  TEXT LocationScreen | مثال: ٣٠٫٠٤٤٤, ٣١٫٢٣٥٧
+ok  LocationScreen 
+  TEXT LocationScreen > ؟ | خط العرض: ٣٠.٠٤٤٤٠   خط الطول: ٣١.٢٣٥٧٠
+  TEXT LocationScreen > ؟ | مثال: ٣٠٫٠٤٤٤, ٣١٫٢٣٥٧
+  TEXT LocationScreen > ؟ | خط العرض: ٣٠.٠٤٤٤٠   خط الطول: ٣١.٢٣٥٧٠
+  TEXT LocationScreen > ؟ | مثال: ٣٠٫٠٤٤٤, ٣١٫٢٣٥٧
+  TEXT LocationScreen > ؟ | ٣٠٫٠٤٤٤, ٣١٫٢٣٥٧
+  TEXT LocationScreen > ؟ | ٣٠٫٠٤٤٤, ٣١٫٢٣٥٧
+ok  TajweedProfile 
+ok  LecturesHome 
+DONE 21 screens 164 pictures 1468 s
