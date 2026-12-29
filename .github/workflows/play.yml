@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
     inputs:
       versions: { type: string, default: "2.7.2 2.8.0" }
-      tests: { type: string, default: "surah_fg,surah_off,surah_home,surah_doze,mushaf_fg,mushaf_off,mushaf_home" }
+      tests: { type: string, default: "reciter_fg,reciter_off,surah_fg,surah_off,surah_home,surah_doze,mushaf_fg,mushaf_off,mushaf_home" }
       apis: { type: string, default: "[34,36]" }
 permissions:
   contents: write

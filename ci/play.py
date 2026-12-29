@@ -67,6 +67,18 @@ def surah_off(): qa("play:108", 5); screen(False); watch("surah_off", 170); scre
 def surah_home(): qa("play:110", 5); home(); watch("surah_home", 100)
 def surah_doze():
     qa("play:105", 6); home(); screen(False); sh("dumpsys battery unplug; am set-standby-bucket %s rare; cmd appops set %s RUN_ANY_IN_BACKGROUND ignore; dumpsys deviceidle force-idle" % (PKG, PKG)); watch("surah_doze", 200); sh("dumpsys deviceidle unforce; dumpsys battery reset; cmd appops set %s RUN_ANY_IN_BACKGROUND allow" % PKG); screen(True)
+def ui_reciter(name, surah):
+    qa("screen:RecitersHome", 9); shot("reciters"); find(name, 3) or find("مشاري", 6); time.sleep(3); shot("reciter")
+    for _ in range(14): sh("input swipe 540 1900 540 300 90")
+    time.sleep(2)
+    for _ in range(12):
+        L = [b for t, d, b in nodes() if t.endswith(surah)]
+        if L and 300 < L[0][1] < 2050: break
+        sh("input swipe 540 700 540 1300 300"); time.sleep(.8)
+    if not L: log("  MISS", surah); return
+    y = (L[0][1] + L[0][3]) // 2; shot("reciter_surah"); pt(130, y); time.sleep(3); shot("reciter_tapped")
+def reciter_fg(): ui_reciter("أحمد نعينع", "الكافرون"); watch("reciter_fg", 150)
+def reciter_off(): ui_reciter("عبدالباسط", "الكوثر"); home(); screen(False); watch("reciter_off", 170); screen(True); op("player"); shot("reciter_player")
 def mushaf_start(page):
     qa("pref:q_page=%d" % page, 1); op("ayah:%s" % AY, 6); tap("GOT IT", miss=False); shot("mushaf_open")
     for _ in range(3):
@@ -80,7 +92,7 @@ def mushaf_off(): mushaf_start(601); screen(False); watch("mushaf_off", 90); scr
 def mushaf_home(): mushaf_start(601); home(); watch("mushaf_home", 90)
 def list_ruqyah(): qa("screen:RuqyahScreen"); shot("ruqyah"); (find("استمع", 4) or find("تشغيل", 4)); watch("list_ruqyah", 90)
 def podcast(): qa("screen:PodcastsHome", 8); shot("podcasts")
-ALL = {k: v for k, v in globals().items() if callable(v) and k in ("surah_fg", "surah_off", "surah_home", "surah_doze", "mushaf_fg", "mushaf_off", "mushaf_home", "list_ruqyah", "podcast")}
+ALL = {k: v for k, v in globals().items() if callable(v) and k in ("reciter_fg", "reciter_off", "surah_fg", "surah_off", "surah_home", "surah_doze", "mushaf_fg", "mushaf_off", "mushaf_home", "list_ruqyah", "podcast")}
 if __name__ == "__main__":
     adb("install", "-r", "-g", sys.argv[1], t=400); adb("root"); time.sleep(4)
     for s in ("window_animation_scale", "transition_animation_scale", "animator_duration_scale"): sh(f"settings put global {s} 0")
