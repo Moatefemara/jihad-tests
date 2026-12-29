@@ -1,0 +1,50 @@
+11:21:54 version versionName=2.8.1 android 14
+11:22:08 == migrate
+11:22:38    +0s PLAYING(3) 0s سورة الإخلاص, مشاري راشد العفاسي, جهاد • القرآن الكريم  | playing -
+11:22:53    +15s PLAYING(3) 0s سورة الفلق, مشاري راشد العفاسي, جهاد • القرآن الكريم  | playing -
+11:23:27    +49s PLAYING(3) 0s سورة الناس, مشاري راشد العفاسي, جهاد • القرآن الكريم  | playing -
+11:23:48 RESULT after_update: titles 3, sounds 0, longest silence ~69s, playing at end: NO
+11:24:01 == stop_off
+11:24:17    +0s PLAYING(3) 0s سورة الإخلاص, مشاري راشد العفاسي, جهاد • القرآن الكريم  | playing -
+11:24:32    +15s PLAYING(3) 0s سورة الفلق, مشاري راشد العفاسي, جهاد • القرآن الكريم  | playing -
+11:25:05    +48s PLAYING(3) 0s سورة الناس, مشاري راشد العفاسي, جهاد • القرآن الكريم  | playing -
+11:25:30 RESULT switch_off_but_sequential: titles 3, sounds 0, longest silence ~72s, playing at end: NO
+11:25:43 == list_mode3
+11:25:59    +0s PLAYING(3) 0s سورة الإخلاص, مشاري راشد العفاسي, جهاد • القرآن الكريم  | playing -
+11:26:14    +15s PAUSED(2) 21s سورة الإخلاص, مشاري راشد العفاسي, جهاد • القرآن الكريم  | playing -
+11:27:11 RESULT stop_after_picked: titles 1, sounds 0, longest silence ~72s, playing at end: NO
+11:27:24 == stop_after
+11:27:40    +0s PLAYING(3) 0s سورة الكوثر, مشاري راشد العفاسي, جهاد • القرآن الكريم  | playing -
+11:27:58    +18s PAUSED(2) 24s سورة الكوثر, مشاري راشد العفاسي, جهاد • القرآن الكريم  | playing -
+11:28:40 RESULT stop_after: titles 1, sounds 0, longest silence ~60s, playing at end: NO
+11:28:56 == repeat_one
+11:29:10    +0s PLAYING(3) 0s سورة الكوثر, مشاري راشد العفاسي, جهاد • القرآن الكريم  | playing -
+11:30:11 RESULT repeat_one: titles 1, sounds 0, longest silence ~60s, playing at end: NO
+11:30:25 == broken_next
+11:30:46    total 860 ; -rw------- 1 u0_a192 u0_a192_cache 875351 2026-12-29 11:30 afs_109.mp3 ; 
+11:30:46    +0s PLAYING(3) 0s سورة الكوثر, مشاري راشد العفاسي, جهاد • القرآن الكريم  | playing -
+11:30:58    +12s PLAYING(3) 0s سورة الكافرون, مشاري راشد العفاسي, جهاد • القرآن الكريم  | playing -
+11:31:53    +66s PLAYING(3) 0s سورة النصر, مشاري راشد العفاسي, جهاد • القرآن الكريم  | playing -
+11:32:29    +103s PLAYING(3) 0s سورة المسد, مشاري راشد العفاسي, جهاد • القرآن الكريم  | playing -
+11:32:38 RESULT broken_next: titles 4, sounds 0, longest silence ~111s, playing at end: NO
+11:32:52 == net_cut
+11:33:14    +0s PLAYING(3) 0s سورة الفيل, مشاري راشد العفاسي, جهاد • القرآن الكريم  | playing -
+11:33:47    +33s BUFFERING(6) 0s سورة قريش, مشاري راشد العفاسي, جهاد • القرآن الكريم  | playing -
+11:34:30 RESULT net_gone: titles 2, sounds 0, longest silence ~75s, playing at end: NO
+11:34:32    +0s PLAYING(3) 0s سورة قريش, مشاري راشد العفاسي, جهاد • القرآن الكريم  | playing -
+11:35:14    +42s PLAYING(3) 0s سورة الماعون, مشاري راشد العفاسي, جهاد • القرآن الكريم  | playing -
+11:36:03 RESULT net_back: titles 2, sounds 0, longest silence ~90s, playing at end: NO
+11:36:18 == rapid
+11:36:36    +0s PLAYING(3) 0s سورة التكاثر, مشاري راشد العفاسي, جهاد • القرآن الكريم  | playing -
+11:37:40    +63s PLAYING(3) 0s سورة العصر, مشاري راشد العفاسي, جهاد • القرآن الكريم  | playing -
+11:38:07    +91s PLAYING(3) 0s سورة الهمزة, مشاري راشد العفاسي, جهاد • القرآن الكريم  | playing -
+11:38:16 RESULT rapid: titles 3, sounds 0, longest silence ~99s, playing at end: NO
+11:38:29 == mushaf_then_surah
+11:39:04    +0s PLAYING(3) 0s سورة الإخلاص, مشاري راشد العفاسي, جهاد • القرآن الكريم  | playing -
+11:39:22    +18s PLAYING(3) 0s سورة الفلق, مشاري راشد العفاسي, جهاد • القرآن الكريم  | playing -
+11:39:55 RESULT mushaf_then_surah: titles 2, sounds 0, longest silence ~51s, playing at end: NO
+11:40:21    +0s PLAYING(3) -1s سورة قريش • الآية ١, محمود خليل الحصري (المصحف المعلّم), جها  | playing -
+11:40:27    +6s PLAYING(3) -1s سورة قريش • الآية ٢, محمود خليل الحصري (المصحف المعلّم), جها  | playing -
+11:40:40    +18s PLAYING(3) -1s سورة قريش • الآية ٣, محمود خليل الحصري (المصحف المعلّم), جها  | playing -
+11:40:49    +27s PLAYING(3) -1s سورة قريش • الآية ٤, محمود خليل الحصري (المصحف المعلّم), جها  | playing -
+11:40:52 RESULT surah_then_mushaf: titles 4, sounds 0, longest silence ~30s, playing at end: NO
